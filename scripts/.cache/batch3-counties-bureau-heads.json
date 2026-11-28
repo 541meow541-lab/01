@@ -1,0 +1,1908 @@
+{
+  "scrapedAt": "2026-11-28T09:09:47.631Z",
+  "batch": "batch3-counties-and-pingtung-tail",
+  "bureauLeaders": [
+    {
+      "citySlug": "hualien",
+      "bureauName": "民政處",
+      "name": "吳俊毅",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://ca.hl.gov.tw/"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "財政處",
+      "name": "劉台文",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://fn.hl.gov.tw/"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "建設處",
+      "name": "張志豪",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://cs.hl.gov.tw/"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "教育處",
+      "name": "翁書敏",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.hlc.edu.tw/"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "觀光處",
+      "name": "余明勲",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://td.hl.gov.tw/"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "農業處",
+      "name": "陳淑雯",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://ag.hl.gov.tw/"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "社會處",
+      "name": "黃舒儀",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://sa.hl.gov.tw/"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "地政處",
+      "name": "黃一釗",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://la.hl.gov.tw/"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "原住民行政處",
+      "name": "馬呈豪",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "靜宜大學青少年兒童福利學系",
+        "國立東華大學民族事務與發展學系民族社會工作碩士 畢業",
+        "中國文化大學史學系畢",
+        "國立宜蘭大學自然資源學系碩士 畢業",
+        "國立高雄第一科技大學營建工程系 畢業",
+        "東吳大學法律在職專班法律專業組"
+      ],
+      "experience": [
+        "中華飛揚關懷協會秘書長",
+        "原民會促進就業委員會委員",
+        "原民會文健站評鑑委員",
+        "衛福部家庭暴力及性侵害防治推動小組委員",
+        "衛福部兒童及少年權益與福利推動小組委員",
+        "花蓮縣原住民族教育審議委員會委員",
+        "花蓮縣兒童及少年福利促進委員會委員",
+        "花蓮縣富里鄉公所辦事員"
+      ],
+      "remotePhotoUrl": "https://ws.hl.gov.tw/001/Upload/565/relpic/-1/565/fc7328ee-c972-4c9a-8f0e-8629dad20def.png",
+      "officialSourceUrl": "https://ab.hl.gov.tw/cp.aspx?n=43088"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "客家事務處",
+      "name": "潘乾鑑",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://hk.hl.gov.tw/cl.aspx?n=39309"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "客家事務處",
+      "name": "詹益梁",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://hk.hl.gov.tw/cl.aspx?n=39309"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "行政暨研考處",
+      "name": "黃淑梅",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://ad.hl.gov.tw/"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "人事處",
+      "name": "吳賢惠",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://ps.hl.gov.tw/"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "主計處",
+      "name": "楊姿宜",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://ac.hl.gov.tw/"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "政風處",
+      "name": "唐文斌",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://et.hl.gov.tw/"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "警察局",
+      "name": "范織坤",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學行政警察學系 60 期",
+        "中華大學經營管理研究所碩士"
+      ],
+      "experience": [
+        "臺東縣警察局關山分局分局長",
+        "屏東縣政府警察局內埔分局分局長",
+        "苗栗縣警察局苗栗分局分局長",
+        "南投縣政府警察局主任秘書",
+        "苗栗縣警察局主任秘書",
+        "苗栗縣警察局副局長",
+        "內政部警政署保安組保安科科長",
+        "臺北市政府警察局文山第二分局分局長"
+      ],
+      "remotePhotoUrl": "https://www.hlpb.gov.tw/storage/ck/696ee2647529f_%E5%B1%80%E9%95%B7%E8%8C%83%E7%B9%94%E5%9D%A43.jpg",
+      "officialSourceUrl": "https://www.hlpb.gov.tw/contents/5?node=2"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "消防局",
+      "name": "吳兆遠",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.hlfd.gov.tw/"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "衛生局",
+      "name": "鍾美珠",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.hlshb.gov.tw/"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "環境保護局",
+      "name": "饒慶龍",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.hlepb.gov.tw/"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "文化局",
+      "name": "陳建村",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣大學法律學系"
+      ],
+      "experience": [
+        "(一)臺北市政府原住民事務委員會社會工作員",
+        "(二)臺北縣烏來鄉公所書記",
+        "(三)臺北縣烏來鄉公所課員",
+        "(四)行政院原住民族委員會專員",
+        "(五)行政院原住民族委員會秘書",
+        "(六)行政院原住民族委員會科長",
+        "(七)花蓮縣文化局科長",
+        "(八)花蓮縣政府原住民行政處副處長"
+      ],
+      "remotePhotoUrl": "https://www.hccc.gov.tw/content/images/content/chief.jpg",
+      "officialSourceUrl": "https://www.hccc.gov.tw/zh-tw/Introduction/Chief"
+    },
+    {
+      "citySlug": "hualien",
+      "bureauName": "地方稅務局",
+      "name": "呂玉枝",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.hltb.gov.tw/"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "民政處",
+      "name": "歐斐君",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-322084"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "財政及經濟發展處",
+      "name": "章正文",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-337820"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "建設處",
+      "name": "蔡勝雄",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-330652"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "教育處",
+      "name": "蔡美瑤",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-324982"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "農業處",
+      "name": "許家豪",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-323984"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "社會處",
+      "name": "陳淑蘭",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-345451"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "地政處",
+      "name": "沈碧恕",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-326266"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "文化處",
+      "name": "李吉崇",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-353550"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "觀光發展處",
+      "name": "卜敏正",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-358565"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "交通及養護工程處",
+      "name": "劉俊毅",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-326141 #275"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "原住民族行政處",
+      "name": "高忠雲",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-330496"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "行政處",
+      "name": "楊瑤華",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-322715"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "國際發展及計畫處",
+      "name": "林政宏",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-311529"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "主計處",
+      "name": "廖美鳳",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-323372"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "人事處",
+      "name": "邱婉玲",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-343575"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "政風處",
+      "name": "洪文聰",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.taitung.gov.tw/cp.aspx?n=13359",
+      "note": "辦公室電話：089-322003"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "警察局",
+      "name": "林宏昇",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.ttcpb.gov.tw/chinese/home.jsp?serno=201105170019"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "消防局",
+      "name": "管建興",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.ttfd.gov.tw/index.php?Act=294&MK=295&PK=305&L="
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "衛生局",
+      "name": "孫國平",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "國防醫學院醫學系"
+      ],
+      "experience": [
+        "三軍總醫院耳鼻喉部住院醫師、行政總醫師",
+        "三軍總醫院台中分院耳鼻喉部主治醫師",
+        "三軍總醫院台北公館分院耳鼻喉科中校主任醫師",
+        "國平耳鼻喉科診所院長",
+        "新北市永和區家庭照護醫療網醫師",
+        "OPEN",
+        "本局簡介",
+        "歷史沿革"
+      ],
+      "remotePhotoUrl": "https://www.ttshb.gov.tw/FileDownload/ContentManagement/20221215161849322518490.jpg",
+      "officialSourceUrl": "https://www.ttshb.gov.tw/StaticPage/AU02"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "環境保護局",
+      "name": "黃權煒",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "樹德科技大學經營管理研究所碩士畢業",
+        "實踐大學企業管理系畢業",
+        "亞東工專機械工程科畢業",
+        "公東高工機械製圖科畢業"
+      ],
+      "experience": [
+        "高雄市政府環境保護局 工程員 / 技士 / 分隊長",
+        "臺東縣環境保護局 科長 / 代理副局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://ttepb.taitung.gov.tw/cp.aspx?n=13493"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "稅務局",
+      "name": "李素琴",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.tttb.gov.tw/"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "民政處",
+      "name": "許啟川",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立中山大學公共事務研究所結業"
+      ],
+      "experience": [
+        "村幹事/西嶼鄉民代表會組員",
+        "西嶼鄉公所民政課員兼調解委員會秘書",
+        "西嶼鄉公所民政課長/西嶼鄉公所秘書",
+        "澎湖縣縣議員",
+        "本府環保局(副主管)",
+        "本府民政局(副主管)/計畫室(副主管)",
+        "澎湖縣選舉委員會第一組組長",
+        "本府民政處處長兼選舉委員會總幹事"
+      ],
+      "remotePhotoUrl": "https://www.penghu.gov.tw/userfiles/images/178103(1).jpg",
+      "officialSourceUrl": "https://www.penghu.gov.tw/civil/home.jsp?id=390"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "財政處",
+      "name": "鄭肇宗",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立成功大學水利及海洋工程研究所"
+      ],
+      "experience": [
+        "臺北市政府產業發展局 技士",
+        "臺北市政府工務局公園路燈工程管理處 股長",
+        "澎湖縣政府工務處 科長、副處長",
+        "澎湖縣政府建設處 副處長",
+        "澎湖縣政府農漁局 副局長",
+        "澎湖縣政府財政處 副處長",
+        "澎湖縣政府財政處 處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.penghu.gov.tw/finance/home.jsp?id=69"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "建設處",
+      "name": "呂政聰",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "中興大學應用數學系",
+        "元智大學管理研究所"
+      ],
+      "experience": [
+        "高雄市政府地政局 課員",
+        "高雄市政府財政局 科員、股長、專員、科長",
+        "澎湖縣政府財政處 副處長",
+        "澎湖縣政府財政處 處長",
+        "澎湖縣政府建設處 處長"
+      ],
+      "remotePhotoUrl": "https://www.penghu.gov.tw/userfiles/624/images/%E5%91%82%E6%AD%A3%E8%81%B0%E8%99%95%E9%95%B7%E7%85%A7%E7%89%87-113_11_19.jpg",
+      "officialSourceUrl": "https://www.penghu.gov.tw/economic/home.jsp?id=110"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "教育處",
+      "name": "林妍伶",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立高雄師範大學教育系教育政策與行政組博士",
+        "國立政治大學幼兒教育研究所碩士",
+        "國立臺中師範學院幼兒教育系學士",
+        "澎湖縣馬公市風櫃國小校長",
+        "澎湖縣馬公市虎井國小校長",
+        "澎湖縣政府縣長室秘書"
+      ],
+      "experience": [
+        "教育部海洋教育推動小組第九屆、第十屆委員",
+        "教育部中小學國際教育推動委員會委員",
+        "澎湖縣第20屆教育審議委員會委員",
+        "財團法人澎湖縣文化基金會董事",
+        "澎湖縣實驗教育審議委員、非學校型態實驗教育審議會委員",
+        "澎湖縣性別平等教育委員、澎湖縣少年輔導委員會委員",
+        "澎湖縣國民教育輔導團英語分團召集人",
+        "澎湖縣海洋保育教材、國際禮儀教材編輯小組召集人"
+      ],
+      "remotePhotoUrl": "https://www.penghu.gov.tw/userfiles/631011/images/S__96559141.jpg",
+      "officialSourceUrl": "https://www.penghu.gov.tw/edu/home.jsp?id=141"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "工務處",
+      "name": "曾吉祥",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立交通大學土木工程所碩士"
+      ],
+      "experience": [
+        "工務處副處長",
+        "工務處下水道科科長",
+        "工務處土木科科長"
+      ],
+      "remotePhotoUrl": "https://www.penghu.gov.tw/userfiles/images/%E6%9B%BE%E8%99%95%E9%95%B7.jpg",
+      "officialSourceUrl": "https://www.penghu.gov.tw/pwd/home.jsp?id=77"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "旅遊處",
+      "name": "陳美齡",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "中興大學地政學系",
+        "中山大學公共事務學分班"
+      ],
+      "experience": [
+        "澎湖縣地政事務所登記科長",
+        "澎湖縣政府地政局土地開發科長",
+        "澎湖縣政府財政局公有財產科長",
+        "澎湖縣地政事務所主任",
+        "澎湖縣政府旅遊處專員",
+        "澎湖縣政府財政處副處長",
+        "澎湖縣政府旅遊處處長",
+        "金門縣政府觀光處處長"
+      ],
+      "remotePhotoUrl": "https://www.penghu.gov.tw/userfiles/penghu/images/%E8%99%95%E9%95%B7.jpg",
+      "officialSourceUrl": "https://www.penghu.gov.tw/tourism/home.jsp?id=56"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "社會處",
+      "name": "桂祥晟",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.penghu.gov.tw/society/index.jsp"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "行政處",
+      "name": "陳晶卉",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣海洋大學 水產養殖學系學士"
+      ],
+      "experience": [
+        "澎湖縣政府教育處處長",
+        "澎湖縣政府行政處處長",
+        "澎湖縣政府參議",
+        "澎湖縣政府農漁局局長、副局長",
+        "澎湖縣政府建設處副處長、科長",
+        "臺北市商業(管理)處專門委員"
+      ],
+      "remotePhotoUrl": "https://www.penghu.gov.tw/userfiles/686/images/%E8%99%95%E9%95%B7-%E9%99%B3%E6%99%B6%E5%8D%89.jpg",
+      "officialSourceUrl": "https://www.penghu.gov.tw/general/home.jsp?id=72"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "人事處",
+      "name": "黃俊容",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立高雄大學法律學系研究所碩士",
+        "83年公務人員高等考試二級考試人事行政類科及格",
+        "106年薦任公務人員晉升簡任官等訓練合格"
+      ],
+      "experience": [
+        "嘉義市政府人事處處長",
+        "嘉義縣議會人事室主任",
+        "國立高雄科技大學人事室專門委員",
+        "立法院法制局助理研究員",
+        "交通部公路總局臺中區監理所人事室主任",
+        "國立中山大學人事室組長"
+      ],
+      "remotePhotoUrl": "https://www.penghu.gov.tw/userfiles/156/images/%E9%BB%83%E4%BF%8A%E5%AE%B9%E5%A4%A7%E9%A0%AD%E7%85%A7_4x.jpg",
+      "officialSourceUrl": "https://www.penghu.gov.tw/personnel/home.jsp?id=18"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "主計處",
+      "name": "李登俊",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "私立輔仁大學大眾傳播學系"
+      ],
+      "experience": [
+        "澎湖縣政府科員",
+        "澎湖縣立湖西國民中學會計員",
+        "澎湖縣白沙鄉公所主任",
+        "澎湖縣消防局會計主任",
+        "澎湖縣政府科長",
+        "國立澎湖科技大學主計室主任",
+        "澎湖縣政府主計處副處長",
+        "澎湖縣政府主計處處長"
+      ],
+      "remotePhotoUrl": "https://www.penghu.gov.tw/userfiles/146/images/%E6%9D%8E%E7%99%BB%E4%BF%8A.jpg",
+      "officialSourceUrl": "https://www.penghu.gov.tw/accounting/home.jsp?id=58"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "政風處",
+      "name": "陳螢松",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "私立中國文化大學中山與中國大陸研究所博士畢業"
+      ],
+      "experience": [
+        "高雄市政府政風處專門委員",
+        "花蓮縣政府政風處副處長",
+        "高雄市政府教育局政風室主任",
+        "高雄市政府觀光局政風室主任"
+      ],
+      "remotePhotoUrl": "https://www.penghu.gov.tw/userfiles/233/images/1120117_%E9%99%B3%E8%9E%A2%E6%9D%BE%E8%99%95%E9%95%B7.jpg",
+      "officialSourceUrl": "https://www.penghu.gov.tw/ethics/home.jsp?id=38"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "農漁局",
+      "name": "陳高樑",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "澎湖縣政府農漁局技士、課長、副局長",
+        "澎湖縣政府農漁局 局長",
+        "澎湖縣政府 參議",
+        "澎湖縣政府環境保護局 局長"
+      ],
+      "remotePhotoUrl": "https://www.penghu.gov.tw/farm/images/all/farmQRcod.png",
+      "officialSourceUrl": "https://www.penghu.gov.tw/farm/home.jsp?id=81"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "警察局",
+      "name": "林樹國",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "國立交通大學資訊管理研究所博士",
+        "中央警察大學交通學系53期"
+      ],
+      "experience": [
+        "內政部警政署資訊室主任",
+        "桃園市政府警察局八德分局分局長",
+        "桃園市政府警察局大溪分局分局長",
+        "桃園市政府警察局交通警察大隊大隊長",
+        "南投縣政府警察局副局長"
+      ],
+      "remotePhotoUrl": "https://www.phpb.gov.tw/userfiles/YII8020/images/boss.jpg",
+      "officialSourceUrl": "https://www.phpb.gov.tw/home.jsp?id=18"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "警察局",
+      "name": "施秀宜",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學刑事警察學系53期畢業",
+        "國立高雄師範大學教育學院成人教育研究所組織發展與領導碩士",
+        "中央警察大學刑事警察學系66期畢業"
+      ],
+      "experience": [
+        "內政部警政署國道公路警察局督察長",
+        "高雄市政府警察局督察",
+        "內政部警政署基隆港務警察總隊副總隊長",
+        "內政部警政署保安警察第二總隊大隊長",
+        "內政部警政署保安警察第二總隊秘書",
+        "副局長 沈建仁",
+        "高雄市政府警察局防治科科長"
+      ],
+      "remotePhotoUrl": "https://www.phpb.gov.tw/images/all/phpbQRcod.png",
+      "officialSourceUrl": "https://www.phpb.gov.tw/home.jsp?id=145"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "消防局",
+      "name": "許文光",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學正科52期行政警察學系",
+        "國立中山大學管理學院公共事務管理研究所碩士",
+        "76年度特種警察乙等考試行政警察人員",
+        "97年度警正警察人員晉升警監官等訓練合格"
+      ],
+      "experience": [
+        "澎湖縣警察局馬公分局巡官",
+        "澎湖縣警察局訓練課員",
+        "澎湖縣警察局望安分局組長",
+        "澎湖縣警察局馬公分局組長",
+        "澎湖縣警察局保安民防課股長",
+        "澎湖縣警察局馬公分局副分局長",
+        "澎湖縣警察局保安警察隊隊長",
+        "澎湖縣警察局保安民防課課長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.phfd.gov.tw/home.jsp?id=100"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "衛生局",
+      "name": "陳淑娟",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "私立中國醫藥學院公共衛生系",
+        "國立臺灣大學衛生政策與管理研究所碩士",
+        "元智大學管理學院博士班科技與服務創新組博士"
+      ],
+      "experience": [],
+      "remotePhotoUrl": "https://www.phchb.gov.tw/userfiles/0310/images/%E5%B1%80%E9%95%B7%E5%A4%A7%E9%A0%AD%E7%85%A7.jpg",
+      "officialSourceUrl": "https://www.phchb.gov.tw/home.jsp?id=2"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "環境保護局",
+      "name": "蔡淇賢",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "澎湖縣政府秘書長",
+        "澎湖縣政府參議",
+        "澎湖縣政府建設處處長",
+        "澎湖縣政府農漁局副局長",
+        "澎湖縣政府行政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.phepb.gov.tw/home.jsp?id=56"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "文化局",
+      "name": "陳鈺雲",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.phhcc.gov.tw/"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "稅務局",
+      "name": "林宏城",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "東海大學公共事務管理研究所",
+        "82年公務人員高等考試二級考試",
+        "108年薦任公務人員晉升簡任官等訓練"
+      ],
+      "experience": [
+        "課員、技士、稅務員",
+        "課長、科長",
+        "副局長",
+        "到職日期",
+        "111年1月28日"
+      ],
+      "remotePhotoUrl": "https://www.phtax.gov.tw/userfiles/08/images/%E5%B1%80%E9%95%B7%E7%85%A7%E7%89%87.png",
+      "officialSourceUrl": "https://www.phtax.gov.tw/home.jsp?id=11"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "民政處",
+      "name": "許一傑",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "銘傳大學公共事務研究所碩士",
+        "國立中山大學公共事務管理研究所"
+      ],
+      "experience": [
+        "金門縣政府綜合發展處副處長",
+        "金門縣政府秘書",
+        "金門縣政府民政處副處長",
+        "金門縣大同之家主任",
+        "金門縣畜試所所長",
+        "金門縣陶瓷廠廠長",
+        "金門縣公共車船管理處處長",
+        "金門日報社社長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kccad.kinmen.gov.tw/cp.aspx?n=0A7E242B34DF489A"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "財政處",
+      "name": "陳國庭",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立中央大學財務管理學系畢業"
+      ],
+      "experience": [
+        "財政部臺灣省北區國稅局稅務員",
+        "財政部臺北市國稅局稅務員",
+        "金門縣政府財政局財務管理課課員、課長",
+        "金門縣政府財政處財務管理科科長",
+        "金門縣政府財政處副處長",
+        "金門縣稅務局副局長",
+        "金門縣稅務局局長",
+        "金門縣政府財政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kmfinance.kinmen.gov.tw/cp.aspx?n=68F6B629147622E9"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "產業發展處",
+      "name": "黃儒新",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://ed.kinmen.gov.tw/cp.aspx?n=E27B8672B65A4C7E"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "產業發展處",
+      "name": "李文堆",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://ed.kinmen.gov.tw/cp.aspx?n=506061A76BF08EFF"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "城鄉發展處",
+      "name": "吳志偉",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://urd.kinmen.gov.tw/"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "教育處",
+      "name": "黃雅芬",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.km.edu.tw/"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "工務處",
+      "name": "陳家輝",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立成功大學土木工程研究所畢"
+      ],
+      "experience": [
+        "臺北市政府市場處技士、股長、科長",
+        "桃園市政府工務局技正",
+        "金門縣政府副處長",
+        "金門畜產試驗所所長",
+        "金門縣政府教育處副處長",
+        "金門縣政府工務處副處長",
+        "金門縣政府工務處代理處長",
+        "金門縣政府工務處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://pwd.kinmen.gov.tw/Content_List.aspx?n=21F8C1ABB590BD56"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "工務處",
+      "name": "董雲馨",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "國立台灣科技大學營建工程系研究所畢業"
+      ],
+      "experience": [
+        "金門縣政府工務處科長",
+        "金門縣港務處技正、副處長",
+        "金門縣政府行政處副處長",
+        "金門縣政府簡任秘書",
+        "金門縣政府觀光處副處長",
+        "金門縣政府教育處副處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://pwd.kinmen.gov.tw/Content_List.aspx?n=6C4111E253F7ABFD"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "社會處",
+      "name": "王茲繐",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣大學社會工作學研究所碩士",
+        "國立臺灣大學社會工作學學士"
+      ],
+      "experience": [
+        "金門縣政府社會處副處長",
+        "金門縣政府社會處科長",
+        "金門縣政府社會處公職社工師",
+        "金門縣農業試驗所課員",
+        "金門縣金湖鎮公所課員",
+        "台北市政府社會局公職社工師"
+      ],
+      "remotePhotoUrl": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzAzL2NrZmlsZS8zYjVjNjc2OS03OTJiLTQzYWYtYjBiNC0yYzY2MDBkODJkZTkuanBn&n=U19fNzgzNDgzMjYuanBn",
+      "officialSourceUrl": "https://social.kinmen.gov.tw/cp.aspx?n=296A7909D04221D3"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "觀光處",
+      "name": "許績鑫",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kmtd.kinmen.gov.tw/"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "綜合發展處",
+      "name": "魏志成",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立金門技術學院電資研究所碩士"
+      ],
+      "experience": [
+        "縣府簡任秘書",
+        "縣地政局局長",
+        "縣稅務局副局長",
+        "縣府財政處科長",
+        "地政局地籍科科長"
+      ],
+      "remotePhotoUrl": "https://ws.kinmen.gov.tw/001/Upload/309/relpic/8036/16566/01562583-de24-4f44-b2e8-614a93d25069.jpg",
+      "officialSourceUrl": "https://gad.kinmen.gov.tw/cp.aspx?n=89B179A86090DE70"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "人事處",
+      "name": "錢忠直",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "臺北市監理處科員",
+        "臺北市監理處股長",
+        "法務部司法官訓練所專員",
+        "金門縣政府專員",
+        "國立金門大學主任",
+        "金門縣政府副處長",
+        "82年公務人員高等考試",
+        "103年薦任公務人員晉升簡任官等訓練"
+      ],
+      "remotePhotoUrl": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzEwL2NrZmlsZS83MzZlZmY0MC0xMWRjLTQ1MTMtOThlYS0wZDNiZTRiODAwMzEuanBn&n=5aSn6aCt54WnX0NmSGVhZGVyVTJGMVd4RVZtZi5qcGc%3d",
+      "officialSourceUrl": "https://kmpd.kinmen.gov.tw/cp.aspx?n=D30F2FE8DD0205F8"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "主計處",
+      "name": "王崑龍",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kmasd.kinmen.gov.tw/"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "政風處",
+      "name": "陳煌興",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "桃園市政府政風處主任秘書",
+        "數位發展部政風室數位產業署主任",
+        "金門縣政府政風處科長",
+        "福建金門地方法院政風室主任"
+      ],
+      "remotePhotoUrl": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzEyL2NrZmlsZS9hN2FmMjhhNC0yYWM1LTQ1MzUtOGMwMC1lMWRkMjMxZWZhYTMuanBn&n=aW1nXzU1Mjk2LkpQRw%3d%3d",
+      "officialSourceUrl": "https://ethics.kinmen.gov.tw/cp.aspx?n=068D4468B80E5CFA"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "警察局",
+      "name": "黃壬聰",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學刑事警察學系58期",
+        "中央警察大學刑事警察研究所碩士",
+        "中央警察大學犯罪防治研究所博士"
+      ],
+      "experience": [
+        "內政部警政署刑事警察局 副局長",
+        "內政部警政署秘書室 主任",
+        "新北市政府警察局刑事警察大隊 大隊長",
+        "內政部警政署刑事警察局偵查第七大隊 大隊長",
+        "內政部警政署刑事警察局電信偵查大隊 副大隊長",
+        "內政部警政署鐵路警察局刑事警察大隊 大隊長",
+        "新竹縣政府警察局刑事警察大隊 大隊長"
+      ],
+      "remotePhotoUrl": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzE0L2NrZmlsZS8zZDQwNDMxMi04MmE3LTQwMjktYmYxMC04MzZiZmNjMzU2NTIuanBn&n=Mi5qcGc%3d",
+      "officialSourceUrl": "https://kpb.kinmen.gov.tw/cp.aspx?n=6828F655B32149A6"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "警察局",
+      "name": "蘇有義",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學行政警察學系58期"
+      ],
+      "experience": [
+        "臺南市政府警察局新化分局 分局長",
+        "內政部警政署行政組 科長",
+        "新北市政府警察局民防管制中心 主任"
+      ],
+      "remotePhotoUrl": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzE0L2NrZmlsZS8yZWU2MWU4My1iYzE5LTRiOTktOTkxZC1jNWQ1ZTIzNTYwZjguanBn&n=6JiH5pyJ576pLkpQRw%3d%3d",
+      "officialSourceUrl": "https://kpb.kinmen.gov.tw/cp.aspx?n=C082D244CEB850AE"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "消防局",
+      "name": "呂英華",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "國立政治大學國家發展研究所法學博士(2004~2014)",
+        "中央警察大學警政研究所法學碩士(1996~1998)",
+        "中央警察大學刑事科學系法學士(1981~1985)"
+      ],
+      "experience": [
+        "金門縣消防局局長(111.06.30 - 迄今)",
+        "金門縣消防局副局長(110.01.16 - 111.06.29)",
+        "金門縣消防局秘書(100.01.16 - 110.01.15)",
+        "金門縣警察局保安隊長、交通隊長",
+        "金門縣警察局保安科長、行政科長",
+        "金門縣警察局金城、金湖、金寧警察所巡官",
+        "金門縣警察局烈嶼警察所所長",
+        "(民國89年金門警消分立前，於任職警察所巡官及所長期間實際執行第一線救災勤務及火災調查工作)"
+      ],
+      "remotePhotoUrl": "https://ws.kinmen.gov.tw/001/Upload/315/relpic/8249/13748/f2e83789-8835-41c9-9449-2a50e511a9bd.jpg",
+      "officialSourceUrl": "https://kmfb.kinmen.gov.tw/cp.aspx?n=2A5C46AAFFE1B498"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "消防局",
+      "name": "陳國瑋",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "國立金門大學防災與永續研究所工學碩士(2009~2011)",
+        "中央警察大學64期消防系學士(1995~1999)"
+      ],
+      "experience": [
+        "金門縣消防局副局長(113.07.01 &ndash; 迄今)",
+        "金門縣消防局大隊長(99.09.01 &ndash; 113.06.30)",
+        "金門縣消防局課長(94.07.20 &ndash; 99.08.31)",
+        "金門縣消防局副大隊長(92.12.01 &ndash; 94.07.19)",
+        "金門縣消防局分隊長、課員(89.05.09 &ndash; 92.11.30)",
+        "金門縣警察局消防隊巡官(88.07.01 &ndash; 89.05.08)"
+      ],
+      "remotePhotoUrl": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzE1L2NrZmlsZS8zODNiYTRiNy0xMTA3LTRjZDQtOTYxYy0xMjgwMGRjNmFiZWIuanBn&n=SU0uanBn",
+      "officialSourceUrl": "https://kmfb.kinmen.gov.tw/cp.aspx?n=4F26243642F136F5"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "衛生局",
+      "name": "李金治",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://phb.kinmen.gov.tw/"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "衛生局",
+      "name": "蔡其衡",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "國立中興大學獸醫學系碩士"
+      ],
+      "experience": [
+        "金門縣衛生局技士",
+        "金門縣衛生局醫事科科長",
+        "金門縣衛生局疾病管制科科長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://phb.kinmen.gov.tw/cp.aspx?n=27D288072B78472C"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "環境保護局",
+      "name": "楊建立",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzE3L2NrZmlsZS9lZDI2NmZhYi04MTQwLTQ4OGEtYWYzNi1lYzJkNDQ1YzA5NTUuanBn&n=RFNDMDkwOTAuSlBH",
+      "officialSourceUrl": "https://kepb.kinmen.gov.tw/cp.aspx?n=AC79DA06C6FD0D9F"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "環境保護局",
+      "name": "楊忠盛",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "台灣大學環境工程研究所畢",
+        "東海大學環境科學系畢"
+      ],
+      "experience": [
+        "金門縣環境保護局副局長",
+        "金門縣環境保護局空保科科長",
+        "金門縣環境保護局第二科科長(水污染、土壤污染、海洋污染、毒性化學物質及環境衛生)",
+        "金門縣自來水廠工務課課長",
+        "金門縣自來水廠污水課課長",
+        "金門縣自水水廠技士",
+        "111年薦任公務人員晉升簡任官等訓練及格",
+        "87年特種考試臺灣省及福建省基層公務人員考試三等考試"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kepb.kinmen.gov.tw/cp.aspx?n=104A3D592FA2E4A2"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "文化局",
+      "name": "陳榮昌",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://cabkc.kinmen.gov.tw/BarcodeImage?url=https%3a%2f%2fcabkc.kinmen.gov.tw%2farchive%3fuid%3d4",
+      "officialSourceUrl": "https://cabkc.kinmen.gov.tw/archive?uid=4"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "文化局",
+      "name": "李海瑩",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://cabkc.kinmen.gov.tw/BarcodeImage?url=https%3a%2f%2fcabkc.kinmen.gov.tw%2farchive%3fuid%3d153",
+      "officialSourceUrl": "https://cabkc.kinmen.gov.tw/archive?uid=153"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "地政局",
+      "name": "關嘉荣",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "逢甲大學都市計畫研究所"
+      ],
+      "experience": [
+        "金門縣政府 約僱人員",
+        "苗栗縣政府 技士、課長",
+        "金門縣政府 課長、科長",
+        "金門縣養護工程所 所長",
+        "金門縣地政局 副局長",
+        "金門縣政府財政處 副處長",
+        "金門縣地政局 局長",
+        "TEL：082-321177 #63101"
+      ],
+      "remotePhotoUrl": "https://land.kinmen.gov.tw/archive/image/VlRFNVprNUVVVEpOUkZVd1QxUk5kVTVVWnpSTmVsVjRUbXBaZWk0Mk1ESTJPREEyTlRFPS43NTM0MDI1Njk=.jpg",
+      "officialSourceUrl": "https://land.kinmen.gov.tw/article/%E5%B1%80%E9%95%B7%E4%BB%8B%E7%B4%B9"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "地政局",
+      "name": "蔡怡豪",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺北科技大學土木工程系土木與防災博士"
+      ],
+      "experience": [
+        "金門縣金寧鄉公所技士",
+        "金門縣政府工務處技正",
+        "國立金門大學組長",
+        "金門縣地政局副局長",
+        "TEL：082-321177 #63102",
+        "回上頁",
+        "下一筆",
+        "上一筆"
+      ],
+      "remotePhotoUrl": "https://land.kinmen.gov.tw/archive/image/QUEuNjQ4ODE0OTgw.png",
+      "officialSourceUrl": "https://land.kinmen.gov.tw/article/%E5%89%AF%E5%B1%80%E9%95%B7%E4%BB%8B%E7%B4%B9"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "稅務局",
+      "name": "葉于綺",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "國立高雄應用科技大學企業管理系畢業"
+      ],
+      "experience": [
+        "金門縣稅務局 局長",
+        "金門縣稅局 副局長",
+        "金門縣政府 財政處副處長",
+        "金門縣稅務局 科長",
+        "金門縣政府 財政局 科長",
+        "金門縣政府 財政局 課長",
+        "財政部臺灣省北區國稅局 稅務員",
+        "財政部臺北市國稅局 稅務員"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kmtax.kinmen.gov.tw/cp.aspx?n=9D2498051AD2F2D4"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "港務處",
+      "name": "陳志昕",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣大學應用力學研究所碩士畢業",
+        "國立清華大學環境與文化資源學系碩士畢業",
+        "逢甲大學交通工程與管理學系",
+        "國立成功大學交通管理(科學)學系大學畢業",
+        "國立臺灣科技大學營建工程學系碩士畢業",
+        "國立金門大學企業管理學系"
+      ],
+      "experience": [
+        "金門縣港務處技士",
+        "金門縣港務處技正兼課長",
+        "金門縣港務處課長",
+        "金門縣港務處副處長",
+        "副處長：",
+        "行政課課長：葉庭",
+        "新北市政府農業局技士",
+        "新北市政府綠美化環境景觀處課長"
+      ],
+      "remotePhotoUrl": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzI2L2NrZmlsZS84MTgwYWU4Mi1kNDgzLTQzYzktODEyMS1lOTVkYjY1Y2YyMWYuanBn&n=YThlZGZiYjEtNTdkZC00NDJhLTg1YTYtNzZhZjlkMzk1M2ZhLmpwZw%3d%3d",
+      "officialSourceUrl": "https://harbor.kinmen.gov.tw/cp.aspx?n=12A632EE450B448C"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "民政社會處",
+      "name": "曾玉花",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "銘傳大學公共事務學系碩士畢業",
+        "國立空中大學生活(應用)科學系大學畢業",
+        "國立臺北護理專科學校護理助產科五專畢業"
+      ],
+      "experience": [
+        "連江縣衛生局局長",
+        "連江縣政府行政處處長",
+        "連江縣政府秘書",
+        "連江縣衛生局秘書",
+        "連江縣衛生局疾病管制課課長",
+        "連江縣衛生局護理督導員"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20210901085115.jpg",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371030000A0001"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "教育處",
+      "name": "王禮民",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺北教育大學教育政策與管理碩士研究所在職進修專班",
+        "國立中興大學畢業"
+      ],
+      "experience": [
+        "連江縣立東引國民中小學校長",
+        "連江縣立中正國民中小學校長",
+        "連江縣立東引國民中小學輔導主任",
+        "連江縣立東引國民中小學組長"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20230221141040.jpg",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371030000A0003"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "產業發展處",
+      "name": "林志豐",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "銘傳大學觀光管理系碩士"
+      ],
+      "experience": [
+        "連江縣政府人事室課長",
+        "連江縣觀光局課長",
+        "連江縣政府縣長室秘書",
+        "連江縣港務處處長"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20211001090803.jpg",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371030000A0004"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "工務處",
+      "name": "劉尚儒",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣海洋大學河海工程學系碩士"
+      ],
+      "experience": [
+        "連江縣政府工務處副處長 108/12-112/02",
+        "連江縣政府工務處技正 106/04-108/12",
+        "經濟部水利署正工程司 101/08-106/04",
+        "連江縣政府工務局課長 98/08-101/08",
+        "連江縣政府工務局技士 94/07-98/08"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20230217144744.jpg",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371030000A0005"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "文化處",
+      "name": "吳曉雲",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "銘傳大學公共事務研究所"
+      ],
+      "experience": [
+        "文化局專員",
+        "文化局課長",
+        "馬祖日報社編輯主任",
+        "馬祖日報社編輯",
+        "馬祖日報社校對"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20160929152800.jpg",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371030000A0009"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "行政處",
+      "name": "陳明傑",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學61期刑事警察學系畢業",
+        "中央警察大學刑事警察學系研究所畢業"
+      ],
+      "experience": [
+        "臺北市政府警察局刑事警察大隊分隊長",
+        "臺北市政府警察局文山第一分局復興派出所",
+        "臺北市政府警察局中正第二分局思源街派出所所長",
+        "臺北市政府警察局大安分局瑞安街派出所",
+        "臺北市政府警察局中山分局長安東路派出所所長",
+        "內政部警政署警務正、專員",
+        "新北市政府警察局交通警察大隊副大隊長",
+        "新北市政府警察局樹林、永和分局副分局長"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20260304153157.jpg",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371030000A0010"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "人事處",
+      "name": "陳菁萍",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "銘傳大學公共事務學系碩士畢業",
+        "91年公務人員高等考試三級考試一般民政",
+        "89年公務人員普通考試一般民政",
+        "111年薦任公務人員晉升簡任官等訓練"
+      ],
+      "experience": [
+        "連江縣政府人事處長",
+        "連江縣衛生局主任",
+        "連江縣衛生福利局主任",
+        "連江縣消防局主任",
+        "連江縣政府科長",
+        "福建省連江縣政府課長",
+        "福建省連江縣立中正國民中小學人事管理員",
+        "福建省連江縣大同之家主任"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20250205110014.jpg",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371030000A0011"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "主計處",
+      "name": "劉秀玲",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "私立銘傳管理學院會計系大學畢業"
+      ],
+      "experience": [
+        "福建省連江縣北竿鄉公所主計室主任",
+        "連江縣政府主計處副處長"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20260717145002.png",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371030000A0012"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "政風處",
+      "name": "羅國威",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "私立東吳大學法律學系畢業"
+      ],
+      "experience": [
+        "國營臺灣鐵路股份有限公司政風處處長",
+        "臺北市政府政風處專門委員",
+        "內政部政風處科長",
+        "核能研究所政風室科長",
+        "新竹縣政府政風處副處長",
+        "臺灣新竹地方檢察署政風室主任",
+        "桃園市政府政風處科長"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20250804090231.jpg",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371030000A0013"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "警察局",
+      "name": "孫成儒",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學行政警察系",
+        "警大警政研究所碩士"
+      ],
+      "experience": [
+        "內政部警政署後勤組組長",
+        "內政部警政署警察通訊所所長",
+        "內政部警政署 保防組 副組長",
+        "高雄市政府警察局鳳山分局長",
+        "高雄市政府警察局前鎮分局長",
+        "高雄市政府警察局林園分局長",
+        "高雄市政府警察局岡山分局長",
+        "高雄市政府警察局湖內分局長"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20260121092331.jpg",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371030000A0015"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "消防局",
+      "name": "曹典鈺",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "台灣警察專科學校127期警員班",
+        "中央警察大學正科64期2隊消防組畢業",
+        "銘傳大學社會科學院公共事務學系碩士"
+      ],
+      "experience": [
+        "連江縣警察局警員",
+        "刑事承辦人、技士",
+        "保安隊副隊長",
+        "連江縣消防局秘書",
+        "連江縣消防局副局長"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20210118113234.jpg",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371042000C"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "衛生局",
+      "name": "陳美金",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "銘傳大學觀光研究所畢業"
+      ],
+      "experience": [
+        "連江縣自來水廠廠長",
+        "連江縣馬祖酒廠廠長",
+        "連江縣政府企劃室專員",
+        "連江縣監理所所長",
+        "連江縣衛生局藥師、課長",
+        "連江縣立醫院藥師"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20210901085320.jpg",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371043600I"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "財政稅務局",
+      "name": "陳歲金",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "國立空中大學商學系"
+      ],
+      "experience": [
+        "連江縣政府主計室科員",
+        "連江縣衛生局會計員，會計室主任",
+        "連江縣政府主計室專員",
+        "連江縣地方法院會計室主任",
+        "連江縣財政稅務局秘書"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20180717101334.jpg",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371030000A0002"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "環境資源局",
+      "name": "陳忠義",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "台北工專畢業、銘傳大學研究所畢業"
+      ],
+      "experience": [
+        "連江縣政府工務處處長",
+        "連江縣工務局課長",
+        "連江縣監理所所長",
+        "連江縣自來水廠廠長",
+        "連江縣工務局技正"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20230216084102.jpg",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371030000A0008"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "交通旅遊局",
+      "name": "陳如嵐",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣海洋大學河海工程學系碩士班畢業"
+      ],
+      "experience": [
+        "連江縣交通旅遊局局長(1140317- )",
+        "連江縣交通旅遊局科員(1120401-1140316)",
+        "連江縣北竿鄉公所鄉長(1060101-1111224)",
+        "福建省連江縣北竿鄉公所鄉長(1031225-1051231)"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20250317170820.jpg",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371030000A0007"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "地政局",
+      "name": "陳奕誠",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "地政領域：國立中興大學地政系畢業(民國82年畢)",
+        "法律領域：國防管理學院法律學研究所法學碩士",
+        "(自費生、一般生) (主攻刑事訴訟法)",
+        "法政領域：文化大學中山學術研究所博士班肄業"
+      ],
+      "experience": [
+        "地政領域：",
+        "連江縣地政局副局長",
+        "連江縣地政事務所課員、課長、主任",
+        "台北縣市地政事務所登簿、初審、複審、課長",
+        "司法領域：",
+        "地方檢察署檢察事務官",
+        "地方法院少年調查保護官",
+        "地檢署書記官"
+      ],
+      "remotePhotoUrl": "https://www.matsu.gov.tw/Other/c-20230111110215.jpg",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371041500A"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "港務處",
+      "name": "黃騰毅",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.matsuport.gov.tw/"
+    },
+    {
+      "citySlug": "lienchiang",
+      "bureauName": "主計處",
+      "name": "游玲巧",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.matsu.gov.tw/chhtml/government/371030000A/22?qdptid=371030000A0012"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "衛生局",
+      "name": "張秀君",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "| 國立屏東科技大學EMBA研究所",
+        "高雄醫學大學護理系"
+      ],
+      "experience": [
+        "| 屏東縣政府衛生局副局長",
+        "衛福部護理及健康照護司科長",
+        "臺北市中正區健康服務中心主任",
+        "屏東縣政府衛生局醫政科長",
+        "110年屏東縣優良公務員",
+        "103年全國護理專業奉獻獎"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/82/relpic/10274/19219/ae265ba0-77d0-49ac-8b12-ab44e6d516bf.jpg",
+      "officialSourceUrl": "https://www.ptshb.gov.tw/cp.aspx?n=65D048B661A5E473"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "環境保護局",
+      "name": "顏幸苑",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "淡江大學 水資源及環境工程研究所 博士",
+        "淡江大學 水資源及環境工程研究所 碩士",
+        "中山大學 公共事務管理研究所 碩士",
+        "雲林科技大學 應用外語研究所 碩士",
+        "高雄工專 化工科 副學士"
+      ],
+      "experience": [
+        "高苑科技大學 專任教授",
+        "成功大學 兼任教授",
+        "經濟部水利署 正工程司",
+        "宜蘭縣環保局 技士",
+        "行政院環保署 技佐",
+        "國家考試與證照： | 1. 衛生環保技術高考第一名",
+        "環工技師高考及格",
+        "衛生環保技術普考及格"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/45/relpic/10401/26081/84160c30-32f8-4de4-a8f9-0fd94f2d64fb.jpg",
+      "officialSourceUrl": "https://www.ptepb.gov.tw/cp.aspx?n=18DABA486FE77FE0"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "人事處",
+      "name": "陳惠蓉",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺北護理學院醫護管理學系畢業"
+      ],
+      "experience": [
+        "高雄市政府人事處主任秘書",
+        "高雄市政府人事處專門委員",
+        "高雄市政府衛生局人事室主任",
+        "高雄市政府勞工局人事室主任",
+        "高雄市政府環境保護局人事室主任",
+        "高雄市政府人事處科長"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/32/relpic/7391/62313/3f8b8536-f883-487e-8bb5-fe7f53a501a2.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/planpop/cp.aspx?n=4D18C50CAF21F30D"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "勞動暨青年發展處",
+      "name": "李雨蓁",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "| 國立高雄師範大學跨領域藝術研究所",
+        "國立成功大學工業設計學系"
+      ],
+      "experience": [
+        "| 台灣基進中央組織部主任",
+        "立法委員陳柏惟團隊執行長",
+        "立法委員林靜儀競選團隊執行總幹事",
+        "高雄好過日創辦人/理事長",
+        "鳳山好厝邊城市想望誌發行人"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/26/relpic/6941/4793/7ae8a7e0-86de-41ab-869f-e53acc337bba.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/planlab/cp.aspx?n=1B5D693DA346D752"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "財稅局",
+      "name": "程俊",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "輔大法律系、東吳政治學研究所"
+      ],
+      "experience": [
+        "屏東縣政府財稅局局長",
+        "2022/01/30",
+        "3599",
+        "關於我們",
+        "機關介紹",
+        "聯絡資訊",
+        "交通資訊",
+        "公告資訊"
+      ],
+      "remotePhotoUrl": "https://www.pttb.gov.tw/App_File/File.ashx?vt=AE5BE4C72CEBB7E9&file=38488E6320E0748EF1B3BBDCD078C9E84214688585F2FF22A340915F2BCBCCECF3E5C66B857E467BF10B400BC5370A759B35EE47C767626C5C6648EE969C06E4",
+      "officialSourceUrl": "https://www.pttb.gov.tw/tw/main/menuContent.aspx?menuid=CF6A7A9C8B0DB8C3",
+      "note": "屏東縣政府原財政處與稅務局於 2018 年合併改制為財稅局"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "教育處",
+      "name": "陳國祥",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.ptc.edu.tw/"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "社會處",
+      "name": "劉美淑",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.pthg.gov.tw/planstp/"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "文化處",
+      "name": "吳明榮",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cultural.pthg.gov.tw/"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "長期照護處",
+      "name": "陳桂敏",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.pthg.gov.tw/care/"
+    }
+  ],
+  "execOverrides": []
+}

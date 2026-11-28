@@ -1,0 +1,1402 @@
+{
+  "scrapedAt": "2026-11-28T06:09:54.034Z",
+  "bureauLeaders": [
+    {
+      "citySlug": "pingtung",
+      "bureauName": "行政暨研考處",
+      "name": "王品晴",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立中正大學政治學系",
+        "國立屏東高中",
+        "中正國中",
+        "歸來國小"
+      ],
+      "experience": [
+        "屏東縣政府 發言人",
+        "屏東縣政府 縣長室主任",
+        "屏東縣政府 縣長室秘書",
+        "蔡英文總統競選辦公室青年發展部專員",
+        "歸來社區青年工作隊長"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/215/relpic/19856/47063/c55ef7a4-3a6b-4dec-ac0e-3d7080b4d0e0.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/planra/cp.aspx?n=BB69C06391F86F6B"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "政風處",
+      "name": "張茂泉",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立成功大學財務金融研究所"
+      ],
+      "experience": [
+        "國軍退除役官兵輔導委員會政風處副處長",
+        "法務部廉政署南部地區調查組副組長",
+        "法務部廉政署南部地區調查組專門委員"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/31/relpic/7316/63019/ea260c6b-3b17-40dc-bf16-3b80516c1c59.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/plancse/cp.aspx?n=2A3BFF5F05B9DCE3"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "農業處",
+      "name": "李永文",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立中興大學獸醫微生物研究所碩士"
+      ],
+      "experience": [
+        "屏東縣政府畜產科科長",
+        "屏東縣動物防疫所所長",
+        "屏東縣政府農業處副處長",
+        "屏東縣政府農業處處長"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/22/relpic/6641/38282/954fc9b8-2d0f-4ffc-bfd6-f40ed35c1380.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/plancib/cp.aspx?n=E005354AD1A33B7E"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "城鄉發展處",
+      "name": "倪國鈞",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立成功大學都市計劃研究所"
+      ],
+      "experience": [
+        "屏東縣政府城鄉發展處副處長",
+        "屏東縣政府交通旅遊處副處長",
+        "屏東縣政府城鄉發展處科長",
+        "雲林縣政府城鄉發展處科長",
+        "宜蘭縣政府建設處技士",
+        "新竹市政府都市發展局聘用規劃師"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.pthg.gov.tw/planeab/cp.aspx?n=90586F8A7E5F4397"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "民政處",
+      "name": "鄭文智",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立中正大學政治學碩士"
+      ],
+      "experience": [
+        "國會助理",
+        "總統府諮議",
+        "屏東縣政府秘書",
+        "屏東縣政府縣長室主任"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/17/ckfile/8eab95b1-0a82-4cd9-a3a8-cd7d7808b60a.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/plancab/cp.aspx?n=466A326BE468D269"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "農業處",
+      "name": "藍謙",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "國立屏東大學不動產經營所碩士"
+      ],
+      "experience": [
+        "台南市政府佳里地政事務所課員",
+        "台南市政府地政局地籍科員",
+        "屏東縣政府地政處地價、重劃及地用科員",
+        "屏東縣政府農業處專員",
+        "屏東縣政府農業處產銷科長",
+        "屏東縣政府農業處農企科長",
+        "屏東縣政府農業處副處長"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/22/relpic/6641/38369/5d2e88a2-ca45-4141-bfc5-5570b9d91ab3.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/plancib/cp.aspx?n=3BA7728EBCA859C5"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "民政處",
+      "name": "楊新發",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "大學畢業"
+      ],
+      "experience": [
+        "屏東縣政府行政處法制專員",
+        "屏東縣政府行政處庶務科科長",
+        "屏東縣政府秘書",
+        "屏東縣政府行政處副處長"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/17/ckfile/ad0dae3c-ce18-4552-9436-e8b56d0ee3fd.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/plancab/cp.aspx?n=3A1A1368FC516DC4"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "傳播暨國際事務處",
+      "name": "蕭裕隆",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "義守大學土木工程學系學士"
+      ],
+      "experience": [
+        "屏東縣傳播暨國際事務處 副處長",
+        "屏東縣交通旅遊處觀光管理科 科長",
+        "屏東縣觀光傳播處觀光發展科 科長",
+        "屏東縣地政處 技士"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.pthg.gov.tw/plantou/cp.aspx?n=37FE7D0E8B36BA7F"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "工務處",
+      "name": "林洋助",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立屏東科技大學-土木工程(學)系碩士畢業"
+      ],
+      "experience": [
+        "屏東縣文化資產保護所主任",
+        "屏東縣政府工務處公園管理科科長",
+        "屏東縣政府工務處養護科科長",
+        "處 長 的 話： 本處職司屏東縣道路、橋梁、營建及公園管理等重大工程，期盼同仁秉持同理心，以安全第一、品質至上、專業考量、效能第一辦理各項工作，鄉親以監督政府"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/21/relpic/6566/4523/f6247b0e-d381-4031-844f-e18a7a5e4a3b.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/planpwb/cp.aspx?n=D9F076D925FC2915"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "客家事務處",
+      "name": "謝俊明",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立屏東師範學院初等教育系學士",
+        "國立台東大學特教系碩士"
+      ],
+      "experience": [
+        "屏東縣建國國小教師、組長、主任、代理校長",
+        "屏東縣唐榮國小主任",
+        "屏東縣竹田鄉竹田國小校長",
+        "屏東縣竹田鄉西勢國小校長",
+        "玩客庒 讀六堆 愛客家",
+        "讓屏東成為最美的客家城市"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/28/relpic/7091/45876/e6a4fedc-a713-49ef-b574-2c6f623c36a1.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/planhab/cp.aspx?n=7557A5E54D95CA84"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "主計處",
+      "name": "黃卉宇",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "淡江大學會計學系畢業",
+        "國立屏東科技大學高階經營管理學程碩士"
+      ],
+      "experience": [
+        "國立中山大學主計室薦任第9 職等至簡任第10 職等主任(11103-11401)",
+        "國立科學工藝博物館主計室薦任第9職等主任(11004-11103)",
+        "國立海洋生物博物館主計室薦任第9職等主任(10607-11004)",
+        "國立屏東科技大學主計室薦任第8職等至第9職等組長(10501-10607)",
+        "屏東縣政府主計處科長 （9401-10501）",
+        "屏東縣車城鄉、泰武鄉公所主任、屏東縣潮州鎮潮州國民小學主任（8409-9401）",
+        "行政院主計總處科員、屏東縣立中正國民中學佐理員(8006-8309)",
+        "府內分機號碼: 6700",
+        "服務專線: (08)7323657",
+        "電子服務"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.pthg.gov.tw/planfas/cp.aspx?n=E172E8B61AE3ABB8"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "地政處",
+      "name": "陳錦屏",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立政治大學地政系學士"
+      ],
+      "experience": [
+        "高雄市前鎮地政事務所課員",
+        "台北市政府地政處地價科技士",
+        "屏東縣政府地政處地用科科員",
+        "屏東縣政府地政處徵收課長",
+        "屏東縣政府地政處地權科、地用科、地籍科等科科長",
+        "屏東縣政府地政處副處長",
+        "民國99年榮獲行政院模範公務人員",
+        "民國100年榮獲內政部第16 屆地政貢獻獎"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/23/ckfile/b3fe0831-6752-4a96-9e21-e84236ec393a.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/plantpp/cp.aspx?n=D3EA2998E3F9B4CE"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "地政處",
+      "name": "林皓純",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "曾任台糖公司",
+        "屏東縣潮州地政事務所",
+        "屏東縣政府地政處重劃科科長",
+        "屏東縣枋寮、里港地政事務所主任",
+        "地政"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/23/relpic/6716/39816/b6d476ac-89ca-4425-a788-e5284fd6d0df.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/plantpp/cp.aspx?n=A94A355DF0038A08"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "社會處",
+      "name": "的話",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.pthg.gov.tw/planjdp/cp.aspx?n=CB3E9047A7C84DD1"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "消防局",
+      "name": "李彬正",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警官學校消防學系"
+      ],
+      "experience": [
+        "屏東縣警察局消防警察隊分隊長",
+        "屏東縣警察局消防警察隊組長",
+        "屏東縣消防局大隊長",
+        "屏東縣政府消防局秘書",
+        "屏東縣政府消防局副局長",
+        "屏東縣政府消防局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/16/relpic/6191/3798/f2990b96-3665-45a5-8482-254de5f14628.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/planfbt/cp.aspx?n=88BF625EEA9047A6"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "交通旅遊處",
+      "name": "黃國維",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立中山大學公共事務管理研究所碩士"
+      ],
+      "experience": [
+        "觀光傳播處副處長",
+        "屏東縣政府觀光傳播處觀光發展科長",
+        "屏東縣政府勞工處勞福科長",
+        "屏東縣政府地政處重劃科長"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/OldFile/RelPic/News/87192/635657469005865777.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/traffic/cp.aspx?n=D5247CC71F280F28"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "警察局",
+      "name": "甘炎民",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學58期",
+        "國立中正大學犯罪防治研究所碩士",
+        "國立中正大學犯罪防治研究所博士"
+      ],
+      "experience": [
+        "警政署署長辦公室主任",
+        "警政署國際組副組長",
+        "台南市政府警察局永康分局長",
+        "台南市政府警察局第四分局長",
+        "台南市政府警察局佳里分局長",
+        "台南市政府警察局學甲分局長",
+        "刑事警察局國際刑警科長",
+        "刑事警察局司法科長",
+        "嘉義市政府警察局第二分局長",
+        "雲林縣政府警察局西螺分局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/221/relpic/20454/47363/19d8c168-5d7b-414f-a536-663c68742caf.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/PCPB/cp.aspx?n=19506BCA523858E9"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "警察局",
+      "name": "賴吉雄",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學刑事警察學系50期",
+        "國立中山大學政治學研究所"
+      ],
+      "experience": [
+        "花蓮縣警察局副局長。",
+        "內政部警政署後勤組科長。",
+        "高雄市政府警察局後勤科科長。"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/221/relpic/20454/47362/b9043f42-62c1-418c-8f83-ad79e50156ea.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/PCPB/cp.aspx?n=AA657727AC4064C7"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "警察局",
+      "name": "蘇榮明",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學行政警察學系61期",
+        "私立淡江大學研究所畢業"
+      ],
+      "experience": [
+        "連江縣警察局副局長。",
+        "內政部警政署後勤組科長。",
+        "臺南市政府警察局督察室督察。"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/221/relpic/20454/47362/36e5e2b6-6df3-4f79-96f0-7febadd4c22a.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/PCPB/cp.aspx?n=AA657727AC4064C7"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "秘書處",
+      "name": "王玉芬",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府秘書處）"
+      ],
+      "experience": [
+        "現任臺北市政府秘書處處長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/332/relpic/31814/9550118/99b0b09f-276f-4e8d-9a81-92356492f130@710x470.png",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=27B61C299444F306"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "民政局",
+      "name": "陳永德",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府民政局）"
+      ],
+      "experience": [
+        "現任臺北市政府民政局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/334/relpic/31814/8906066/06ba07ff-58bb-43d8-9d0d-295967a91484@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=F1D103F8E6478C7C"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "財政局",
+      "name": "胡曉嵐",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府財政局）"
+      ],
+      "experience": [
+        "現任臺北市政府財政局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/304/relpic/31814/9057715/80555ab7-3ca6-47f4-a411-2d28f46a9262@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=D94CE6409ABD285D"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "教育局",
+      "name": "湯志民",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府教育局）"
+      ],
+      "experience": [
+        "現任臺北市政府教育局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/342/relpic/31814/8909351/de37e88d-5acc-493c-9954-613b4a166c1f@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=A86235D08257A061"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "工務局",
+      "name": "黃一平",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府工務局）"
+      ],
+      "experience": [
+        "現任臺北市政府工務局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/344/relpic/31814/8908589/9de003ca-502e-4d38-b746-08ef526329af@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=AFF3385778DDC9E3"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "社會局",
+      "name": "姚淑文",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府社會局）"
+      ],
+      "experience": [
+        "現任臺北市政府社會局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/358/relpic/31814/8909230/ff035b59-c02f-4a43-86ff-973ab438f6cc@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=11D26C260A8002EF"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "警察局",
+      "name": "林炎田",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府警察局）"
+      ],
+      "experience": [
+        "現任臺北市政府警察局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/360/relpic/31814/9529027/aaa04437-5d83-4118-b1a8-8bb1ce57ce93@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=E865A539733F369F"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "衛生局",
+      "name": "黃建華",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府衛生局）"
+      ],
+      "experience": [
+        "現任臺北市政府衛生局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/684/relpic/31814/9258303/a23b05da-a6c7-4af8-92f0-6c0159f686e8@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=8C181B1161853DA8"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "環境保護局",
+      "name": "徐世勲",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府環境保護局）"
+      ],
+      "experience": [
+        "現任臺北市政府環境保護局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/363/relpic/31814/4896935/d722d1aa-bc93-4b8d-82c9-75e2e7fbe955@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=5BF7A5B49BD6F87A"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "主計處",
+      "name": "蘇文樹",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府主計處）"
+      ],
+      "experience": [
+        "現任臺北市政府主計處處長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/367/relpic/31814/9324432/6d6a41bd-9991-4cdb-8b05-a964b92a4527@710x470.png",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=45152F490C91FFC3"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "人事處",
+      "name": "張翠娟",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府人事處）"
+      ],
+      "experience": [
+        "現任臺北市政府人事處處長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/369/relpic/31814/9555970/6e1bf45f-d4f2-4cce-9a2a-777e34b1a4ac@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=7DA048A7836100F5"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "研究發展考核委員會",
+      "name": "殷瑋",
+      "title": "主任委員",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府研究發展考核委員會）"
+      ],
+      "experience": [
+        "現任臺北市政府研究發展考核委員會主任委員"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/371/relpic/31814/8137863/0b18cc23-56b6-41c4-bf54-19e7e4ed910a@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=795CB1B9621EDDC8"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "臺北自來水事業處",
+      "name": "范煥英",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北自來水事業處）"
+      ],
+      "experience": [
+        "現任臺北自來水事業處處長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/306/relpic/31814/8909787/9ab309a8-31b7-4f10-9c56-f7791dc53c8a@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=17B1C0DF6D5D08A7"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "交通局",
+      "name": "謝銘鴻",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府交通局）"
+      ],
+      "experience": [
+        "現任臺北市政府交通局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/390/relpic/31814/4897023/6811182571@710x470.png",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=F2AD0F9558A4A0D2"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "政風處",
+      "name": "吳滄俯",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府政風處）"
+      ],
+      "experience": [
+        "現任臺北市政府政風處處長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/377/relpic/31814/9520452/b38ef100-d7a3-4b26-8547-0c473266f144@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=BA753C1328CBEFDA"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "臺北翡翠水庫管理局",
+      "name": "周伯愷",
+      "title": "代理局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北翡翠水庫管理局）"
+      ],
+      "experience": [
+        "現任臺北翡翠水庫管理局代理局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/384/relpic/31814/9698950/4c79e0ba-539c-49d2-971b-0fe16afa18c7@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=8931B2C2BA9CBDC1"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "都市發展局",
+      "name": "簡瑟芳",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府都市發展局）"
+      ],
+      "experience": [
+        "現任臺北市政府都市發展局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/328/relpic/31814/9284879/da04e176-c75c-40ed-a82c-71602240d491@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=559E9B6F907BD404"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "消防局",
+      "name": "莫懷祖",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府消防局）"
+      ],
+      "experience": [
+        "現任臺北市政府消防局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/691/relpic/31814/8909866/995c42ef-052a-4ee5-87ee-1459aa736a83@710x470.png",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=E16EAC87C6B052CE"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "文化局",
+      "name": "蔡詩萍",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府文化局）"
+      ],
+      "experience": [
+        "現任臺北市政府文化局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/686/relpic/31814/8910121/83782b62-5463-43fc-a021-605bd9ecee31@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=8F0972C8F4B799BC"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "客家事務委員會",
+      "name": "吳文德",
+      "title": "主任委員",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府客家事務委員會）"
+      ],
+      "experience": [
+        "現任臺北市政府客家事務委員會主任委員"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/380/relpic/31814/9375549/885f8f13-20ef-4ef4-9dbc-b31ff0235f1d@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=2FBA507F779E55F1"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "觀光傳播局",
+      "name": "余祥",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府觀光傳播局）"
+      ],
+      "experience": [
+        "現任臺北市政府觀光傳播局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/308/relpic/31814/9376986/e006581a-6fb5-4017-b6ab-d308dc0828cc@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=DEA53E76DA379D7E"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "產業發展局",
+      "name": "陳俊安",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府產業發展局）"
+      ],
+      "experience": [
+        "現任臺北市政府產業發展局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/301/relpic/31814/8909845/dada5eb0-1cbf-47b4-aee7-f81d880b7f94@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=92499F21AD556A70"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "公務人員訓練處",
+      "name": "何雅娟",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府公務人員訓練處）"
+      ],
+      "experience": [
+        "現任臺北市政府公務人員訓練處處長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/386/relpic/31814/8369642/86a0a39f-4a97-4f88-90e1-72c610062709@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=48F7DB1AD4A53A2E"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "地政局",
+      "name": "王瑞雲",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府地政局）"
+      ],
+      "experience": [
+        "現任臺北市政府地政局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/305/relpic/31814/9387255/d579f219-5879-4eb7-9bde-14b1ecf6a8e1@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=6B52E9462AE32ED9"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "兵役局",
+      "name": "李治安",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府兵役局）"
+      ],
+      "experience": [
+        "現任臺北市政府兵役局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/365/relpic/31814/4896593/09c7ae5b-143d-4a09-b885-052641874c59@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=AC11EBB1D73FE7A3"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "資訊局",
+      "name": "趙式隆",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府資訊局）"
+      ],
+      "experience": [
+        "現任臺北市政府資訊局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/309/relpic/31814/8907608/4b3e9077-a2c5-4511-baa3-cbd65d920848@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=0B202552D32B6E58"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "體育局",
+      "name": "游竹萍",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府體育局）"
+      ],
+      "experience": [
+        "現任臺北市政府體育局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/340/relpic/31814/9375142/bd646b82-0836-48db-9864-213466e56d9b@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=46CA50C3AE1E522E"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "法務局",
+      "name": "連堂凱",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府法務局）"
+      ],
+      "experience": [
+        "現任臺北市政府法務局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/375/relpic/31814/8908387/09ed8ecd-5e88-44cf-ad70-bb732e10389d@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=B3E8E3EF865EB0A2"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "勞動局",
+      "name": "王秋冬",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府勞動局）"
+      ],
+      "experience": [
+        "現任臺北市政府勞動局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/307/relpic/31814/9375158/6363fe87-7aca-49ad-8b18-a5bd3c71ad03@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=63F84E311F13FDF9"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "青年局",
+      "name": "周羿希",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "詳見臺北市政府機關首長專區（臺北市政府青年局）"
+      ],
+      "experience": [
+        "現任臺北市政府青年局局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/854/relpic/31814/9375825/12def774-bbc2-40b2-ae5e-f6d4c3e8bea3@710x470.jpg",
+      "officialSourceUrl": "https://www.gov.taipei/News_Content_Leader.aspx?n=1E25E56D8B12C862&sms=7CAF6BD4D3E48630&s=F4855350CDC7DF39"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "民政處",
+      "name": "張謙祥",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（民政處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府民政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9251000轉3000"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "工商旅遊處",
+      "name": "李東儒",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（工商旅遊處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府工商旅遊處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9251000轉1800"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "建設處",
+      "name": "邱程瑋",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（建設處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府建設處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9251000轉1300"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "交通處",
+      "name": "黃志良",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（交通處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府交通處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9251000轉2200"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "水利資源處",
+      "name": "黃竣瑋",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（水利資源處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府水利資源處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9251000轉8000"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "教育處",
+      "name": "林郁欣",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（教育處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府教育處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9251000轉2600"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "農業處",
+      "name": "李新泰",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（農業處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府農業處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9251000轉1500"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "社會處",
+      "name": "林蒼蔡",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（社會處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府社會處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9328822轉280"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "勞工處",
+      "name": "游宏隆",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（勞工處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府勞工處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9251000轉1700"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "地政處",
+      "name": "李先智",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（地政處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府地政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9251000轉1100"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "秘書處",
+      "name": "曾成陽",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（秘書處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府秘書處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9251000轉2500"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "計畫處",
+      "name": "王建源",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（計畫處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府計畫處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9251000轉3300"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "主計處",
+      "name": "吳淑歸",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（主計處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府主計處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9251000轉2300"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "人事處",
+      "name": "温婉慧",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（人事處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府人事處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9251000轉2100"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "政風處",
+      "name": "林六山",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（政風處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府政風處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9251000轉3200"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "警察局",
+      "name": "陳金城",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（警察局）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府警察局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9325147轉2012"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "消防局",
+      "name": "許振昌",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（消防局）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府消防局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9365027轉1000"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "財政稅務局",
+      "name": "劉富美",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（財政稅務局）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府財政稅務局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9325101轉200"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "衛生局",
+      "name": "徐迺維",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（衛生局）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府衛生局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9322634轉1301"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "環保局",
+      "name": "許嘉琦",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（環保局）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府環保局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9907755轉100"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "文化局",
+      "name": "黃伴書",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（文化局）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府文化局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9322440轉100"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "原住民族行政處",
+      "name": "辜雯華",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（原住民族行政處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府原住民族行政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9253995轉5001"
+    },
+    {
+      "citySlug": "yilan",
+      "bureauName": "運動處",
+      "name": "陳金奇",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "宜蘭縣政府官方公告一級機關首長（運動處）"
+      ],
+      "experience": [
+        "現任宜蘭縣政府運動處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.e-land.gov.tw/cp.aspx?n=2704",
+      "note": "公務聯絡電話：(03)9254034轉100"
+    }
+  ],
+  "execOverrides": [
+    {
+      "citySlug": "pingtung",
+      "idSuffix": "vm1",
+      "title": "副縣長",
+      "name": "黃國榮",
+      "party": "無黨籍",
+      "education": [
+        "中山大學行銷傳播管理所碩士",
+        "東吳大學政治系畢業"
+      ],
+      "experience": [
+        "屏東縣政府 研考處處長",
+        "屏東縣政府 農業處處長",
+        "屏東縣政府 縣長室簡任秘書"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/1/relpic/5084/61913/a36e3320-c771-4da9-a581-443f4f077527.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/cp.aspx?n=3C05F8BFDDB01089"
+    },
+    {
+      "citySlug": "pingtung",
+      "idSuffix": "vm2",
+      "title": "副縣長",
+      "name": "鄞鳳蘭",
+      "party": "無黨籍",
+      "education": [
+        "屏東科技大學高階經營管理碩士班",
+        "世界新聞專科學校"
+      ],
+      "experience": [
+        "屏東縣政府 行政暨研考處處長",
+        "屏東縣政府 傳播暨國際事務處處長",
+        "屏東縣政府 觀光傳播處處長",
+        "屏東縣政府 研考處處長",
+        "屏東縣工商發展投資策進會總幹事",
+        "社會工作者",
+        "媒體記者"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/1/relpic/5084/61913/53c4993a-2e33-45c0-98a7-28961db696df.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/cp.aspx?n=3C05F8BFDDB01089"
+    },
+    {
+      "citySlug": "pingtung",
+      "idSuffix": "sg",
+      "title": "秘書長",
+      "name": "楊慶哲",
+      "party": "無黨籍",
+      "education": [
+        "國立屏東科技大學土木工程系博士",
+        "私立淡江大學土木工程學系碩士",
+        "私立逢甲大學土木工程學系畢業"
+      ],
+      "experience": [
+        "屏東縣政府工務處處長",
+        "屏東縣政府城鄉處副處長",
+        "屏東縣政府薦任第9職等秘書",
+        "屏東縣政府薦任第8職等課長",
+        "屏東縣政府薦任第8職等技正"
+      ],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/1/relpic/5084/61913/ef654153-8817-4420-83b6-37c2d2d2d948.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/cp.aspx?n=4EBBA2ADFDDC2174"
+    },
+    {
+      "citySlug": "pingtung",
+      "idSuffix": "dsg",
+      "title": "副秘書長",
+      "name": "江國豐",
+      "party": "無黨籍",
+      "education": [
+        "國立高雄第一科技大學營建工程系研究所碩士",
+        "國立台灣工業技術學院營建工程系"
+      ],
+      "experience": [
+        "水利處處長",
+        "水利處副處長",
+        "水利工程科科長",
+        "水利課課長",
+        "工務處技士",
+        "屏東縣政府建設處技士"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.pthg.gov.tw/cp.aspx?n=25A8BEDDFD056E23"
+    },
+    {
+      "citySlug": "changhua",
+      "idSuffix": "vm1",
+      "title": "副縣長",
+      "name": "周傑",
+      "party": "無黨籍",
+      "education": [
+        "國立中興大學都市計劃研究所碩士畢業"
+      ],
+      "experience": [
+        "臺灣省政府住宅及都市發展局(處)市鄉規劃處(局)工務員、幫工程司、副工程司",
+        "內政部營建署市鄉規劃局副工程司",
+        "立法院助理研究員、科長、編審",
+        "彰化縣政府觀光旅遊局局長",
+        "彰化縣政府城市暨觀光發展處處長",
+        "彰化縣政府建設處處長",
+        "內政部營建署城鄉發展分署副分署長",
+        "立法院秘書、副處長、處長、參事"
+      ],
+      "remotePhotoUrl": "https://www.chcg.gov.tw/files/13_20250203164810433_leader04_tmp.png",
+      "officialSourceUrl": "https://www.chcg.gov.tw/ch2/intro-deputy-governor.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "idSuffix": "sg",
+      "title": "秘書長",
+      "name": "蔡明娟",
+      "party": "無黨籍",
+      "education": [
+        "國立彰化師範大學企業管理學系碩士"
+      ],
+      "experience": [
+        "彰化縣政府建設處(局)課員、視導、科(課)長",
+        "立法院中南部服務中心專員、科長",
+        "立法院議政博物館編審、編纂"
+      ],
+      "remotePhotoUrl": "https://www.chcg.gov.tw/files/13_20240827165712500_leader04_tmp.png",
+      "officialSourceUrl": "https://www.chcg.gov.tw/ch2/intro-secretary-general.aspx"
+    }
+  ],
+  "centralAvatarFixes": [
+    {
+      "nodeIds": [
+        "nusc"
+      ],
+      "name": "陳明真",
+      "localPath": "/avatars/nusc.jpg",
+      "sourceUrl": "https://www.nusc.gov.tw/share/image/bgl~MbPFjCSUIAI0keog6A__.jpg?v=2024120309"
+    },
+    {
+      "nodeIds": [
+        "nhrc"
+      ],
+      "name": "紀惠容",
+      "localPath": "/avatars/nhrc.jpg",
+      "sourceUrl": "https://nhrc-ws.cy.gov.tw/001/Upload/OldFile/Content/Uploads/CommitteeArea/afd0a2c3-18b5-4b4f-9b97-2b08e53d3836.jpg"
+    },
+    {
+      "nodeIds": [
+        "cy-mem-6-08"
+      ],
+      "name": "紀惠容",
+      "localPath": "/avatars/cy-mem-6-08.jpg",
+      "sourceUrl": "https://nhrc-ws.cy.gov.tw/001/Upload/OldFile/Content/Uploads/CommitteeArea/afd0a2c3-18b5-4b4f-9b97-2b08e53d3836.jpg"
+    },
+    {
+      "nodeIds": [
+        "cy-mem-6-01"
+      ],
+      "name": "王幼玲",
+      "localPath": "/avatars/cy-mem-6-01.png",
+      "sourceUrl": "https://nhrc-ws.cy.gov.tw/001/Upload/OldFile/Content/Uploads/CommitteeArea/c26985b4-8ff1-4391-b6b9-ef8d4156c95f.png"
+    },
+    {
+      "nodeIds": [
+        "cy-mem-6-03"
+      ],
+      "name": "王榮璋",
+      "localPath": "/avatars/cy-mem-6-03.png",
+      "sourceUrl": "https://nhrc-ws.cy.gov.tw/001/Upload/OldFile/Content/Uploads/CommitteeArea/fb818d55-ddca-4f74-88cb-3d1dbd635afd.png"
+    },
+    {
+      "nodeIds": [
+        "cy-mem-6-05"
+      ],
+      "name": "田秋堇",
+      "localPath": "/avatars/cy-mem-6-05.png",
+      "sourceUrl": "https://nhrc-ws.cy.gov.tw/001/Upload/OldFile/Content/Uploads/CommitteeArea/f06bbeeb-37f7-482f-933c-2eecfa32d51e.png"
+    },
+    {
+      "nodeIds": [
+        "cy-mem-6-09"
+      ],
+      "name": "高涌誠",
+      "localPath": "/avatars/cy-mem-6-09.png",
+      "sourceUrl": "https://nhrc-ws.cy.gov.tw/001/Upload/OldFile/Content/Uploads/CommitteeArea/c14f3e80-458f-42f2-a9fa-5edc3ccb6f8e.png"
+    },
+    {
+      "nodeIds": [
+        "cy-mem-6-13"
+      ],
+      "name": "葉大華",
+      "localPath": "/avatars/cy-mem-6-13.png",
+      "sourceUrl": "https://nhrc-ws.cy.gov.tw/001/Upload/OldFile/Content/Uploads/CommitteeArea/7608300c-a43f-4bfb-83dc-1403788e3c17.png"
+    },
+    {
+      "nodeIds": [
+        "cy-mem-6-18"
+      ],
+      "name": "鴻義章",
+      "localPath": "/avatars/cy-mem-6-18.png",
+      "sourceUrl": "https://nhrc-ws.cy.gov.tw/001/Upload/OldFile/Content/Uploads/CommitteeArea/adcb5eb2-80ef-46ef-b9fd-838127794fa4.png"
+    },
+    {
+      "nodeIds": [
+        "cy-mem-6-04"
+      ],
+      "name": "王麗珍",
+      "localPath": "/avatars/cy-mem-6-04.jpg",
+      "sourceUrl": "https://nhrc-ws.cy.gov.tw/001/Upload/435/relpic/12364/7475/bd20f1cb-5c5b-4e9a-a53c-2b348b5b4491@710x470.jpg"
+    },
+    {
+      "nodeIds": [
+        "cy-mem-6-07"
+      ],
+      "name": "林郁容",
+      "localPath": "/avatars/cy-mem-6-07.jpg",
+      "sourceUrl": "https://nhrc-ws.cy.gov.tw/001/Upload/435/relpic/12364/7474/d8daf440-582b-4a12-8046-6b841bf64c65@710x470.jpg"
+    }
+  ]
+}

@@ -1,0 +1,2294 @@
+{
+  "scrapedAt": "2026-11-28T07:14:15.814Z",
+  "bureauLeaders": [
+    {
+      "citySlug": "changhua",
+      "bureauName": "民政處",
+      "name": "劉玉平",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/2_20250401090649243_%e5%8a%89%e7%8e%89%e5%b9%b3_tmp.JPG",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/civil/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "財政處",
+      "name": "蕭源廷",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/3_20261006170104538_S__79618051-1_tmp.jpg",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/finance/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "建設處",
+      "name": "陳昌茂",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/4_20241020112700779_%e9%99%b3%e6%98%8c%e8%8c%82%e8%99%95%e9%95%b7%e7%85%a7%e7%89%87_tmp.jpg",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/economic/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "經濟暨綠能發展處",
+      "name": "張寒青",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/47_20241227104125982_%e8%99%95%e9%95%b7%e7%85%a72_tmp.jpg",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/greenenergy/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "教育處",
+      "name": "吳蘭梅",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/5_20260801112122592_%e5%a4%a7%e9%a0%ad%e7%85%a7_tmp.jpg",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/education/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "工務處",
+      "name": "陳銘男",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/6_20261027093245002_S__141017138_tmp.jpg",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/publicworks/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "交通處",
+      "name": "林孟弘",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "彰化縣政府官方公告一級局處首長（交通處）"
+      ],
+      "experience": [
+        "現任彰化縣政府交通處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://transportation.chcg.gov.tw/"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "水利資源處",
+      "name": "湯國榮",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/water/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "城市暨觀光發展處",
+      "name": "王瑩琦",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/38_20220426110843374_%e7%8e%8b%e7%91%a9%e7%90%a6%e8%99%95%e9%95%b7%e7%85%a7%e7%89%87_tmp.jpg",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/citytourism/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "農業處",
+      "name": "郭至善",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/7_20250401140435727_%e8%99%95%e9%95%b7_%e5%a4%a7%e9%a0%ad%e8%b2%bc_tmp.jpg",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/agriculture/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "社會處",
+      "name": "王蘭心",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/%e8%99%95%e9%95%b7%e7%85%a7%e7%89%87_8_1071227.jpg",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/social/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "勞工處",
+      "name": "何俊昇",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/9_20251127163952241_1_tmp.jpg",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/labor/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "青年發展處",
+      "name": "張淑珠",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "彰化縣政府官方公告一級局處首長（青年發展處）"
+      ],
+      "experience": [
+        "現任彰化縣政府青年發展處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://youth.chcg.gov.tw/"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "地政處",
+      "name": "陳麗梅",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立彰化師範大學財務金融技術學系碩士"
+      ],
+      "experience": [
+        "彰化縣彰化地政事務所主任",
+        "彰化縣政府地政處副處長",
+        "彰化縣政府地政處科長",
+        "彰化縣政府專員",
+        "彰化縣和美地政事務所課長",
+        "彰化縣政府地政局課員",
+        "<footer"
+      ],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/32_20250401092223118_IMG_9580_tmp.JPEG",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/land/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "新聞處",
+      "name": "李俊德",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/%e8%99%95%e9%95%b7%e7%9b%b8%e7%89%87(%e4%b8%bb%e7%ae%a1%e7%b0%a1%e4%bb%8b)_11_1090203.jpg",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/information/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "行政處",
+      "name": "林靖文",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/12_20261110145048476_S__4776069_tmp.jpg",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/general/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "計畫處",
+      "name": "陳金哲",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/13_20260929150234913_%e9%99%b3%e9%87%91%e5%93%b2%e8%99%95%e9%95%b711509_tmp_3.png",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/planning/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "人事處",
+      "name": "高上富",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/15_20220630104816317_S__34840619_tmp.jpg",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/personnel/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "主計處",
+      "name": "張芫維",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/16_20260116105700141_%e5%bc%b5%e8%99%95%e9%95%b7%e8%ad%98%e5%88%a5%e8%ad%89_tmp.jpg",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/accounting/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "政風處",
+      "name": "饒東傑",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://ctrl.chcg.gov.tw/files/17_20230320142320764_049-2550473%e9%a5%92%e6%9d%b1%e5%82%91_tmp.jpg",
+      "officialSourceUrl": "https://www.chcg.gov.tw/DTO/ethics/01intro/intro02.aspx"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "文化局",
+      "name": "張雀芬",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "彰化縣政府官方公告一級局處首長（文化局）"
+      ],
+      "experience": [
+        "現任彰化縣政府文化局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.bocach.gov.tw/"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "地方稅務局",
+      "name": "楊素祝",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "國立彰化師範大學會計學系研究所碩士"
+      ],
+      "experience": [
+        "彰化縣地方稅務局副局長",
+        "彰化縣政府財政處副處長",
+        "經濟部水利署專員",
+        "彰化縣埔心鄉公所主任",
+        "彰化縣芳苑鄉公所主任",
+        "雲林縣警察局課員",
+        "財政部臺灣省中區國稅局稅務員",
+        "財政部臺灣省北區國稅局稅務員"
+      ],
+      "remotePhotoUrl": "https://www.changtax.gov.tw/uploads/original/%E6%A5%8A%E7%B4%A0%E7%A5%9D.jpg?9865160",
+      "officialSourceUrl": "https://www.changtax.gov.tw/AboutChangTax/A03.htm"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "消防局",
+      "name": "施順仁",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "國立彰化師範大學工業教育與技術學系博士畢業",
+        "國立彰化師範大學工業教育與技術學系碩士畢業",
+        "中央警察大學58期消防系畢業",
+        "考試",
+        "年特種考試警察人員考試乙等考試消防警察人員"
+      ],
+      "experience": [
+        "彰化縣消防局第三大隊長",
+        "彰化縣消防局火災調查科長",
+        "彰化縣消防局第二大隊長",
+        "彰化縣消防局訓練課長",
+        "彰化縣消防局行政室主任",
+        "台灣省政府消防處科員、股長",
+        "台灣省政府警務處消防科調用分隊長",
+        "彰化縣警察局消防警察隊分隊長"
+      ],
+      "remotePhotoUrl": "https://www.chfd.gov.tw/df_ufiles/df_pics/Images/%E6%96%BD%E9%A0%86%E4%BB%81%E5%B1%80%E9%95%B7.png",
+      "officialSourceUrl": "https://www.chfd.gov.tw/content/index.aspx?Parser=1,4,285"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "警察局",
+      "name": "陳世煌",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學行政警察研究所碩士",
+        "中央警官學校公共安全學系58期"
+      ],
+      "experience": [
+        "內政部警政署刑事警察局 副局長",
+        "新北市政府警察局 督察長",
+        "苗栗縣警察局 局長",
+        "內政部警政署 通訊所 所長",
+        "內政部警政署國道公路警察局 主任秘書",
+        "高雄市政府警察局 新興分局 分局長",
+        "高雄市政府警察局 左營分局 分局長",
+        "高雄市政府警察局 小港分局 分局長"
+      ],
+      "remotePhotoUrl": "https://www.chpb.gov.tw/FileDownload/ContentManagement/20260121154626905381992.jpg",
+      "officialSourceUrl": "https://www.chpb.gov.tw/StaticPage/C003"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "警察局",
+      "name": "薛錦孟",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://www.chpb.gov.tw/FileDownload/ContentManagement/20260119180148218448080.jpg",
+      "officialSourceUrl": "https://www.chpb.gov.tw/StaticPage/C002"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "衛生局",
+      "name": "葉彥伯",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "Education",
+        "國立台灣大學公共衛生學院流行病學研究所預防醫學組理學博士（2005）",
+        "國立陽明大學醫學系醫學士（1988）",
+        "台北市立建國中學 (1981)",
+        "專業證照 Board certification",
+        "台灣家庭醫學醫學會家庭醫學科專科醫師（1994）",
+        "專業會員 Professional affiliations / membership",
+        "台灣篩檢學會"
+      ],
+      "experience": [
+        "Experience",
+        "行政院衛生署衛生教育推動委員會委員(2012)",
+        "行政院衛生署施政計畫及績效評核諮議會委員(2012)",
+        "台灣婦幼衛生協會理事(2011-2013)",
+        "教育部學校衛生委員會委員(2011)",
+        "行政院衛生署國民健康局視力保健諮詢委員會委員(2007)",
+        "行政院衛生署自殺防治中心先導計畫彰化辦公室主任(2006-2008)",
+        "行政院衛生署長期照護諮詢委員會委員(2005)"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.chshb.gov.tw/node/20"
+    },
+    {
+      "citySlug": "changhua",
+      "bureauName": "環境保護局",
+      "name": "江培根",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "大葉大學環境工程學系碩士"
+      ],
+      "experience": [
+        "彰化縣政府參議",
+        "彰化縣環境保護局局長",
+        "彰化縣環境保護局秘書",
+        "彰化縣政府秘書",
+        "彰化縣環境保護局技正",
+        "回首頁",
+        "回列表",
+        ":::"
+      ],
+      "remotePhotoUrl": "https://www.chepb.gov.tw/File/w5478374105618308247/u5052817359917834239/a45247110522945639799/peiken.jpg",
+      "officialSourceUrl": "https://www.chepb.gov.tw/a45247110522945639799/a4SPage"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "民政處",
+      "name": "林琦瑜",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（民政處）"
+      ],
+      "experience": [
+        "現任南投縣政府民政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1100"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "民政處",
+      "name": "陳平洲",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（民政處）"
+      ],
+      "experience": [
+        "現任南投縣政府民政處副處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1101"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "財政處",
+      "name": "林靜娟",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（財政處）"
+      ],
+      "experience": [
+        "現任南投縣政府財政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1200"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "財政處",
+      "name": "林杏姻",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（財政處）"
+      ],
+      "experience": [
+        "現任南投縣政府財政處副處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1201"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "教育處",
+      "name": "王淑玲",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（教育處）"
+      ],
+      "experience": [
+        "現任南投縣政府教育處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1300"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "教育處",
+      "name": "吳美玲",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（教育處）"
+      ],
+      "experience": [
+        "現任南投縣政府教育處副處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1301"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "農業處",
+      "name": "蘇瑞祥",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（農業處）"
+      ],
+      "experience": [
+        "現任南投縣政府農業處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1700"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "農業處",
+      "name": "曾銀位",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（農業處）"
+      ],
+      "experience": [
+        "現任南投縣政府農業處副處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1701"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "地政處",
+      "name": "唐仁梂",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（地政處）"
+      ],
+      "experience": [
+        "現任南投縣政府地政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1900"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "地政處",
+      "name": "張惠瓊",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（地政處）"
+      ],
+      "experience": [
+        "現任南投縣政府地政處副處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1901"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "觀光處",
+      "name": "林秀梅",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（觀光處）"
+      ],
+      "experience": [
+        "現任南投縣政府觀光處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1600"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "觀光處",
+      "name": "温銘忠",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（觀光處）"
+      ],
+      "experience": [
+        "現任南投縣政府觀光處副處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1601"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "建設處",
+      "name": "張洲滄",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（建設處）"
+      ],
+      "experience": [
+        "現任南投縣政府建設處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1400"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "建設處",
+      "name": "陳錫慶",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（建設處）"
+      ],
+      "experience": [
+        "現任南投縣政府建設處副處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1401"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "人事處",
+      "name": "陳嘉祥",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（人事處）"
+      ],
+      "experience": [
+        "現任南投縣政府人事處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉2200"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "人事處",
+      "name": "簡紹欽",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（人事處）"
+      ],
+      "experience": [
+        "現任南投縣政府人事處副處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉2201"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "計畫處",
+      "name": "柯炳如",
+      "title": "代理處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（計畫處）"
+      ],
+      "experience": [
+        "現任南投縣政府計畫處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉2100"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "政風處",
+      "name": "林振和",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（政風處）"
+      ],
+      "experience": [
+        "現任南投縣政府政風處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉2400"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "政風處",
+      "name": "林峻民",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（政風處）"
+      ],
+      "experience": [
+        "現任南投縣政府政風處副處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉2401"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "主計處",
+      "name": "蕭秀瑛",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（主計處）"
+      ],
+      "experience": [
+        "現任南投縣政府主計處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉2300"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "主計處",
+      "name": "陳苡廷",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（主計處）"
+      ],
+      "experience": [
+        "現任南投縣政府主計處副處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉2301"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "新聞及行政處",
+      "name": "蔡明志",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（新聞及行政處）"
+      ],
+      "experience": [
+        "現任南投縣政府新聞及行政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉2000"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "新聞及行政處",
+      "name": "黃山",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（新聞及行政處）"
+      ],
+      "experience": [
+        "現任南投縣政府新聞及行政處副處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉2001"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "工務處",
+      "name": "張弘岳",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（工務處）"
+      ],
+      "experience": [
+        "現任南投縣政府工務處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1500"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "工務處",
+      "name": "李坤煌",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（工務處）"
+      ],
+      "experience": [
+        "現任南投縣政府工務處副處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1501"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "原住民族行政處",
+      "name": "林婷玉",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（原住民族行政處）"
+      ],
+      "experience": [
+        "現任南投縣政府原住民族行政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)049-2243637分機101"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "原住民族行政處",
+      "name": "廖崇傑",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（原住民族行政處）"
+      ],
+      "experience": [
+        "現任南投縣政府原住民族行政處副處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)049-2243637分機102"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "稅務局",
+      "name": "吳毓紘",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（稅務局）"
+      ],
+      "experience": [
+        "現任南投縣政府稅務局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222121轉666"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "稅務局",
+      "name": "周兆為",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（稅務局）"
+      ],
+      "experience": [
+        "現任南投縣政府稅務局副局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222121轉201"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "衛生局",
+      "name": "陳南松",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（衛生局）"
+      ],
+      "experience": [
+        "現任南投縣政府衛生局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222473轉301"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "衛生局",
+      "name": "陳淑怡",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（衛生局）"
+      ],
+      "experience": [
+        "現任南投縣政府衛生局副局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222473轉305"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "環境保護局",
+      "name": "李易書",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（環境保護局）"
+      ],
+      "experience": [
+        "現任南投縣政府環境保護局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2237530轉1201"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "環境保護局",
+      "name": "林隆儒",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（環境保護局）"
+      ],
+      "experience": [
+        "現任南投縣政府環境保護局副局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2237530轉1202"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "警察局",
+      "name": "謝宗宏",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（警察局）"
+      ],
+      "experience": [
+        "現任南投縣政府警察局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222423"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "警察局",
+      "name": "陳志成",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（警察局）"
+      ],
+      "experience": [
+        "現任南投縣政府警察局副局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222519"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "警察局",
+      "name": "陳吉政",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（警察局）"
+      ],
+      "experience": [
+        "現任南投縣政府警察局副局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2242947"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "消防局",
+      "name": "洪超倫",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（消防局）"
+      ],
+      "experience": [
+        "現任南投縣政府消防局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2226119轉5012"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "消防局",
+      "name": "陳志瑋",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（消防局）"
+      ],
+      "experience": [
+        "現任南投縣政府消防局副局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2226119轉5012"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "文化局",
+      "name": "陳志賢",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（文化局）"
+      ],
+      "experience": [
+        "現任南投縣政府文化局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222529"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "文化局",
+      "name": "李玉蘭",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（文化局）"
+      ],
+      "experience": [
+        "現任南投縣政府文化局副局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2231191轉102"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "社會及勞動局",
+      "name": "林志忠",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（社會及勞動局）"
+      ],
+      "experience": [
+        "現任南投縣政府社會及勞動局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1800"
+    },
+    {
+      "citySlug": "nantou",
+      "bureauName": "社會及勞動局",
+      "name": "賴瓊美",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "南投縣政府官方主管通訊錄（社會及勞動局）"
+      ],
+      "experience": [
+        "現任南投縣政府社會及勞動局副局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.nantou.gov.tw/big5/chief_contact.php",
+      "note": "公務聯絡電話：(049)2222106轉1801"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "民政處",
+      "name": "張庭魁",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（民政處）"
+      ],
+      "experience": [
+        "現任雲林縣政府民政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "財政處",
+      "name": "孫綿凰",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（財政處）"
+      ],
+      "experience": [
+        "現任雲林縣政府財政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "建設處",
+      "name": "廖政彥",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（建設處）"
+      ],
+      "experience": [
+        "現任雲林縣政府建設處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "教育處",
+      "name": "邱孝文",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（教育處）"
+      ],
+      "experience": [
+        "現任雲林縣政府教育處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "農業處",
+      "name": "魏勝德",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（農業處）"
+      ],
+      "experience": [
+        "現任雲林縣政府農業處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "社會處",
+      "name": "林文志",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（社會處）"
+      ],
+      "experience": [
+        "現任雲林縣政府社會處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "勞動暨青年事務發展處",
+      "name": "張世忠",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（勞動暨青年事務發展處）"
+      ],
+      "experience": [
+        "現任雲林縣政府勞動暨青年事務發展處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "城鄉發展處",
+      "name": "林長造",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（城鄉發展處）"
+      ],
+      "experience": [
+        "現任雲林縣政府城鄉發展處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "地政處",
+      "name": "葉永星",
+      "title": "代理處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（地政處）"
+      ],
+      "experience": [
+        "現任雲林縣政府地政處代理處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "文化觀光處",
+      "name": "謝明璇",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（文化觀光處）"
+      ],
+      "experience": [
+        "現任雲林縣政府文化觀光處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "水利處",
+      "name": "許宏博",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（水利處）"
+      ],
+      "experience": [
+        "現任雲林縣政府水利處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "新聞處",
+      "name": "陳其育",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（新聞處）"
+      ],
+      "experience": [
+        "現任雲林縣政府新聞處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "行政處",
+      "name": "李重毅",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（行政處）"
+      ],
+      "experience": [
+        "現任雲林縣政府行政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "計畫處",
+      "name": "李明岳",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（計畫處）"
+      ],
+      "experience": [
+        "現任雲林縣政府計畫處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "人事處",
+      "name": "陳金柳",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（人事處）"
+      ],
+      "experience": [
+        "現任雲林縣政府人事處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "主計處",
+      "name": "黃兆君",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（主計處）"
+      ],
+      "experience": [
+        "現任雲林縣政府主計處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "政風處",
+      "name": "邢啓春",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（政風處）"
+      ],
+      "experience": [
+        "現任雲林縣政府政風處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "稅務局",
+      "name": "李俊興",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "國立成功大學土木工程學系學士",
+        "國立成功大學土木工程研究所碩士"
+      ],
+      "experience": [
+        "崙背鄉公所建設課技士",
+        "雲林縣政府工務局技士",
+        "雲林縣政府工務局下水道課課長",
+        "雲林縣政府建設局專員",
+        "雲林縣政府城鄉發展局技正",
+        "古坑鄉公所主任秘書",
+        "國科會中科管理局科長",
+        "嘉義縣政府簡任秘書代理經發處副處長"
+      ],
+      "remotePhotoUrl": "https://ws.yunlin.gov.tw/001/Upload/522/relpic/13313/3668/db14dce3-5505-494f-ac52-6c86ebc1995e.jpg",
+      "officialSourceUrl": "https://www.yltb.gov.tw/cp.aspx?n=6783"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "消防局",
+      "name": "林文山",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（消防局）"
+      ],
+      "experience": [
+        "現任雲林縣政府消防局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.ylfd.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "警察局",
+      "name": "李建民",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（警察局）"
+      ],
+      "experience": [
+        "現任雲林縣政府警察局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.ylhpb.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "衛生局",
+      "name": "曾春美",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（衛生局）"
+      ],
+      "experience": [
+        "現任雲林縣政府衛生局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://ylshb.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "環境保護局",
+      "name": "張喬維",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "國立中興大學環境工程(學)系碩士",
+        "考試",
+        "年地方特考三等環保技術考試及格"
+      ],
+      "experience": [
+        "雲林縣環境保護局技士、稽查員",
+        "雲林縣環境保護局科長",
+        "雲林縣環境保護局副局長",
+        "雲林縣環境保護局局長",
+        "雲林縣政府參議",
+        "最後異動時間： 2025-04-02 14:49:00",
+        "您的瀏覽器，不支援script語法，若您的瀏覽器無法支援，請按鍵盤上的alt鍵+左鍵 回上一頁",
+        "到上面"
+      ],
+      "remotePhotoUrl": "https://www.ylepb.gov.tw/df_ufiles/b/%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%92%B0%E5%A2%83%E4%BF%9D%E8%AD%B7%E5%B1%80%E5%B1%80%E9%95%B7%E5%BC%B5%E5%96%AC%E7%B6%AD131028.png",
+      "officialSourceUrl": "https://www.ylepb.gov.tw/content/index.asp?Parser=1,4,29"
+    },
+    {
+      "citySlug": "yunlin",
+      "bureauName": "交通工務局",
+      "name": "汪令堯",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "雲林縣政府官方公告一級局處首長（交通工務局）"
+      ],
+      "experience": [
+        "現任雲林縣政府交通工務局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.yunlin.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "民政處",
+      "name": "楊張建南",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "世新大學 口語傳播學系"
+      ],
+      "experience": [
+        "嘉義市政府企劃處 處長",
+        "嘉義市政府智慧科技處 處長",
+        "嘉義市政府機要專員"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://civil.chiayi.gov.tw/cp.aspx?n=357"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "建設處",
+      "name": "羅資政",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立嘉義大學農學研究所碩士",
+        "國立嘉義技術800學院農業經營系（二技）",
+        "國立嘉義農專農藝科"
+      ],
+      "experience": [
+        "彰化縣員林鎮公所技士",
+        "嘉義市政府建設處課員、技士、課長、科長、副處長",
+        "嘉義市政府秘書",
+        "嘉義市東區區公所區長",
+        "<div"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://economic.chiayi.gov.tw/cp.aspx?n=14"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "建設處",
+      "name": "黃淑雲",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "世界新聞傳播學院視覺傳播系學士"
+      ],
+      "experience": [
+        "臺北市政府新聞處約聘人員",
+        "嘉義市政府環保局約僱人員",
+        "漁業廣播電台播音員",
+        "嘉義市政府文化局科員、科長",
+        "嘉義市政府行政處科長",
+        "嘉義市政府觀光新聞處科長",
+        "嘉義市政府建設處科長",
+        "<div"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://economic.chiayi.gov.tw/cp.aspx?n=15"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "教育處",
+      "name": "黃媛楟",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義市政府官方公告一級局處首長（教育處）"
+      ],
+      "experience": [
+        "現任嘉義市政府教育處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://edu.chiayi.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "工務處",
+      "name": "余成鈺",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義市政府官方公告一級局處首長（工務處）"
+      ],
+      "experience": [
+        "現任嘉義市政府工務處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://work.chiayi.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "都市發展處",
+      "name": "許懷群",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "美國哥倫比亞大學建築、規劃與保護研究所（GSAPP）碩士",
+        "國立成功大學都市計劃系學士"
+      ],
+      "experience": [
+        "美國AECOM工程顧問公司建築與人居環境總監",
+        "大元聯合建築師事務所經理",
+        "<div"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://urban.chiayi.gov.tw/cp.aspx?n=5027"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "交通處",
+      "name": "呂獎慧",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣大學土木工程研究所交通組碩士畢業"
+      ],
+      "experience": [
+        "高雄市橋頭區公所經建課課長",
+        "臺南市政府交通局運輸管理科專員、科長",
+        "臺南市公共運輸處處長",
+        "臺南市捷運工程處處長",
+        "嘉義市政府建設處處長",
+        "<div"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://traffic.chiayi.gov.tw/cp.aspx?n=4124"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "交通處",
+      "name": "賴義龍",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "國立台灣大學土木工程研究所交通工程組碩士 （83年~85年）",
+        "私立逢甲大學交通工程與管理學系工程組學士 （79年~83年）"
+      ],
+      "experience": [
+        "國立台灣大學土木所鋪面研究小組研究助理 （83年06月～85年06月）",
+        "京華環境工程（股）公司專案工程師、計畫經理 （87年08月～92年04月）",
+        "嘉義市政府交通局交通工程課技士 （92年04月～94年10月）",
+        "台中縣政府交通旅遊局停車場管理課技士 （94年10月～96年01月）",
+        "嘉義市政府交通觀光處交通工程科技士 （96年01月～103年08月）",
+        "嘉義市政府交通觀光處交通工程科科長 （103年08月～104年05月）",
+        "嘉義市政府交通觀光處交通行政科科長 （104年05月～105年10月）",
+        "嘉義市政府交通觀光處交通工程科科長 （105年10月～106年12月）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://traffic.chiayi.gov.tw/cp.aspx?n=4125"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "觀光新聞處",
+      "name": "鄭雅文",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "○ 國立中正大學傳播學系"
+      ],
+      "experience": [
+        "○ 國立中正大學新聞媒體公關",
+        "○ 臺灣高等法院特約通譯",
+        "○ Alphatrad Spain 特約翻譯",
+        "○ 拉丁美洲國際旅展（FIT）亞洲區策展暨翻譯",
+        "○ Four Seasons 跨國酒店營運實務與商務推廣",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://icmp-ws.chiayi.gov.tw/001/Upload/422/relpic/11879/1288/4e1068cc-24f0-4007-94c9-d3443f73f022@710x470.jpg",
+      "officialSourceUrl": "https://ti.chiayi.gov.tw/cp.aspx?n=3842"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "社會處",
+      "name": "李思賢",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "博愛國小",
+        "協同國中部、高中部",
+        "世新大學新聞系"
+      ],
+      "experience": [
+        "中視新聞文字記者、",
+        "台視新聞文字記者、",
+        "立新聞資深文字記者、",
+        "台北市政府文化局機要秘書、",
+        "立法院長王金平辦公室新聞"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://social.chiayi.gov.tw/cp.aspx?n=384"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "勞工及青年發展處",
+      "name": "林家緯",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立中正大學成人及繼續教育學系學士（雙主修社會福利學系）",
+        "國立中正大學社會福利學系碩士"
+      ],
+      "experience": [
+        "高考社工師及格",
+        "財團法人台灣兒童暨家庭扶助基金會研究發展室 專員",
+        "國立中正大學通識教育中心兼任講師",
+        "嘉義市政府社會處 處長",
+        "嘉義市政府民政處 處長",
+        "<div"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://ly.chiayi.gov.tw/cp.aspx?n=13105"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "地政處",
+      "name": "張婉芬",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立嘉義大學管理學院碩士在職專班EMBA",
+        "國立中興大學地政學系"
+      ],
+      "experience": [
+        "嘉義市政府 觀光新聞處處長",
+        "嘉義市政府 地政處副處長",
+        "嘉義市政府 行政處副處長",
+        "嘉義市政府 秘書",
+        "嘉義市政府 行政處新聞科科長",
+        "嘉義市政府 文化局藝文推廣科長",
+        "嘉義市政府 文化局展覽藝術科長",
+        "嘉義市政府 地政處科員"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://eland.chiayi.gov.tw/cp.aspx?n=10502"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "行政處",
+      "name": "陳光興",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立嘉義大學園藝系碩士"
+      ],
+      "experience": [
+        "嘉義市地政事務所技士",
+        "嘉義市政府建設處處長",
+        "嘉義市政府環境保護局局長",
+        "嘉義市政府地政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://general.chiayi.gov.tw/cp.aspx?n=3819"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "企劃處",
+      "name": "曾江評",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "逢甲大學建築學系碩士班碩士",
+        "正修技術學院 建築工程系"
+      ],
+      "experience": [
+        "嘉義市政府企劃處 處長",
+        "嘉義市政府智慧科技處 副處長",
+        "嘉義市政府都市發展處 科長",
+        "嘉義市政府工務處 科長",
+        "嘉義市政府都市發展處 技士",
+        "嘉義市政府工務處 技士"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://it.chiayi.gov.tw/cp.aspx?n=4928"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "主計處",
+      "name": "陳忠誠",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "東吳大學會計學系畢業",
+        "E-Mail： cycg277@ems.chiayi.gov.tw"
+      ],
+      "experience": [
+        "行政院主計總處簡任秘書",
+        "行政院主計總處簡任視察",
+        "臺南市政府財政稅務局財務管理科科長",
+        "臺南市政府衛生局會計室主任",
+        "公務"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://account.chiayi.gov.tw/cp.aspx?n=62"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "人事處",
+      "name": "林日明",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "嘉義市政府人事處處長",
+        "澎湖縣政府人事處處長",
+        "雲林縣議會人事室主任",
+        "臺南市政府勞工局人事室主任",
+        "臺南市政府水利局人事室主任",
+        "國防部人事室科長",
+        "雲林縣四湖鄉公所人事主任"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://personnel.chiayi.gov.tw/cp.aspx?n=141"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "政風處",
+      "name": "劉孟政",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣海洋學院河海工程學系"
+      ],
+      "experience": [
+        "臺灣港務股份有限公司政風處資深處長",
+        "嘉義市政府政風處副處長",
+        "臺灣雲林地方檢察署政風室主任",
+        "高雄市政府警察局政風室專員",
+        "雲林縣環保局政風室主任",
+        "雲林縣消防局政風室主任",
+        "雲林縣政府政風室課長",
+        "雲林縣水林鄉公所政風室主任"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://ethic.chiayi.gov.tw/cp.aspx?n=188"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "財政稅務局",
+      "name": "何季嬬",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://www.citax.gov.tw/images/gov.svg",
+      "officialSourceUrl": "https://www.citax.gov.tw/StaticPage/au02"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "財政稅務局",
+      "name": "李錦河",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://www.citax.gov.tw/images/gov.svg",
+      "officialSourceUrl": "https://www.citax.gov.tw/StaticPage/au09"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "警察局",
+      "name": "陳明志",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學51期刑事警察學系畢業",
+        "中央警察大學行政警察研究所碩士",
+        "中央警察大學犯罪防治研究所博士"
+      ],
+      "experience": [
+        "臺北市政府警察局組長",
+        "臺北市政府警察局後勤科專員",
+        "臺北市政府警察局文山第二分局副分局長",
+        "臺北市政府警察局松山分局副分局長",
+        "臺北市政府警察局保安科專員",
+        "臺北市政府警察局督察",
+        "臺北市政府警察局保安科科長",
+        "臺北市政府警察局交通警察大隊大隊長"
+      ],
+      "remotePhotoUrl": "https://www.ccpb.gov.tw/archive/images/%E5%B1%80%E9%95%B7%E7%8E%89%E7%85%A7-OK%281%29.jpg",
+      "officialSourceUrl": "https://www.ccpb.gov.tw/content/?parent_id=11509&type_id=11509"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "警察局",
+      "name": "李茂炎",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學正科63期畢業"
+      ],
+      "experience": [
+        "雲林縣警察局督察室督察員",
+        "鐵路警察局督察室督察員",
+        "鐵路警察局護車隊副隊長",
+        "鐵路警察局第三警務段副段長",
+        "鐵路警察局護車隊隊長",
+        "鐵路警察局護車警察大隊大隊長",
+        "花蓮港務警察總隊副總隊長",
+        "高雄市政府警察局秘書室秘書"
+      ],
+      "remotePhotoUrl": "https://www.ccpb.gov.tw/archive/images/%E5%89%AF%E5%B1%80%E9%95%B7.jpg",
+      "officialSourceUrl": "https://www.ccpb.gov.tw/content/?parent_id=11510&type_id=11510"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "消防局",
+      "name": "郭立昌",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "鳳山高級中學",
+        "中央警察大學五十一期消防系",
+        "中正大學政研所公共行政班",
+        "訓 練",
+        "消防化災指揮官班",
+        "消防戰術、戰技訓練",
+        "年臺灣省政府警政廳模範警察"
+      ],
+      "experience": [
+        "嘉義縣警察局消防隊分隊長、巡官、所長",
+        "嘉義市警察局刑事組長、刑警隊少年組組長",
+        "嘉義市政府消防局行政室主任、大隊長、教育訓練科科長、副局長",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://cyfd.chiayi.gov.tw/Content/Files/userfiles/images/%E5%B1%80%E9%95%B71.jpg",
+      "officialSourceUrl": "https://cyfd.chiayi.gov.tw/cp.aspx?n=11991"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "衛生局",
+      "name": "廖育瑋",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "高雄醫學大學藥學系學士",
+        "國立成功大學藥理學研究所碩士",
+        "國立中正大學法律學研究所碩士",
+        "國立中正大學犯罪防治學研究所博士",
+        "考試：",
+        "民國84年藥師國家考試及格",
+        "民國87年專門職業及技術人員高等考試及格"
+      ],
+      "experience": [
+        "嘉義市政府衛生局藥政科科長",
+        "嘉義市政府衛生局副局長",
+        "嘉義市政府毒品危害防制中心主任",
+        "獲獎：",
+        "民國102年嘉義市模範公務員",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://icmp-ws.chiayi.gov.tw/001/Upload/434/relpic/12121/1363/a2bdb05f-2d62-4f64-b17e-bc1221cbafa4.jpg",
+      "officialSourceUrl": "https://health.chiayi.gov.tw/cp.aspx?n=4597"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "衛生局",
+      "name": "莊美如",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "美國約翰霍普金斯大學衛生政策與管理博士",
+        "國立中正大學資訊管理研究所碩士",
+        "國立臺灣大學公共衛生研究所衛生政策與管理組碩士",
+        "臺北醫學大學公共衛生學系學士"
+      ],
+      "experience": [
+        "弘光科技大學兼任助理教授",
+        "嘉義市長期照顧管理中心主任",
+        "嘉義市政府衛生局代理副局長",
+        "嘉義市政府衛生局秘書",
+        "嘉義市政府衛生局醫政科科長",
+        "嘉義市長期照顧管理中心衛生資源組組長",
+        "嘉義市政府衛生局企劃科科長",
+        "獲獎："
+      ],
+      "remotePhotoUrl": "https://icmp-ws.chiayi.gov.tw/001/Upload/434/relpic/12121/1364/4f459293-0247-47dd-8bc3-8bb95a3934a2.jpg",
+      "officialSourceUrl": "https://health.chiayi.gov.tw/cp.aspx?n=4598"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "環境保護局",
+      "name": "孫意惇",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義市政府官方公告一級局處首長（環境保護局）"
+      ],
+      "experience": [
+        "現任嘉義市政府環境保護局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://epb.chiayi.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "環境保護局",
+      "name": "陳嘉興",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "國立雲林科技大學營建工程系碩士"
+      ],
+      "experience": [
+        "嘉義市政府工務處 技士",
+        "嘉義市政府工務處 技正",
+        "嘉義市政府工務處新建工程科 科長",
+        "嘉義市政府工務處水利工程科 科長",
+        "嘉義市政府工務處養護工程科 科長",
+        "<div"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://epb.chiayi.gov.tw/cp.aspx?n=4040"
+    },
+    {
+      "citySlug": "chiayi-city",
+      "bureauName": "文化局",
+      "name": "謝育哲",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "國立中正大學企業管理學 碩士"
+      ],
+      "experience": [
+        "文化內容策進院-內容策進處、全球市場處、策略研究處",
+        "第16屆、第17屆 新加坡Freshmusic Awards決選評審",
+        "傻塔克音樂娛樂股份有限公司-音樂廠牌營運總監",
+        "圓音創意股份有限公司-紐澳區、國內業務專案經理",
+        "京銘科技股份有限公司-國外業務專員、代理經理",
+        "Facebook分享",
+        "Line分享",
+        "複製網址分享"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://cabcy.chiayi.gov.tw/web/cabcych/Introduction_new"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "民政處",
+      "name": "楊健人",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（民政處）"
+      ],
+      "experience": [
+        "現任嘉義縣政府民政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "教育處",
+      "name": "李美華",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（教育處）"
+      ],
+      "experience": [
+        "現任嘉義縣政府教育處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "經濟發展處",
+      "name": "江振瑋",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（經濟發展處）"
+      ],
+      "experience": [
+        "現任嘉義縣政府經濟發展處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "建設處",
+      "name": "林聰利",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（建設處）"
+      ],
+      "experience": [
+        "現任嘉義縣政府建設處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "水利處",
+      "name": "林谷樺",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（水利處）"
+      ],
+      "experience": [
+        "現任嘉義縣政府水利處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "農業處",
+      "name": "許彰敏",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（農業處）"
+      ],
+      "experience": [
+        "現任嘉義縣政府農業處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "社會局",
+      "name": "張翠瑤",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（社會局）"
+      ],
+      "experience": [
+        "現任嘉義縣政府社會局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "勞工暨青年發展處",
+      "name": "陳奕翰",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（勞工暨青年發展處）"
+      ],
+      "experience": [
+        "現任嘉義縣政府勞工暨青年發展處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "地政處",
+      "name": "陳宏基",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（地政處）"
+      ],
+      "experience": [
+        "現任嘉義縣政府地政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "新聞行銷處",
+      "name": "楊皓茹",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（新聞行銷處）"
+      ],
+      "experience": [
+        "現任嘉義縣政府新聞行銷處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "行政處",
+      "name": "蕭英成",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（行政處）"
+      ],
+      "experience": [
+        "現任嘉義縣政府行政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "綜合規劃處",
+      "name": "陳皇成",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（綜合規劃處）"
+      ],
+      "experience": [
+        "現任嘉義縣政府綜合規劃處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "人事處",
+      "name": "徐嬿玲",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（人事處）"
+      ],
+      "experience": [
+        "現任嘉義縣政府人事處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "主計處",
+      "name": "郭美峯",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（主計處）"
+      ],
+      "experience": [
+        "現任嘉義縣政府主計處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "政風處",
+      "name": "郭建毅",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（政風處）"
+      ],
+      "experience": [
+        "現任嘉義縣政府政風處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "財政稅務局",
+      "name": "蕭俊明",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（財政稅務局）"
+      ],
+      "experience": [
+        "現任嘉義縣政府財政稅務局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://cyhtax.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "文化觀光局",
+      "name": "徐佩鈴",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（文化觀光局）"
+      ],
+      "experience": [
+        "現任嘉義縣政府文化觀光局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://tbocc.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "警察局",
+      "name": "李權哲",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（警察局）"
+      ],
+      "experience": [
+        "現任嘉義縣政府警察局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.cypd.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "警察局",
+      "name": "許益祥",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "內政部警政署國道公路警察局刑事警察大隊大隊長",
+        "內政部警政署刑事警察局技正",
+        "內政部警政署刑事警察局副大隊長",
+        "臺東縣警察局刑事警察大隊大隊長",
+        "嘉義縣警察局刑事警察大隊大隊長",
+        "澎湖縣政府警察局刑事警察大隊大隊長"
+      ],
+      "remotePhotoUrl": "https://www.cypd.gov.tw/images/main-station/chairman_m03.jpg",
+      "officialSourceUrl": "https://www.cypd.gov.tw/Article/2e3b4569-95d6-f90c-7460-85c4323c2295"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "衛生局",
+      "name": "趙紋華",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（衛生局）"
+      ],
+      "experience": [
+        "現任嘉義縣政府衛生局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://cyshb.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "環境保護局",
+      "name": "張輝川",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（環境保護局）"
+      ],
+      "experience": [
+        "現任嘉義縣政府環境保護局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://cyepb.cyhg.gov.tw/"
+    },
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "消防局",
+      "name": "呂清海",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "嘉義縣政府官方公告一級局處首長（消防局）"
+      ],
+      "experience": [
+        "現任嘉義縣政府消防局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://cyfd.cyhg.gov.tw/"
+    }
+  ]
+}

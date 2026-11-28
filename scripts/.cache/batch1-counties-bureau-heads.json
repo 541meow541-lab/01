@@ -1,0 +1,1643 @@
+{
+  "scrapedAt": "2026-11-28T07:04:04.796Z",
+  "bureauLeaders": [
+    {
+      "citySlug": "keelung",
+      "bureauName": "民政處",
+      "name": "呂謦煒",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣大學國家發展研究所碩士",
+        "國立臺灣大學政治學系學士"
+      ],
+      "experience": [
+        "基隆市政府發言人",
+        "中國國民黨中央委員會文化傳播委員會副發言人",
+        "中國國民黨青年團第11屆總團長暨指定中央常務委員"
+      ],
+      "remotePhotoUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/008/f1747112154591.jpg",
+      "officialSourceUrl": "https://www.klcg.gov.tw/tw/civil/2204.html"
+    },
+    {
+      "citySlug": "keelung",
+      "bureauName": "財政處",
+      "name": "謝妙蓮",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣海洋大學航運管理學系碩士"
+      ],
+      "experience": [
+        "基隆市政府財政處副處長",
+        "基隆市政府財政處科長",
+        "基隆市稅務局審核員",
+        "基隆市稅務局股長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.klcg.gov.tw/tw/financial/2489.html"
+    },
+    {
+      "citySlug": "keelung",
+      "bureauName": "教育處",
+      "name": "吳雨潔",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/01002/f1788338352226.jpg",
+      "officialSourceUrl": "https://www.klcg.gov.tw/tw/education/3683.html"
+    },
+    {
+      "citySlug": "keelung",
+      "bureauName": "工務處",
+      "name": "簡翊哲",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/011/f1742967654876.jpg",
+      "officialSourceUrl": "https://www.klcg.gov.tw/tw/publicworks/2677.html"
+    },
+    {
+      "citySlug": "keelung",
+      "bureauName": "產業發展處",
+      "name": "蔡馥嚀",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/009/f1745386747196.jpg",
+      "officialSourceUrl": "https://www.klcg.gov.tw/tw/economy/2942.html"
+    },
+    {
+      "citySlug": "keelung",
+      "bureauName": "社會處",
+      "name": "楊玉欣",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣藝術專科學校 國樂科",
+        "輔仁大學 哲學研究所肄業"
+      ],
+      "experience": [
+        "社團法人台灣生命教育學會病人自主研究中心執行長",
+        "立法院榮譽顧問",
+        "財團法人國家衛生研究院諮詢委員",
+        "財團法人器官捐贈移植登錄及病人自主推廣中心董事",
+        "台灣弱勢病患權益促進會常務理事",
+        "中華民國第8屆立法委員",
+        "台灣弱勢病患權益促進會秘書長",
+        "財團法人罕見疾病基金會代言人"
+      ],
+      "remotePhotoUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/013/f1672372785975.jpg",
+      "officialSourceUrl": "https://www.klcg.gov.tw/tw/social/2690.html"
+    },
+    {
+      "citySlug": "keelung",
+      "bureauName": "地政處",
+      "name": "謝旻成",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/019/f1735863474709.jpg",
+      "officialSourceUrl": "https://www.klcg.gov.tw/tw/klland/2245.html"
+    },
+    {
+      "citySlug": "keelung",
+      "bureauName": "交通處",
+      "name": "陳耀川",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/016/f1742551990826.jpg",
+      "officialSourceUrl": "https://www.klcg.gov.tw/tw/tourism/2933.html"
+    },
+    {
+      "citySlug": "keelung",
+      "bureauName": "都市發展處",
+      "name": "張書維",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "私立中國文化大學建築及都市計畫研究所碩士"
+      ],
+      "experience": [
+        "臺北市政府都市發展局工程員、幫工程司、股長、正工程司",
+        "基隆市政府都市發展處副處長"
+      ],
+      "remotePhotoUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/018/f1777970450882.jpg",
+      "officialSourceUrl": "https://www.klcg.gov.tw/tw/urban/2963.html"
+    },
+    {
+      "citySlug": "keelung",
+      "bureauName": "綜合發展處",
+      "name": "陳瑋",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/0/f1735193721699.jpg",
+      "officialSourceUrl": "https://www.klcg.gov.tw/tw/development/2654.html"
+    },
+    {
+      "citySlug": "keelung",
+      "bureauName": "兒童及少年事務處",
+      "name": "蔡惠貞",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.klcg.gov.tw/tw/children/4253.html"
+    },
+    {
+      "citySlug": "keelung",
+      "bureauName": "法制及勞動處",
+      "name": "劉邦繡",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/0/f1777527820046.jpg",
+      "officialSourceUrl": "https://www.klcg.gov.tw/tw/legallabor/4875.html"
+    },
+    {
+      "citySlug": "keelung",
+      "bureauName": "主計處",
+      "name": "林玉敏",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺北大學會計(學)系碩士畢業"
+      ],
+      "experience": [
+        "新北市政府主計處主任秘書",
+        "新北市政府主計處專門委員",
+        "新北市政府主計處科長",
+        "新北市(臺北縣)政府交通局會計主任"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.klcg.gov.tw/tw/accounting/2368.html"
+    },
+    {
+      "citySlug": "keelung",
+      "bureauName": "人事處",
+      "name": "林燕菲",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "輔仁大學歷史學系學士"
+      ],
+      "experience": [
+        "衛生福利部人事處專門委員",
+        "行政院主計總處人事處專門委員",
+        "行政院農業委員會林務局人事室主任"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.klcg.gov.tw/tw/personnel/2165.html"
+    },
+    {
+      "citySlug": "keelung",
+      "bureauName": "政風處",
+      "name": "李國正",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "政治大學行政管理學系碩士"
+      ],
+      "experience": [
+        "審計部政風室主任",
+        "國防部政風室簡任編纂、簡任視察",
+        "中央印製廠政風室主任"
+      ],
+      "remotePhotoUrl": "https://www.klcg.gov.tw/wSite/public/Attachment/021/f1706834069306.jpg",
+      "officialSourceUrl": "https://www.klcg.gov.tw/tw/ethics/2430.html"
+    },
+    {
+      "citySlug": "keelung",
+      "bureauName": "環境保護局",
+      "name": "馬仲豪",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "基隆市政府官方公告一級局處首長（環境保護局）"
+      ],
+      "experience": [
+        "現任基隆市政府環境保護局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.klepb.klcg.gov.tw/"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "民政處",
+      "name": "曹永明",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "玄奘大學企業管理學系碩士"
+      ],
+      "experience": [
+        "新竹市工商發展投資策進會總幹事",
+        "國民大會代表秘書",
+        "立法院國會助理"
+      ],
+      "remotePhotoUrl": "https://dep-civil.hccg.gov.tw/userfiles/0100/images/666x1024_wmkn_0_C20260713000078.jpg",
+      "officialSourceUrl": "https://dep-civil.hccg.gov.tw/ch/home.jsp?id=224&parentpath=0,2,223"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "民政處",
+      "name": "陳麗琪",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "玄奘大學公共事務管理研究所"
+      ],
+      "experience": [
+        "新竹市香山區區長",
+        "新竹市北區戶政事務所主任",
+        "新竹市政府民政處兵役科科長",
+        "新竹市政府民政處宗教科科長",
+        "新竹市北區區公所民政課長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://dep-civil.hccg.gov.tw/ch/home.jsp?id=225&parentpath=0,2,223"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "財政處",
+      "name": "陳香君",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立清華大學公共政策與管理碩士"
+      ],
+      "experience": [
+        "新竹市政府財政處處長",
+        "新竹市稅務局秘書",
+        "新竹市政府財政處科長",
+        "新竹市立建功高中組長",
+        "新竹市政府財政處科員",
+        "新竹市政府主計處科員",
+        "副處長介紹"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://dep-finance.hccg.gov.tw/ch/home.jsp?id=9&parentpath=0,1"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "財政處",
+      "name": "黃湘鈴",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "國立清華大學公共政策與管理碩士"
+      ],
+      "experience": [
+        "新竹市政府財政處副處長",
+        "新竹市政府財政處科長",
+        "新竹市政府財政處科員",
+        "新竹市立演藝廳組員",
+        "財政部北區國稅局稅務員",
+        "瀏覽人次：18989 人",
+        "回首頁",
+        "TOP"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://dep-finance.hccg.gov.tw/ch/home.jsp?id=9&parentpath=0,1"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "產業發展處",
+      "name": "嚴翊琦",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "玄奘大學大眾傳播碩士"
+      ],
+      "experience": [
+        "新竹市政府城市行銷處 處長",
+        "新竹市政府民政處 處長",
+        "前新竹市長許明財市長室 機要秘書",
+        "瀏覽人次：57754 人 更新日期：113-12-10",
+        "<div"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://dep-construction.hccg.gov.tw/ch/home.jsp?id=11&parentpath=0,2"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "產業發展處",
+      "name": "謝濬鴻",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "新竹市政府簡任秘書",
+        "新竹市政府城市行銷處副處長",
+        "瀏覽人次：43529 人 更新日期：115-04-22",
+        "<div"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://dep-construction.hccg.gov.tw/ch/home.jsp?id=12&parentpath=0,2"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "教育處",
+      "name": "童鳳嬌",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "新竹市政府官方公告一級局處首長（教育處）"
+      ],
+      "experience": [
+        "現任新竹市政府教育處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.hc.edu.tw/"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "工務處",
+      "name": "陳明錚",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立中興大學土木工程 博士",
+        "國立中央大學土木工程 碩士",
+        "朝陽科技大學營建工程系 學士"
+      ],
+      "experience": [
+        "介紹",
+        "朝陽科技大學營建工程系 兼任助理教授",
+        "朝陽科技大學校友會 理事長",
+        "磐禹工程顧問公司 負責人/土木技師",
+        "行政院農業委員會林務局 技士",
+        "中華防災學會 理事",
+        "瀏覽人次：58015 人 更新日期：113-01-29",
+        "您的瀏覽器不支援 JavaScript 或 JavaScript 已停用，請利用鍵盤按住「Alt + ←」返回上一頁。"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://dep-publicwork.hccg.gov.tw/ch/home.jsp?id=10134&parentpath=0,1,10127"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "工務處",
+      "name": "許文奕",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "成功大學土木工程學系 碩士",
+        "中原大學土木工程學系 學士"
+      ],
+      "experience": [
+        "林業及自然保育署南投分署集水區治理科科長",
+        "林業及自然保育署南投分署集水區治理科技正",
+        "林業及自然保育署南投分署集水區治理科技士",
+        "台北市政府工務局建築管理處工程員",
+        "瀏覽人次：38992 人 更新日期：114-12-09",
+        "您的瀏覽器不支援 JavaScript 或 JavaScript 已停用，請利用鍵盤按住「Alt + ←」返回上一頁。",
+        "回首頁",
+        "TOP"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://dep-publicwork.hccg.gov.tw/ch/home.jsp?id=10135&parentpath=0,1,10127"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "都市發展處",
+      "name": "蘇文彬",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "建築師高考及格（98年）",
+        "國立交通大學土木工程學系（營建管理組）碩士",
+        "淡江大學建築學系學士",
+        "國立新竹高級中學"
+      ],
+      "experience": [
+        "新竹市政府都市發展處 副處長",
+        "新竹市政府工務處 副處長",
+        "新竹市政府產業發展處 市場管理科 科長",
+        "新竹市政府都市發展處 使用管理科 科長",
+        "新竹市政府都市發展處 建築管理科 科長",
+        "瀏覽人次：21777 人 更新日期：114-12-08",
+        "您的瀏覽器不支援 JavaScript 或 JavaScript 已停用，請利用鍵盤按住「Alt + ←」返回上一頁。",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://urban.hccg.gov.tw/ch/images/home_pc_03.png",
+      "officialSourceUrl": "https://urban.hccg.gov.tw/ch/home.jsp?id=6&parentpath=0,4"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "都市發展處",
+      "name": "呂清松",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "國立中興大學 都市計劃研究所"
+      ],
+      "experience": [
+        "新竹市政府 產業發展處 副處長",
+        "新竹市政府 城市行銷處 副處長",
+        "新竹市政府 簡任秘書",
+        "新竹市政府 都市發展處 科長",
+        "內政部營建署綜合計畫組 技士",
+        "瀏覽人次：15634 人 更新日期：114-12-08",
+        "您的瀏覽器不支援 JavaScript 或 JavaScript 已停用，請利用鍵盤按住「Alt + ←」返回上一頁。",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://urban.hccg.gov.tw/ch/images/home_pc_03.png",
+      "officialSourceUrl": "https://urban.hccg.gov.tw/ch/home.jsp?id=7&parentpath=0,4"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "交通處",
+      "name": "林正光",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣海洋大學航運管理學系學士",
+        "中華大學運輸科技與物流管理學系碩士"
+      ],
+      "experience": [
+        "新竹市政府交通處科長",
+        "新竹市政府城市行銷處處長",
+        "新竹市政府參議",
+        "副處長簡歷"
+      ],
+      "remotePhotoUrl": "https://dep-traffic.hccg.gov.tw/ch/images/font_s.gif",
+      "officialSourceUrl": "https://dep-traffic.hccg.gov.tw/ch/home.jsp?id=7&parentpath=0,5"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "社會處",
+      "name": "黃佳婷",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "台灣大學國家發展研究所碩士",
+        "政治大學民族學系學士"
+      ],
+      "experience": [
+        "教育部青年發展署科長",
+        "教育部青年發展署專員",
+        "教育部青年發展署科員",
+        "基隆市政府教育局課員",
+        "瀏覽人次：45150 人 更新日期：112-04-07",
+        "您的瀏覽器不支援 JavaScript 或 JavaScript 已停用，請利用鍵盤按住「Alt + ←」返回上一頁。",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://society.hccg.gov.tw/ch/img/dot.gif",
+      "officialSourceUrl": "https://society.hccg.gov.tw/ch/home.jsp?id=64&parentpath=0,1,10"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "社會處",
+      "name": "魏幸雯",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "東吳大學社會工作學系"
+      ],
+      "experience": [
+        "新竹市政府社會處科長",
+        "新竹市政府社會處科員",
+        "桃園縣政府社會局課員",
+        "台北市少年輔導委員會社工督導",
+        "台北市少年輔導委員會社工員",
+        "瀏覽人次：26407 人 更新日期：113-02-11",
+        "您的瀏覽器不支援 JavaScript 或 JavaScript 已停用，請利用鍵盤按住「Alt + ←」返回上一頁。",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://society.hccg.gov.tw/ch/img/dot.gif",
+      "officialSourceUrl": "https://society.hccg.gov.tw/ch/home.jsp?id=65&parentpath=0,1,10"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "勞工及青年處",
+      "name": "吳達偉",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "台灣大學機械工程學研究所 碩士",
+        "台灣大學機械工程學系 學士"
+      ],
+      "experience": [
+        "新北市議會黨團顧問",
+        "立法委員高虹安辦公室主任",
+        "華碩電腦資深工程師",
+        "廣達電腦工程師",
+        "瀏覽人次：40709 人 更新日期：113-12-30",
+        "回首頁",
+        "TOP",
+        "<footer"
+      ],
+      "remotePhotoUrl": "https://dep-labor-youth.hccg.gov.tw/userfiles/2500/images/DSC01683Bs.jpg",
+      "officialSourceUrl": "https://dep-labor-youth.hccg.gov.tw/ch/home.jsp?id=20114&parentpath=0,2,20113"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "勞工及青年處",
+      "name": "莊敏筠",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "國立政治大學 法學院碩士在職專班碩士班（在學中）",
+        "國立陽明交通大學 環境工程研究所 碩士",
+        "國立陽明交通大學 土木工程學系 學士"
+      ],
+      "experience": [
+        "新竹市政府勞工及青年處副處長",
+        "新竹市政府秘書",
+        "新竹市政府行政處副處長",
+        "新竹市政府行政處科長",
+        "新竹市政府工務處科員",
+        "新竹市政府工務處技士",
+        "瀏覽人次：10052 人 更新日期：114-09-08",
+        "回首頁"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://dep-labor-youth.hccg.gov.tw/ch/home.jsp?id=20115&parentpath=0,2,20113"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "地政處",
+      "name": "何憲棋",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "新竹市政府官方公告一級局處首長（地政處）"
+      ],
+      "experience": [
+        "現任新竹市政府地政處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://land.hccg.gov.tw/"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "行政處",
+      "name": "許智堡",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立交通大學土木工程研究所碩士"
+      ],
+      "experience": [
+        "新竹市政府產業發展處處長",
+        "新竹市政府行政處副處長",
+        "新竹市政府行政處科長",
+        "新竹市政府產業發展處 科長",
+        "新竹市政府城市行銷處 技士",
+        "基隆市安樂區公所 技士",
+        "新竹縣政府觀光旅遊處 技士",
+        "瀏覽人次：25468 人 更新日期：113-12-09"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://dep-administration.hccg.gov.tw/ch/home.jsp?id=70&parentpath=0,2,69"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "行政處",
+      "name": "彭孔貞",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "玄奘大學公共事務管理學碩士"
+      ],
+      "experience": [
+        "新竹市政府民政處兵役科科長",
+        "新竹市東區公所行政室主任",
+        "新竹市政府民政處原住民科科長",
+        "新竹市政府行政處新聞科長",
+        "新竹市政府民政處國際與大陸科科長",
+        "瀏覽人次：6235 人 更新日期：114-03-15",
+        "您的瀏覽器不支援 JavaScript 或 JavaScript 已停用，請利用鍵盤按住「Alt + ←」返回上一頁。",
+        "<div"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://dep-administration.hccg.gov.tw/ch/home.jsp?id=71&parentpath=0,2,69"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "養護工程處",
+      "name": "李吳喜",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "新竹市政府官方公告一級局處首長（養護工程處）"
+      ],
+      "experience": [
+        "現任新竹市政府養護工程處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.hccg.gov.tw/parks/index"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "養護工程處",
+      "name": "黃治錦",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "中華大學土木工程學系碩士",
+        "中華大學土木工程學系"
+      ],
+      "experience": [
+        "新竹市北區區公所區長",
+        "新竹市香山區公所區長",
+        "新竹市政府秘書室秘書",
+        "新竹市政府工務處養護科科長",
+        "新竹市政府工務處綜合科科長",
+        "新竹市工務處土木科技士",
+        "上一頁",
+        "瀏覽人次： 1359"
+      ],
+      "remotePhotoUrl": "https://www.hccg.gov.tw/static/css12/images/home/ic_home.svg",
+      "officialSourceUrl": "https://www.hccg.gov.tw/parks/app/artwebsite?module=artwebsite&id=51&serno=null"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "數位發展處",
+      "name": "鄭凱仁",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "中央大學土木工程學系碩士",
+        "中華大學土木工程學系博士"
+      ],
+      "experience": [
+        "教育部資訊及科技教育司/專門委員、科長",
+        "桃園市政府教育局/科長、督學",
+        "桃園市政府地政局/科長",
+        "國防大學環境資訊及工程學系/兼任助理教授",
+        "健行科技大學物業管理系/兼任助理教授",
+        "上一頁",
+        "瀏覽人次： 378",
+        "新竹市政府數位發展處"
+      ],
+      "remotePhotoUrl": "https://digital.hccg.gov.tw/static/css14/images/home/ic_home.svg",
+      "officialSourceUrl": "https://digital.hccg.gov.tw/dodaNEW/app/artwebsite?module=artwebsite&id=11&serno=null"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "數位發展處",
+      "name": "江東霖",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "中興大學土木工程碩士"
+      ],
+      "experience": [
+        "新竹市政府行政處管制考核科科長",
+        "新竹市政府城市行銷處技正",
+        "上一頁",
+        "瀏覽人次： 275",
+        "新竹市政府數位發展處",
+        "地址：300191 新竹市中正路120號",
+        "服務時間：週一至週五 08:00~12:00、13:00~17:00",
+        "小時服務專線：1999（限新竹市境內直撥）、03-5216121轉9"
+      ],
+      "remotePhotoUrl": "https://digital.hccg.gov.tw/static/css14/images/home/ic_home.svg",
+      "officialSourceUrl": "https://digital.hccg.gov.tw/dodaNEW/app/artwebsite?module=artwebsite&id=12&serno=null"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "主計處",
+      "name": "鄭淑芳",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "新竹市政府官方公告一級局處首長（主計處）"
+      ],
+      "experience": [
+        "現任新竹市政府主計處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://dep-auditing.hccg.gov.tw/ch/index.jsp"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "人事處",
+      "name": "柯孟瑩",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣大學國家發展研究所碩士"
+      ],
+      "experience": [
+        "臺北市政府人事處科員",
+        "經濟部水利署人事室科員、專員",
+        "金融監督管理委員會人事室專員",
+        "臺中市政府文化局人事室主任",
+        "財政部中區國稅局人事室主任",
+        "新竹市政府人事處副處長",
+        "電子"
+      ],
+      "remotePhotoUrl": "https://dep-personnel.hccg.gov.tw/userfiles/3103/images/123(1).jpg",
+      "officialSourceUrl": "https://dep-personnel.hccg.gov.tw/ch/home.jsp?id=4&parentpath=0,2,3"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "人事處",
+      "name": "任秋玲",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "國立清華大學人力資源與數位學習科技研究所碩士"
+      ],
+      "experience": [
+        "新竹縣寶山鄉民代表會組員",
+        "新竹縣政府人事室課員",
+        "新竹縣立二重國民中學人事室主任",
+        "新竹縣政府人事處專員、科長",
+        "國立臺灣大學醫學院附設醫院新竹分院人事室主任",
+        "國立陽明交通大學人事室組長",
+        "電子"
+      ],
+      "remotePhotoUrl": "https://dep-personnel.hccg.gov.tw/userfiles/3103/images/%E4%BA%BA%E4%BA%8B%E8%99%95%E5%89%AF%E8%99%95%E9%95%B7.jpg",
+      "officialSourceUrl": "https://dep-personnel.hccg.gov.tw/ch/home.jsp?id=20148&parentpath=0,2,3"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "衛生局",
+      "name": "陳厚全",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "國立陽明大學醫學系 /",
+        "國立陽明交通大學生物資訊研究所(博士班) /",
+        "英國倫敦大學國王學院博士候選人"
+      ],
+      "experience": [
+        "衛生福利部桃園醫院副院長 / 國際醫療衛生促進協會 第三屆理事 /",
+        "中華民國災難醫學會理事 /",
+        "衛生福利部國際醫術團隊醫療組組長 /",
+        "台灣駐馬拉威醫療團隊骨科主治醫師 /",
+        "台北榮民總醫院骨科病科臨床研究員 /",
+        "台北榮民總醫院骨科部住院醫師 /",
+        "中華民國骨科專科醫師 /",
+        "中華民國高壓氧專科醫師 /"
+      ],
+      "remotePhotoUrl": "https://dep.hcchb.gov.tw/ch/images/arror_blue.png",
+      "officialSourceUrl": "https://dep.hcchb.gov.tw/ch/home.jsp?id=12&parentpath=0,11"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "消防局",
+      "name": "李世恭",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "國立中央大學土木工程研究所碩士",
+        "中央警察大學消防學系(60期)"
+      ],
+      "experience": [
+        "新竹市消防局副局長(10203～10602)",
+        "新竹市消防局科長(9707～10203)",
+        "新竹市消防局課長(9307～9706)",
+        "新竹市消防局大隊長(9001～9307)",
+        "新竹市消防局副大隊長(8806～9001)",
+        "新竹市消防局課員(8711～8806)",
+        "新竹市警察局消防警察隊組員(8701~8711)",
+        "新竹市警察局消防警察隊分隊長(8407~8701)"
+      ],
+      "remotePhotoUrl": "https://119.hccg.gov.tw/userfiles/images/1-1%E5%B1%80%E9%95%B7.jpg",
+      "officialSourceUrl": "https://119.hccg.gov.tw/chhcfd/app/artwebsite?module=artwebsite&id=14&serno=null"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "文化局",
+      "name": "王翔郁",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "│美國密蘇里大學博士",
+        "│美國匹茲堡州立大學海軍研究院計畫博士後研究"
+      ],
+      "experience": [
+        "│國立清華大學藝術學院兼任教授",
+        "│國立清華大學宏亮美術館董事",
+        "│元培科技大學光宇藝術中心顧問",
+        "│新竹市文化基金會董事兼執行長",
+        "│中國文化大學大眾傳播學系教授兼系主任",
+        "│國立臺灣藝術大學「藝術學報」編輯",
+        "│台北市報業商業同業公會兒少新聞自律委員會委員",
+        "│2024 IET-ICETA 國際工程科技與應用研討會 會議主席"
+      ],
+      "remotePhotoUrl": "https://culture.hccg.gov.tw/userfiles/5008/images/%E5%B1%80%E9%95%B7.jpg",
+      "officialSourceUrl": "https://culture.hccg.gov.tw/ch/home.jsp?id=627&parentpath=0,2"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "稅務局",
+      "name": "蘇蔚芳",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "新竹市政府官方公告一級局處首長（稅務局）"
+      ],
+      "experience": [
+        "現任新竹市政府稅務局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.hcct.gov.tw/"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "環境保護局",
+      "name": "江盛任",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "新竹市政府官方公告一級局處首長（環境保護局）"
+      ],
+      "experience": [
+        "現任新竹市政府環境保護局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.hccepb.gov.tw/"
+    },
+    {
+      "citySlug": "hsinchu-city",
+      "bureauName": "警察局",
+      "name": "陳源輝",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "華梵大學哲學系碩士",
+        "中央警官學校行政警察學系62期",
+        "臺灣省警察學校警員班104期"
+      ],
+      "experience": [
+        "本局局長",
+        "內政部警政署保防組組長",
+        "內政部警政署鐵路警察局主任秘書",
+        "內政部警政署督察",
+        "雲林縣警察局副局長",
+        "內政部警政署刑事警察局偵防犯罪指揮中心主任",
+        "新北市政府警察局海山分局副分局長",
+        "新北市政府警察局交通警察大隊副大隊長"
+      ],
+      "remotePhotoUrl": "https://www.hccp.gov.tw/userfiles/4104/images/1150120-%E9%99%B3%E6%BA%90%E8%BC%9D.jpg",
+      "officialSourceUrl": "https://www.hccp.gov.tw/ch/home.jsp?id=33&parentpath=0,3"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "民政處",
+      "name": "陳建淳",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "博士畢業"
+      ],
+      "experience": [
+        "竹北市戶政事務所主任 新竹縣政府民政處副處長",
+        "職稱：副處長"
+      ],
+      "remotePhotoUrl": "https://ws.hsinchu.gov.tw/001/Upload/23/relpic/9462/228600/6a6a7ae5-bc0b-47f8-a727-e19fe3c46ba6.jpg",
+      "officialSourceUrl": "https://civil.hsinchu.gov.tw/cp.aspx?n=1153"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "民政處",
+      "name": "羅玉珠",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "東吳大學法律系"
+      ],
+      "experience": [
+        "新竹縣政府文化局秘書 新竹縣政府民政處科長 新竹縣政府地政處科員 新竹縣竹東地政事務所課員 新北市新店地政事務所課員",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://ws.hsinchu.gov.tw/001/Upload/23/relpic/9462/228601/34976a17-7203-40f2-9cfc-f72a79cb28cc.jpg",
+      "officialSourceUrl": "https://civil.hsinchu.gov.tw/cp.aspx?n=1153"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "財政處",
+      "name": "彭惠珠",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "東吳大學會計研究所碩士"
+      ],
+      "experience": [
+        "◆ 新竹縣政府參議",
+        "◆ 新竹縣稅務局局長",
+        "◆ 新竹市稅務局副局長",
+        "◆ 財政部國際財政司專門委員",
+        "◆ 財政部稅制委員會專門委員",
+        "◆ 財政部稅制委員會科長",
+        "◆ 財政部稅制委員會秘書",
+        "◆ 財政部稅制委員會專員"
+      ],
+      "remotePhotoUrl": "https://ws.hsinchu.gov.tw/001/Upload/20/relpic/9116/220352/143e611b-0b95-45af-90b0-0e5a6b124f3b.jpg",
+      "officialSourceUrl": "https://finance.hsinchu.gov.tw/cp.aspx?n=806"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "教育局",
+      "name": "蔡淑貞",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "新竹縣政府官方公告一級局處首長（教育局）"
+      ],
+      "experience": [
+        "現任新竹縣政府教育局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://doe.hcc.edu.tw/"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "工務處",
+      "name": "戴志君",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "台灣大學土木工程研究所碩士"
+      ],
+      "experience": [
+        "交通旅遊處 處長",
+        "交通旅遊處 副處長",
+        "工務處 科長",
+        "交通旅遊處 科長",
+        "農業處 科長",
+        "民政處 技士",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://ws.hsinchu.gov.tw/001/Upload/15/relpic/8986/220525/6cfc211b-27ad-458a-a181-17d4310e727d.jpg",
+      "officialSourceUrl": "https://publicworks.hsinchu.gov.tw/cp.aspx?n=542"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "產業發展處",
+      "name": "陳盈州",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "新竹縣政府官方公告一級局處首長（產業發展處）"
+      ],
+      "experience": [
+        "現任新竹縣政府產業發展處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.hsinchu.gov.tw/"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "勞工處",
+      "name": "湯紹堂",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "中華大學行政管理學系碩士"
+      ],
+      "experience": [
+        "新竹縣政府勞工處副處長",
+        "新竹縣政府社會處副處長",
+        "新竹縣政府秘書（支援消防局）",
+        "新竹縣政府勞工處科員、科長",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://ws.hsinchu.gov.tw/001/Upload/24/relpic/9581/280976/a716274d-f10c-42ce-b592-dff604b01935.jpg",
+      "officialSourceUrl": "https://labor.hsinchu.gov.tw/cp.aspx?n=1504"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "地政處",
+      "name": "陳杰煙",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "中興大學地政系",
+        "中華大學建築與都市計畫研究所"
+      ],
+      "experience": [
+        "新竹縣新湖地政事務所課員",
+        "新竹縣政府地政處科員",
+        "新竹縣政府地政處地用科科長",
+        "新竹縣竹東地政事務所主任",
+        "新竹縣地政處副處長",
+        "職稱 ： 地政處副處長"
+      ],
+      "remotePhotoUrl": "https://land.hsinchu.gov.tw/archive/image/20190604%E9%99%B3%E6%9D%B0%E7%85%99%E4%B8%BB%E4%BB%BB.jpg",
+      "officialSourceUrl": "https://land.hsinchu.gov.tw/content/?parent_id=10004&type_id=10004"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "地政處",
+      "name": "鄒怡明",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "中興大學地政系",
+        "政治大學地政系研究所"
+      ],
+      "experience": [
+        "苗栗縣竹南地政事務所課員",
+        "新竹縣竹東地政事務所課員",
+        "新竹縣政府地政處科員",
+        "新竹縣竹北地政事務所課長",
+        "新竹縣竹東地政事務所課長",
+        "新竹縣新湖地政事務所秘書",
+        "新竹縣政府地政處地用科科長",
+        "回首頁"
+      ],
+      "remotePhotoUrl": "https://land.hsinchu.gov.tw/archive/image/%E9%84%92%E6%80%A1%E6%98%8E-58563-ok.jpg",
+      "officialSourceUrl": "https://land.hsinchu.gov.tw/content/?parent_id=10004&type_id=10004"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "交通旅遊處",
+      "name": "姜禮仙",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "新竹縣政府官方公告一級局處首長（交通旅遊處）"
+      ],
+      "experience": [
+        "現任新竹縣政府交通旅遊處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://traffic.hsinchu.gov.tw/"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "傳播行銷處",
+      "name": "蔡宜綾",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "新竹縣政府官方公告一級局處首長（傳播行銷處）"
+      ],
+      "experience": [
+        "現任新竹縣政府傳播行銷處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.hsinchu.gov.tw/"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "原住民族行政處",
+      "name": "雲天寶",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://indigenous.hsinchu.gov.tw/cp.aspx?n=276"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "人事處",
+      "name": "謝玥華",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "中國文化大學德國語文學系大學畢業"
+      ],
+      "experience": [
+        "苗栗縣議會人事室主任",
+        "苗栗縣政府人事處副處長",
+        "國立清華大學人事室組長",
+        "國立竹北高級中學人事室主任",
+        "新竹縣政府人事處專員",
+        "新竹縣立關西國民中學人事室主任",
+        "新竹縣政府人事室科員",
+        "職稱： 副處長"
+      ],
+      "remotePhotoUrl": "https://ws.hsinchu.gov.tw/001/Upload/17/relpic/9025/241680/20330ed6-93f4-46a0-a2f0-00d5e6437e24.jpg",
+      "officialSourceUrl": "https://personnel.hsinchu.gov.tw/cp.aspx?n=619"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "人事處",
+      "name": "鍾素菁",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "國立清華大學教育心理與諮商研究所碩士畢業",
+        "逢甲大學國際貿易學系大學畢業"
+      ],
+      "experience": [
+        "新竹縣政府稅務局人事室主任",
+        "新竹縣政府人事處科長",
+        "新竹縣峨眉鄉公所人事室主任",
+        "新竹縣政府人事處科員",
+        "苗栗縣通霄鎮公所課員",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://ws.hsinchu.gov.tw/001/Upload/17/relpic/9025/241680/20330ed6-93f4-46a0-a2f0-00d5e6437e24.jpg",
+      "officialSourceUrl": "https://personnel.hsinchu.gov.tw/cp.aspx?n=619"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "政風處",
+      "name": "連心蘭",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "東吳大學法律學系碩士"
+      ],
+      "experience": [
+        "臺東縣政府政風處副處長",
+        "臺灣高等法院政風室主任",
+        "文化部政風處副處長",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://ws.hsinchu.gov.tw/001/Upload/18/relpic/9047/220487/224c7d59-d513-46a6-b235-3f775faf460b.jpg",
+      "officialSourceUrl": "https://ethics.hsinchu.gov.tw/cp.aspx?n=666"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "衛生局",
+      "name": "殷東成",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "WORKING EXPERIENCE：",
+        "行政院衛生署 醫事處科長(2003.6-2004.8)",
+        "新竹縣政府 衛生局副局長(2004.8 - 2009.7)",
+        "學術論文： 殷東成（1995）．台北地區男護士及男護生之角色壓力及其因應方式之研究．台北：國立陽明大學公共衛生學研究所。",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://ws.hcshb.gov.tw/001/Upload/402/relpic/9034/1/eba9b5d4-a45e-43dc-be7d-1f66932b8edb.jpg",
+      "officialSourceUrl": "https://www.hcshb.gov.tw/cp.aspx?n=16"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "環境保護局",
+      "name": "朱振群",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "新竹縣政府官方公告一級局處首長（環境保護局）"
+      ],
+      "experience": [
+        "現任新竹縣政府環境保護局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.hcepb.gov.tw/"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "警察局",
+      "name": "林建隆",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學資訊管理學系64期畢業",
+        "中央警察大學資訊研究所碩士"
+      ],
+      "experience": [
+        "內政部警政署刑事警察局 科技犯罪防制中心 主任",
+        "內政部警政署 資訊室 主任",
+        "內政部警政署刑事警察局 科技研發科 技正",
+        "內政部警政署刑事警察局 偵查第九大隊 大隊長",
+        "內政部警政署刑事警察局 刑事資訊科 科長",
+        "相關圖檔",
+        "<nav"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.hchpb.gov.tw/Tw/Common/SinglePage?filter=92F74CEE-36E0-4786-BCB3-6DB328CD0604&siteid=6d0e3b6b-4623-45b4-ba6e-395e3b79eae0"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "警察局",
+      "name": "詹忠",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "臺灣警察專科學校專科警員班第3期畢業",
+        "中央警察大學行政警察學系58期畢業"
+      ],
+      "experience": [
+        "苗栗縣警察局 副局長",
+        "臺北市政府警察局 保安警察大隊 副大隊長",
+        "臺北市政府警察局 大安分局 副分局長",
+        "臺北市政府警察局 士林分局 副分局長",
+        "臺北市政府警察局 南港分局 副分局長",
+        "桃園市政府警察局 督察",
+        "桃園市政府警察局 保防科 科長",
+        "桃園市政府警察局 防治科 科長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.hchpb.gov.tw/Tw/Common/SinglePageMD?filter=15623129-24f5-4fac-90dc-cd3f8d459747&siteid=6d0e3b6b-4623-45b4-ba6e-395e3b79eae0&id=82b944e0-c115-44d5-9bc3-0748c679c12b"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "消防局",
+      "name": "陳中振",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警官學校正科58期2隊畢業",
+        "國立臺北大學公共行政學系碩士級結業",
+        "國立中央大學土木工程學系研究所碩士"
+      ],
+      "experience": [
+        "新竹縣警察局消防警察隊分隊長",
+        "新竹縣警察局消防警察隊組長",
+        "新竹縣消防局課長",
+        "新竹縣消防局秘書",
+        "新竹縣政府消防局秘書",
+        "新竹縣政府消防局副局長",
+        "年12月25日晉升新竹縣政府消防局局長",
+        "最後修改日期：2025-03-20"
+      ],
+      "remotePhotoUrl": "https://fire.hsinchu.gov.tw/upload/cht/article/48ca6fd729082f349f3134d6ecbbd366.jpg",
+      "officialSourceUrl": "https://fire.hsinchu.gov.tw/cht/index.php?code=list&ids=10"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "文化局",
+      "name": "朱淑敏",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣大學歷史學系"
+      ],
+      "experience": [
+        "新竹縣政府行政處副處長",
+        "新竹縣政府綜合發展處副處長",
+        "新竹縣政府文化局副局長、科長、科員",
+        "回首頁",
+        "<footer"
+      ],
+      "remotePhotoUrl": "https://www.hchcc.gov.tw/files/common_unit_id/4bbb3763-f006-4071-9cf3-dffdf232b15b/pic/7604E621-D460-4EFA-BFD2-72DE18B225DA.jpg",
+      "officialSourceUrl": "https://www.hchcc.gov.tw/Tw/Common/SinglePage?filter=92F74CEE-36E0-4786-BCB3-6DB328CD0604"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "民政處",
+      "name": "巫志偉",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "政戰學校法律系39期82年班畢業",
+        "中興大學國務所在職碩士班畢業"
+      ],
+      "experience": [
+        "法制科長",
+        "機要秘書",
+        "消費者保護官",
+        "簡任秘書",
+        "副處長",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNDAzL2NrZmlsZS80NDMxMWUxNi00MGQ0LTQ3MmYtYmMzYS01MzY3N2IyYjEzMjguanBn&n=LS0t5rCR5pS%2f6JmV6ZW355u454mHLmpwZw%3d%3d",
+      "officialSourceUrl": "https://www.miaoli.gov.tw/civil_affairs/cp.aspx?n=396"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "財政處",
+      "name": "郭春美",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "中華大學工業管理研究所"
+      ],
+      "experience": [
+        "年公務人員薦任升官等考試",
+        "苗栗縣政府財政處財務科科長",
+        "苗栗縣政府財政處副處長",
+        "苗栗縣政府財政處處長",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://webws.miaoli.gov.tw/001/Upload/405/relpic/9026/164/56cbb762-6af9-4114-8f5f-9ce72948e897.jpg",
+      "officialSourceUrl": "https://www.miaoli.gov.tw/finance/cp.aspx?n=485"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "水利處",
+      "name": "楊明鐃",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "碩士"
+      ],
+      "experience": [
+        "省水利局第二工程處工程員",
+        "經濟部水利署第二河川局副工程",
+        "苗栗縣政府工務處科長",
+        "苗栗縣政府建設處副處長",
+        "苗栗縣政府水利處處長",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://webws.miaoli.gov.tw/001/Upload/407/attachment/9036/211/201007300221524005577027.jpg",
+      "officialSourceUrl": "https://www.miaoli.gov.tw/economic_affairs/cp.aspx?n=552"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "交通工務處",
+      "name": "古明弘",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立成功大學土木工程系研究所畢(結構組)"
+      ],
+      "experience": [
+        "苗栗縣政府建設局 技士",
+        "苗栗縣政府工務旅遊局 課長",
+        "苗栗縣政府工務處 科長",
+        "苗栗縣政府水利城鄉處 副處長",
+        "苗栗縣政府秘書長室 簡任秘書",
+        "苗栗縣政府工務處 副處長",
+        "苗栗縣政府交通工務處 處長(現職)",
+        "年特種考試台灣省及福建省基層公務人員考試及格"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.miaoli.gov.tw/public_works/cp.aspx?n=577"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "教育處",
+      "name": "葉芯慧",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立成功大學 歷史學系 畢業",
+        "國立臺灣師範大學 教育心理與輔導學系 碩士"
+      ],
+      "experience": [
+        "苗栗縣政府教育局 課員(89年7月~93年8月)",
+        "苗栗縣政府教育局 督學(93年8月~95年11月)",
+        "苗栗縣政府教育局 課長(95年11月~97年7月)",
+        "苗栗縣政府教育處 科長(97年7月~103年7月)",
+        "苗栗縣政府教育處 副處長(103年7月~111年1月)",
+        "回頂端",
+        "網站資料開放宣告 隱私權及資訊安全宣告",
+        "苗栗縣政府教育處 最佳瀏覽解析度1024*768"
+      ],
+      "remotePhotoUrl": "https://www.mlc.edu.tw/Upload/Account/17901539312159.jpg",
+      "officialSourceUrl": "https://www.mlc.edu.tw/System/main/Org/Director.php"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "教育處",
+      "name": "彭德俊",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "國立中央大學土木工程學系碩士畢業"
+      ],
+      "experience": [
+        "簡介"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.mlc.edu.tw/System/main/Org/DeputyDirector.php"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "社會處",
+      "name": "張國棟",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "苗栗縣政府社會處科員",
+        "退輔會八德榮民自費安養中心輔導員",
+        "苗栗縣政府社會處專員",
+        "苗栗縣政府社會處社工科科長",
+        "苗栗縣政府社會處副處長",
+        "專長",
+        "社會工作",
+        "社會福利政策"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.miaoli.gov.tw/social_affairs/cp.aspx?n=676"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "農業處",
+      "name": "陳樹義",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立嘉義大學森林暨自然資源學系碩士"
+      ],
+      "experience": [
+        "林務局新竹林區管理處大湖工作站技術士",
+        "本府農業處林務科科長",
+        "本府原住民行政處副處長",
+        "本府農業處副處長",
+        "獅潭鄉代理鄉長",
+        "銅鑼鄉代理鄉長",
+        "<div"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.miaoli.gov.tw/agriculture/cp.aspx?n=623"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "地政處",
+      "name": "梁煜誠",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://webws.miaoli.gov.tw/001/Upload/412/relpic/9061/260/04941e2e-ca74-4184-8648-600cf443c10e@710x470.jpg",
+      "officialSourceUrl": "https://www.miaoli.gov.tw/land/cp.aspx?n=766"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "勞工及青年發展處",
+      "name": "王浩中",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "行政院農業委員會水土保持局第二工程所 技佐",
+        "經濟部水資源局 助理工程司",
+        "行政院農業委員會 技士、技正",
+        "臺灣自來水股份有限公司 工程師、組長、秘書",
+        "行政院農業委員會苗栗區農業改良場 秘書室主任",
+        "國立聯合大學 總務處組長",
+        "苗栗縣政府文化觀光局 副局長",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNDExL2NrZmlsZS84OWIyMjkzYy05NWQ3LTQxZDMtYTc1OS1iNDU5YTE2ZDJlNjkucG5n&n=aW1hZ2UucG5n",
+      "officialSourceUrl": "https://www.miaoli.gov.tw/labor_youth/cp.aspx?n=722"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "原住民族及族群發展處",
+      "name": "盧曉玲",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "國立台北教育大學教育政策與管理研究所碩士 畢業"
+      ],
+      "experience": [
+        "苗栗縣汶水國小 教師(80年7月~87年8月)",
+        "&ensp",
+        "苗栗縣東河國小 主任(87年7月~89年8月)",
+        "苗栗縣瑞湖國小 主任(89年7月~99年8月)",
+        "苗栗縣梅園國小 校長(99年7月~101年8月)",
+        "苗栗縣泰興國小 校長(101年7月~113年2月)",
+        "苗栗縣原住民族教育資源中心主任(109年7月~113年2月)",
+        "現任： 苗栗縣政府原住民族及族群發展處 處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://cipa.miaoli.gov.tw/cp.aspx?n=2366"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "長期照護處",
+      "name": "莊素玲",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "苗栗縣政府官方公告一級局處首長（長期照護處）"
+      ],
+      "experience": [
+        "現任苗栗縣政府長期照護處處長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://longcare.miaoli.gov.tw/"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "行政處",
+      "name": "許淑娥",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "淡江大學畢業"
+      ],
+      "experience": [
+        "１．苗栗縣政府文書科科長",
+        "２．苗栗縣政府秘書",
+        "３．苗栗縣政府行政處副處長",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNDEzL2NrZmlsZS9mZGQxNzQwYS1jNTBlLTQxOWYtOGY4Ny0zMmIzNjNhYzdmMWEucG5n&n=aW1hZ2UtMjAyMDAyMjUxNTA0NTktMi5wbmc%3d",
+      "officialSourceUrl": "https://www.miaoli.gov.tw/general_affairs/cp.aspx?n=842"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "數位研考處",
+      "name": "黃智群",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "竹南高中",
+        "文化大學市政系",
+        "聯合大學經濟社會所"
+      ],
+      "experience": [
+        "．都市計畫技師",
+        "．苗栗縣政府城鄉科長",
+        "．苗栗縣政府都計科長",
+        "．苗栗縣政府工商處副處長",
+        "．苗栗縣政府工商處處長",
+        "．苗栗縣政府文觀局副局長",
+        "．苗栗縣政府參議",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://webws.miaoli.gov.tw/001/Upload/493/relpic/15236/5270/efc30ccb-de92-4401-b339-4fb174468142.jpg",
+      "officialSourceUrl": "https://www.miaoli.gov.tw/digital_research/cp.aspx?n=10851"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "主計處",
+      "name": "顏香儒",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "朝陽科技大學財務金融研究所"
+      ],
+      "experience": [
+        "彰化縣議會會計室主任",
+        "臺灣省諮議會會計室主任",
+        "行政院主計總處視察",
+        "行政院主計總處專員",
+        "行政院主計總處科員",
+        "現任：苗栗縣政府主計處處長",
+        "<div"
+      ],
+      "remotePhotoUrl": "https://webws.miaoli.gov.tw/001/Upload/415/relpic/9076/291/6199c52a-a0b3-4bdf-82b4-4f001c8dc36f.jpg",
+      "officialSourceUrl": "https://www.miaoli.gov.tw/accounting/cp.aspx?n=913"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "政風處",
+      "name": "范谷良",
+      "title": "處長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學刑事警察研究所碩士畢業"
+      ],
+      "experience": [
+        "法務部廉政署南部地區調查組科長",
+        "法務部廉政署中部地區調查組科長",
+        "新竹縣政府政風處副處長",
+        "彰化縣政府政風處副處長",
+        "<div"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.miaoli.gov.tw/civil_service/cp.aspx?n=959"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "警察局",
+      "name": "傅孟煒",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警官學校第51期外事警察學系"
+      ],
+      "experience": [
+        "新竹縣政府警察局副局長",
+        "新竹市警察局副局長",
+        "臺中市政府警察局主任",
+        "臺中市政府警察局督察",
+        "新竹縣政府警察局督察長",
+        "新竹市警察局分局長",
+        "新竹縣政府警察局分局長"
+      ],
+      "remotePhotoUrl": "https://www.mpb.gov.tw/df_ufiles/df_pics/Images/%E5%89%AF%E5%B1%80%E9%95%B7_-%E5%82%85%E5%AD%9F%E7%85%92.jpg",
+      "officialSourceUrl": "https://www.mpb.gov.tw/content/index?Parser=1,4,98,41"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "衛生局",
+      "name": "楊文志",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "苗栗縣政府官方公告一級局處首長（衛生局）"
+      ],
+      "experience": [
+        "現任苗栗縣政府衛生局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.mlshb.gov.tw/"
+    },
+    {
+      "citySlug": "miaoli",
+      "bureauName": "環境保護局",
+      "name": "沈鳳臺",
+      "title": "局長",
+      "party": "無黨籍",
+      "education": [
+        "苗栗縣政府官方公告一級局處首長（環境保護局）"
+      ],
+      "experience": [
+        "現任苗栗縣政府環境保護局局長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.mlepb.gov.tw/"
+    }
+  ]
+}

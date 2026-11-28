@@ -1,0 +1,1419 @@
+{
+  "scrapedAt": "2026-11-28T22:40:58.542Z",
+  "batch": "nationwide-22-counties-deputy-heads",
+  "bureauLeaders": [
+    {
+      "citySlug": "chiayi-county",
+      "bureauName": "警察局",
+      "name": "陳譽仁",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "內政部警政署航空警察局高雄分局分局長",
+        "高雄市政府警察局防治科科長",
+        "高雄市政府警察局訓練科專員",
+        "內政部警政署署長室秘書",
+        "高雄市政府警察局少年警察隊隊長",
+        "瀏覽人數：31223",
+        "▴Open ▾Close",
+        ":::"
+      ],
+      "remotePhotoUrl": "https://www.cypd.gov.tw/images/main-station/chairman_m02.jpg",
+      "officialSourceUrl": "https://www.cypd.gov.tw/Article/940fe346-3c78-bf78-6ae7-758e825e0ff5"
+    },
+    {
+      "citySlug": "hsinchu-county",
+      "bureauName": "警察局",
+      "name": "邱幼媚",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺北大學公共行政暨政策學系碩士",
+        "中央警官學校行政警察科系58期畢業",
+        "個人簡歷",
+        "金門縣警察局 副局長",
+        "臺中市政府警察局 人事室 主任",
+        "內政部警政署 人事室 科長"
+      ],
+      "experience": [],
+      "remotePhotoUrl": "https://www.hchpb.gov.tw/Tw/Common/Downloader?id=b7291645-488b-4b15-bf41-3ef0a10f66c3",
+      "officialSourceUrl": "https://www.hchpb.gov.tw/Tw/Common/SinglePageMD?filter=15623129-24f5-4fac-90dc-cd3f8d459747&SiteID=6d0e3b6b-4623-45b4-ba6e-395e3b79eae0&id=049a88a0-d96f-40ae-a6c5-90320c853c80"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "人事處",
+      "name": "陳怡秀",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府人事處副處長（襄理處務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397210000A",
+      "note": "辦公室電話：07-3368333#3641｜主管業務：襄理處務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "工務局",
+      "name": "吳瑞川",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府工務局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397110000G",
+      "note": "辦公室電話：07-3368333#2275｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "工務局",
+      "name": "黃榮慶",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府工務局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397110000G",
+      "note": "辦公室電話：07-3368333-3226｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "文化局",
+      "name": "簡美玲",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府文化局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397330000E",
+      "note": "辦公室電話：07-2225136#8306｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "文化局",
+      "name": "簡嘉論",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府文化局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397330000E",
+      "note": "辦公室電話：07-2288808｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "水利局",
+      "name": "梁錦淵",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府水利局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397250000G",
+      "note": "辦公室電話：07-7995678#2012｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "主計處",
+      "name": "陳碧美",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府主計處副處長（襄理處務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397200000A",
+      "note": "辦公室電話：07-3314770｜主管業務：襄理處務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "交通局",
+      "name": "黃榮輝",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府交通局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397290000H",
+      "note": "辦公室電話：07-2299825#122｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "交通局",
+      "name": "劉建邦",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府交通局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397290000H",
+      "note": "辦公室電話：07-2299825#102｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "地政局",
+      "name": "吳宗明",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府地政局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397160000A",
+      "note": "辦公室電話：07-3343222｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "地政局",
+      "name": "張文欽",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府地政局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397160000A",
+      "note": "辦公室電話：07-3333887｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "法制局",
+      "name": "徐武德",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府法制局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397310000A",
+      "note": "辦公室電話：07-3368333#3694｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "社會局",
+      "name": "葉玉如",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府社會局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397120000J",
+      "note": "辦公室電話：07-3373403｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "社會局",
+      "name": "葉欣雅",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府社會局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397120000J",
+      "note": "辦公室電話：07-3373408｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "青年局",
+      "name": "汪小芬",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府青年局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397430000A",
+      "note": "辦公室電話：07-7990380｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "政風處",
+      "name": "王俊凱",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府政風處副處長（襄理處務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397230000A",
+      "note": "辦公室電話：07-3368333#3670｜主管業務：襄理處務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "毒品防制局",
+      "name": "郭培榮",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府毒品防制局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397400000I",
+      "note": "辦公室電話：07-2111311#302｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "研究發展考核委員會",
+      "name": "何宜綸",
+      "title": "副主任委員",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府研究發展考核委員會副主任委員（襄理會務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397220000A",
+      "note": "辦公室電話：07-3390101｜主管業務：襄理會務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "原住民事務委員會",
+      "name": "陳幸雄",
+      "title": "副主任委員",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府原住民事務委員會副主任委員（襄理會務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397340000A",
+      "note": "辦公室電話：07-7995678-1703｜主管業務：襄理會務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "海洋局",
+      "name": "羅長安",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府海洋局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397390000A",
+      "note": "辦公室電話：07-7406379｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "消防局",
+      "name": "林原興",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府消防局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397320000A",
+      "note": "辦公室電話：07-8127511｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "消防局",
+      "name": "邱榮振",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府消防局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397320000A",
+      "note": "辦公室電話：07-8126262｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "財政局",
+      "name": "曾純倩",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府財政局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397030000D",
+      "note": "辦公室電話：07-3314626｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "財政局",
+      "name": "黃琛",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府財政局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397030000D",
+      "note": "辦公室電話：07-3342876｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "捷運工程局",
+      "name": "王正一",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府捷運工程局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397370000H",
+      "note": "辦公室電話：07-3368333#2861｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "捷運工程局",
+      "name": "郭林堯",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府捷運工程局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397370000H",
+      "note": "辦公室電話：07-3368333#2859｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "都市發展局",
+      "name": "王屯電",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府都市發展局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397360000G",
+      "note": "辦公室電話：07-3348288｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "都市發展局",
+      "name": "郭進宗",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府都市發展局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397360000G",
+      "note": "辦公室電話：07-3318881｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "勞工局",
+      "name": "皮忠謀",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府勞工局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397240000J",
+      "note": "辦公室電話：07-8118335｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "新聞局",
+      "name": "范正益",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府新聞局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397180000E",
+      "note": "辦公室電話：07-3333267｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "農業局",
+      "name": "高鎮遠",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府農業局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397270000G",
+      "note": "辦公室電話：07-7995678#6016｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "農業局",
+      "name": "梁銘憲",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府農業局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397270000G",
+      "note": "辦公室電話：07-7995678#6012｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "運動發展局",
+      "name": "謝汀嵩",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府運動發展局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397420000E",
+      "note": "辦公室電話：07-5813605｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "衛生局",
+      "name": "王小星",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府衛生局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397140000I",
+      "note": "辦公室電話：07-7243225｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "衛生局",
+      "name": "潘炤穎",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府衛生局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397140000I",
+      "note": "辦公室電話：07-7134000#3201｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "環境保護局",
+      "name": "高宗永",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府環境保護局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397150000I",
+      "note": "辦公室電話：07-7351500#1670｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "環境保護局",
+      "name": "黃世宏",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府環境保護局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397150000I",
+      "note": "辦公室電話：07-7351500#1650｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "警察局",
+      "name": "侯東輝",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府警察局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397130000C",
+      "note": "辦公室電話：07-2115453｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "警察局",
+      "name": "梁東山",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府警察局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397130000C",
+      "note": "辦公室電話：07-2115452｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "警察局",
+      "name": "蔡文峰",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府警察局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397130000C",
+      "note": "辦公室電話：07-2735553｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "觀光局",
+      "name": "劉秀英",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府觀光局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397380000H",
+      "note": "辦公室電話：07-7409808｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kaohsiung",
+      "bureauName": "觀光局",
+      "name": "鍾致遠",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [
+        "現任高雄市政府觀光局副局長（襄理局務）"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kpdforum.kcg.gov.tw/Manager2/Gov_Info.aspx?ID=397380000H",
+      "note": "辦公室電話：07-7409809｜主管業務：襄理局務"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "財政處",
+      "name": "陳緯仁",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "國立金門大學企業管理研究所碩士"
+      ],
+      "experience": [
+        "金門縣政府縣長室秘書",
+        "金門縣政府綜合發展處副處長",
+        "金門酒廠實業股份有限公司行銷處經理",
+        "金門縣政府財政處科長",
+        "衛生福利部金門醫院主計室主任",
+        "金湖鎮公所主計室主計員",
+        "金寧鄉公所主計室主計員",
+        "金門縣政府主計處科員"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kmfinance.kinmen.gov.tw/cp.aspx?n=78B5BE16EDEF0A23"
+    },
+    {
+      "citySlug": "kinmen",
+      "bureauName": "觀光處",
+      "name": "何佩舉",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://kmtd.kinmen.gov.tw/cp.aspx?n=F9386B2AFDD283F3"
+    },
+    {
+      "citySlug": "new-taipei",
+      "bureauName": "消防局",
+      "name": "陳國忠",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "淡江大學公共政策研究所碩士",
+        "中央警察大學消防科學研究所碩士",
+        "行政警察人員三等特考",
+        "中央警官學校50期消防學系",
+        "74年乙等消防特考"
+      ],
+      "experience": [
+        "新北市政府消防局副局長",
+        "新北市災害防救辦公室執行長",
+        "新北市政府消防局主任秘書",
+        "新北市政府消防局專門委員代理主任秘書",
+        "新北市政府消防局科長兼任特搜大隊大隊長",
+        "新北市政府消防局科長",
+        "臺北縣政府消防局科長",
+        "臺北縣政府消防局課長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.fire.ntpc.gov.tw/PageStaffing?fid=173"
+    },
+    {
+      "citySlug": "new-taipei",
+      "bureauName": "捷運工程局",
+      "name": "王益翔",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://www.dorts.ntpc.gov.tw/cdn-cache/webp/1200/image/20260709/2bd345a6-ad0b-4452-b367-6d1e2d665701.webp",
+      "officialSourceUrl": "https://www.dorts.ntpc.gov.tw/agency/organization"
+    },
+    {
+      "citySlug": "new-taipei",
+      "bureauName": "捷運工程局",
+      "name": "鄭智銘",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://www.dorts.ntpc.gov.tw/cdn-cache/webp/1200/image/20260323/e9d5f6c4-afcb-475d-9e27-f660594517cb.webp",
+      "officialSourceUrl": "https://www.dorts.ntpc.gov.tw/agency/organization"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "農漁局",
+      "name": "陳銓汶",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.penghu.gov.tw/farm/home.jsp?id=84",
+      "note": "辦公室電話：06-9262620#290 06-926-4085"
+    },
+    {
+      "citySlug": "penghu",
+      "bureauName": "警察局",
+      "name": "沈建仁",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "國立高雄師範大學教育學院成人教育研究所組織發展與領導碩士",
+        "中央警察大學刑事警察學系66期畢業"
+      ],
+      "experience": [
+        "高雄市政府警察局防治科科長",
+        "高雄市政府警察局督察",
+        "高雄市政府警察局新興分局副分局長",
+        "高雄市政府警察局小港分局副分局長",
+        "高雄市政府警察局少年警察隊隊長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.phpb.gov.tw/home.jsp?id=145"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "行政暨研考處",
+      "name": "李美枝",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.pthg.gov.tw/planra/cp.aspx?n=BB69C06391F86F6B&s=AD3C20EEBF1EF4B1"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "城鄉發展處",
+      "name": "張宛婷",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "國立成功大學都市計劃研究所"
+      ],
+      "experience": [
+        "屏東縣政府城鄉發展處副處長",
+        "屏東縣政府交通旅遊處副處長",
+        "屏東縣政府城鄉發展處科長",
+        "雲林縣政府城鄉發展處科長",
+        "宜蘭縣政府建設處技士",
+        "新竹市政府都市發展局聘用規劃師"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.pthg.gov.tw/planeab/cp.aspx?n=90586F8A7E5F4397"
+    },
+    {
+      "citySlug": "pingtung",
+      "bureauName": "勞動暨青年發展處",
+      "name": "蘇淑貞",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "https://www-ws.pthg.gov.tw/Upload/2015pthg/26/ckfile/e4da8d53-6e5b-4ce3-bc9d-a201b1843dfd.jpg",
+      "officialSourceUrl": "https://www.pthg.gov.tw/planlab/cp.aspx?n=1B5D693DA346D752&s=5AAC2893E4288592"
+    },
+    {
+      "citySlug": "taichung",
+      "bureauName": "文化局",
+      "name": "施純福",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.culture.taichung.gov.tw/2061062/2099382/2107804/2107909/post"
+    },
+    {
+      "citySlug": "taichung",
+      "bureauName": "水利局",
+      "name": "馬名謙",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.wrs.taichung.gov.tw/28316/Lpsimplelist"
+    },
+    {
+      "citySlug": "taichung",
+      "bureauName": "水利局",
+      "name": "韓乃斌",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.wrs.taichung.gov.tw/28316/Lpsimplelist"
+    },
+    {
+      "citySlug": "taichung",
+      "bureauName": "社會局",
+      "name": "林資芮",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.society.taichung.gov.tw/565916/Lpsimplelist"
+    },
+    {
+      "citySlug": "taichung",
+      "bureauName": "社會局",
+      "name": "廖宗侯",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.society.taichung.gov.tw/565916/Lpsimplelist"
+    },
+    {
+      "citySlug": "taichung",
+      "bureauName": "建設局",
+      "name": "陳永欣",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.construction.taichung.gov.tw/27796/Lpsimplelist"
+    },
+    {
+      "citySlug": "taichung",
+      "bureauName": "建設局",
+      "name": "顏煥義",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.construction.taichung.gov.tw/27796/Lpsimplelist"
+    },
+    {
+      "citySlug": "taichung",
+      "bureauName": "秘書處",
+      "name": "李政峯",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.secretariat.taichung.gov.tw/14620/Lpsimplelist"
+    },
+    {
+      "citySlug": "taichung",
+      "bureauName": "財政局",
+      "name": "游孟樫",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.finance.taichung.gov.tw/29537/29734/29737/29740/Lpsimplelist"
+    },
+    {
+      "citySlug": "taichung",
+      "bureauName": "都市發展局",
+      "name": "陳煒壬",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.ud.taichung.gov.tw/29012/Lpsimplelist"
+    },
+    {
+      "citySlug": "taichung",
+      "bureauName": "都市發展局",
+      "name": "謝美惠",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.ud.taichung.gov.tw/29012/Lpsimplelist"
+    },
+    {
+      "citySlug": "taichung",
+      "bureauName": "警察局",
+      "name": "王旭昌",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學交通管理研究所碩士",
+        "中央警察大學交通學系56期"
+      ],
+      "experience": [
+        "臺北市政府警察局 督察長",
+        "花蓮縣警察局 局長",
+        "內政部警政署航空警察局 副局長",
+        "內政部警政署法制室 主任",
+        "內政部警政署保安警察第七總隊 主任秘書",
+        "臺北市政府警察局大安分局 分局長",
+        "臺北市政府警察局中正第二分局 分局長",
+        "原副局長陳宗能115年7月16日屆齡退休，原職務由主任秘書張義昌代理。"
+      ],
+      "remotePhotoUrl": "https://www.police.taichung.gov.tw/userfiles/tcpolice01/images/1140801-web-page01.jpg",
+      "officialSourceUrl": "https://www.police.taichung.gov.tw/ch/home.jsp?id=20&parentpath=0,2,17"
+    },
+    {
+      "citySlug": "tainan",
+      "bureauName": "民政局",
+      "name": "吳明熙",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [],
+      "experience": [],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://bca.tainan.gov.tw/News.aspx?n=24615&sms=20816",
+      "note": "辦公室電話：06-3901098(永華)"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "工務局",
+      "name": "張郁慧",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣工業技術學院營建工程技術研究所工學碩士畢業",
+        "國立臺灣工業技術學院營建工程技術學系畢業"
+      ],
+      "experience": [
+        "臺北市政府工務局副局長",
+        "臺北市政府秘書處參事兼代臺北市政府工務局副局長",
+        "臺北市政府秘書處參事兼代臺北市政府工務局主任秘書",
+        "臺北市政府工務局公園路燈工程管理處處長",
+        "臺北市政府資訊局主任秘書",
+        "臺北市政府資訊處專門委員",
+        "臺北市政府工務局科長",
+        "臺北市政府工務局技正"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/297/relpic/31814/4897014/66219243871.jpg",
+      "officialSourceUrl": "https://pwd.gov.taipei/News.aspx?n=B1FF4F6119F8A5B8&sms=7CAF6BD4D3E48630"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "工務局",
+      "name": "程培嘉",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "國立臺灣科技大學 自動化及控制研究所 碩士"
+      ],
+      "experience": [
+        "臺北市政府工務局衛生下水道工程處處長",
+        "臺北市政府工務局衛生下水道工程處副處長",
+        "臺北市政府工務局簡任技正",
+        "臺北市政府工務局衛生下水道工程處總工程司",
+        "臺北市政府工務局水利工程處副總工程司",
+        "臺北市政府工務局水利工程處科長",
+        "臺北市政府工務局養護工程處正工程司",
+        "臺北市政府工務局養護工程處副工程司"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/344/relpic/28443/9745833/d5d88266-6273-4bca-99ec-5252cde77ca6.jpg",
+      "officialSourceUrl": "https://pwd.gov.taipei/News.aspx?n=B1FF4F6119F8A5B8&sms=7CAF6BD4D3E48630"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "民政局",
+      "name": "吳坤宏",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "私立淡江大學中國大陸研究所碩士畢業"
+      ],
+      "experience": [
+        "臺北市中山區公所課員",
+        "臺北市政府民政局科員",
+        "臺北市中正區公所課長",
+        "臺北市政府民政局股長",
+        "臺北市政府民政局科長",
+        "臺北市內湖區公所區長",
+        "臺北市政府民政局主任秘書",
+        "臺北市殯葬管理處處長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/public/MMO/civilmmo/Deputy_Commissioner_2.jpg",
+      "officialSourceUrl": "https://ca.gov.taipei/cp.aspx?n=36A53B0EC40F5E5B"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "民政局",
+      "name": "林明寬",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "世新大學行政管理學系碩士畢業"
+      ],
+      "experience": [
+        "臺北市政府民政局科員",
+        "臺北市士林區戶政事務所股長",
+        "臺北市政府民政局股長",
+        "臺北市政府民政局專員",
+        "臺北市政府民政局科長",
+        "臺北市文山區第一戶政事務所主任",
+        "臺北市大同區戶政事務所主任",
+        "臺北市中正區區長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/public/MMO/civilmmo/Deputy_Commissioner_2.jpg",
+      "officialSourceUrl": "https://ca.gov.taipei/cp.aspx?n=36A53B0EC40F5E5B"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "研究發展考核委員會",
+      "name": "周德威",
+      "title": "副主任委員",
+      "party": "無黨籍",
+      "education": [
+        "政治大學邊政學研究所碩士"
+      ],
+      "experience": [
+        "臺北市政府研究發展考核委員會副主任委員",
+        "臺北市政府參議",
+        "臺北市政府研究發展考核委員會主任秘書",
+        "臺北市萬華區公所區長",
+        "臺北市政府研究發展考核委員會專門委員兼綜合計畫室主任",
+        "臺北市政府研究發展考核委員會組長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/371/relpic/31814/4896729/3d52fec5-45dd-46f3-a3cc-df5499184bbc.jpg",
+      "officialSourceUrl": "https://rdec.gov.taipei/News.aspx?n=EF294B929AECB4B3&sms=7CAF6BD4D3E48630"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "財政局",
+      "name": "張雅惠",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "國立政治大學地政學系博士",
+        "國立政治大學地政學系碩士"
+      ],
+      "experience": [
+        "臺北市政府財政局主任秘書",
+        "臺北市動產質借處處長",
+        "財政部國有財產署科長",
+        "臺北市政府財政局專員",
+        "此頁資訊有幫助嗎?",
+        "滿意度調查 此頁資訊有幫助嗎?",
+        "滿意度調查 感謝您提供寶貴的意見!",
+        "滿意度調查 1顆星"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/304/relpic/31814/9372226/b7bcf418-8afa-42cc-9e74-4ea734ebe94a.jpg",
+      "officialSourceUrl": "https://dof.gov.taipei/News.aspx?n=F10D04F59022B7EE&sms=7CAF6BD4D3E48630"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "財政局",
+      "name": "蔡菊花",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "國立中興大學都市計劃研究所碩士",
+        "國立政治大學地政學系學士"
+      ],
+      "experience": [
+        "財政部國有財產署組長",
+        "財政部國有財產署簡任技正",
+        "財政部國有財產署科長",
+        "財政部國有財產署北區分署科長",
+        "此頁資訊有幫助嗎?",
+        "滿意度調查 此頁資訊有幫助嗎?",
+        "滿意度調查 感謝您提供寶貴的意見!",
+        "滿意度調查 1顆星"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/304/relpic/31814/9387097/64e10e0c-0d1a-41aa-8bce-fecc74392608.jpg",
+      "officialSourceUrl": "https://dof.gov.taipei/News.aspx?n=E6CD7EB0AD75392F&sms=7CAF6BD4D3E48630"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "臺北自來水事業處",
+      "name": "陳明州",
+      "title": "副處長",
+      "party": "無黨籍",
+      "education": [
+        "| 國立交通大學光電工程研究所碩士 | 國立臺北科技大學生產系統工程與管理研究所碩士"
+      ],
+      "experience": [
+        "| 臺北自來水事業處 副處長(現職)",
+        "臺北自來水事業處 總工程司、副總工程司",
+        "臺北自來水事業處 科長",
+        "臺北自來水事業處 副處長(現職)",
+        "臺北自來水事業處 主任秘書",
+        "臺北自來水事業處 專門委員"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://www.water.gov.taipei/cp.aspx?n=9A6B3A0E60BC056E"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "警察局",
+      "name": "張素菱",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學外事警察學系50期",
+        "中央警察大學犯罪防治學系碩士"
+      ],
+      "experience": [
+        "臺北市政府警察局大同分局分局長",
+        "臺北市政府警察局萬華分局分局長",
+        "臺北市政府警察局信義分局分局長",
+        "內政部警政署警察通訊所所長",
+        "新竹市警察局局長",
+        "新北市政府警察局主任秘書",
+        "臺灣警察專科學校教育長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/360/relpic/31814/9450525/06a2c1e0-c0e5-4cfc-976c-29893726e06b.png",
+      "officialSourceUrl": "https://police.gov.taipei/News_Content_Leader.aspx?n=78E670F5141B2C92&sms=7CAF6BD4D3E48630&s=EC646130EB208847"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "警察局",
+      "name": "張淑芳",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學外事警察學系56期",
+        "國立中興大學公共政策研究所碩士"
+      ],
+      "experience": [
+        "內政部警政署保安警察第三總隊人事室主任",
+        "內政部警政署刑事警察局人事室主任",
+        "高雄市政府警察局人事室主任",
+        "內政部警政署人事室專門委員",
+        "內政部警政署人事室主任",
+        "臺北市政府警察局主任秘書",
+        "桃園市政府警察局副局長"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/360/relpic/31814/9243463/94040000-c7bf-4df1-b9eb-d7ba97d5146e.png",
+      "officialSourceUrl": "https://police.gov.taipei/News_Content_Leader.aspx?n=78E670F5141B2C92&sms=7CAF6BD4D3E48630&s=A167A50B22A4E2F9"
+    },
+    {
+      "citySlug": "taipei",
+      "bureauName": "警察局",
+      "name": "張隆興",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學公共安全學系50期",
+        "國立臺北大學犯罪學研究所碩士"
+      ],
+      "experience": [
+        "臺北市政府警察局後勤科科長",
+        "臺北市政府警察局南港分局分局長",
+        "臺北市政府警察局萬華分局分局長",
+        "內政部警政署保安警察第四總隊主任秘書",
+        "內政部警政署保安警察第七總隊副總隊長",
+        "連江縣警察局局長",
+        "桃園市政府警察局主任秘書"
+      ],
+      "remotePhotoUrl": "https://www-ws.gov.taipei/001/Upload/360/relpic/31814/9340821/78d720ae-04a0-4cd9-a488-54a998e2c7e3.jpg",
+      "officialSourceUrl": "https://police.gov.taipei/News_Content_Leader.aspx?n=78E670F5141B2C92&sms=7CAF6BD4D3E48630&s=CF49E09B3630D32E"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "警察局",
+      "name": "邵明仁",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "&bull; 中央警官學校公共安全學系52期",
+        "&bull; 國立中山大學社會科學系碩士"
+      ],
+      "experience": [
+        "&bull; 高雄市政府警察局左營分局分局長",
+        "&bull; 澎湖縣政府警察局望安分局分局長",
+        "&bull; 屏東縣政府警察局枋寮分局分局長",
+        "&bull; 嘉義縣警察局水上分局分局長",
+        "&bull; 嘉義市政府警察局第一分局分局長",
+        "&bull; 嘉義市政府警察局副局長",
+        "&bull; 高雄市政府警察局督察室督察",
+        "&bull; 高雄市政府警察局公共關係室主任"
+      ],
+      "remotePhotoUrl": "https://www.ttcpb.gov.tw/userfiles/23/images/1130117_BOSS2.JPG",
+      "officialSourceUrl": "https://www.ttcpb.gov.tw/chinese/home.jsp?serno=201108230003"
+    },
+    {
+      "citySlug": "taitung",
+      "bureauName": "警察局",
+      "name": "陳楨筌",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "&bull;中央警官學校交通學系54期",
+        "&bull; 中央警察大學交通管理(科學)學系研究所29期"
+      ],
+      "experience": [
+        "&bull; 高雄市政府警察局湖內分局副分局長",
+        "&bull; 高雄市政府警察局岡山分局副分局長",
+        "&bull; 高雄市政府警察局三民第一分局副分局長",
+        "&bull; 高雄市政府警察局保防科專員",
+        "&bull; 高雄市政府警察局督察室督察",
+        "&bull; 高雄市政府警察局保安警察大隊大隊長",
+        "&bull; 高雄市政府警察局湖內分局分局長",
+        "&bull; 高雄市政府警察局小港分局分局長"
+      ],
+      "remotePhotoUrl": "https://www.ttcpb.gov.tw/userfiles/23/images/1130117_BOSS2.JPG",
+      "officialSourceUrl": "https://www.ttcpb.gov.tw/chinese/home.jsp?serno=201108230003"
+    },
+    {
+      "citySlug": "taoyuan",
+      "bureauName": "水務局",
+      "name": "李金靖",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "台灣大學生物環境系統工程學系 博士"
+      ],
+      "experience": [
+        "臺中市政府水利局 副局長"
+      ],
+      "remotePhotoUrl": "https://ws.tycg.gov.tw/001/Upload/141/relpic/14439/6035/e8e7bab8-2007-48a0-8486-b454baedd819.jpg",
+      "officialSourceUrl": "https://wrb.tycg.gov.tw/cp.aspx?n=17137"
+    },
+    {
+      "citySlug": "taoyuan",
+      "bureauName": "水務局",
+      "name": "魏茂銹",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "國立中央大學土木工程學系 碩士",
+        "國立台灣大學土木工程學系 博士",
+        "國立中興大學土木工程學系 碩士",
+        "逢甲大學土木工程學系",
+        "國立臺灣大學國家發展研究所",
+        "國立中興大學環境工程研究所 經歷： 桃園市政府水務局污水促參計畫工程科 科長"
+      ],
+      "experience": [
+        "本府水務局 總工程司",
+        "本府水務局 主任秘書",
+        "本府水務局秘書室 主任",
+        "桃園市政府水務局 專門委員",
+        "本府水務局水利養護工程科 科長",
+        "桃園市政府水務局水利養護工程科 科長",
+        "桃園市政府水務局水利養護工程科 技正",
+        "桃園市政府水務局 副總工程司"
+      ],
+      "remotePhotoUrl": "https://ws.tycg.gov.tw/001/Upload/141/relpic/14439/6035/e8e7bab8-2007-48a0-8486-b454baedd819.jpg",
+      "officialSourceUrl": "https://wrb.tycg.gov.tw/cp.aspx?n=17137"
+    },
+    {
+      "citySlug": "taoyuan",
+      "bureauName": "民政局",
+      "name": "賴嘉美",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "私立淡江大學歷史學系",
+        "私立中原大學工業管理學系大學畢業",
+        "銘傳大學公共事務學系碩士",
+        "國立臺灣師範大學美術學系藝術行政暨管理班碩士畢業",
+        "中華大學土木工程學系大學畢業",
+        "國立臺北大學自然資源與環境管理研究所碩士"
+      ],
+      "experience": [
+        "桃園市政府民政局代理副局長",
+        "桃園市政府民政局主任秘書",
+        "桃園市政府民政局專門委員",
+        "桃園市政府民政局秘書室主任",
+        "桃園市政府參議",
+        "桃園市蘆竹區公所區長",
+        "桃園市蘆竹區公所主任秘書",
+        "桃園市政府民政局主任"
+      ],
+      "remotePhotoUrl": "https://ws.tycg.gov.tw/001/Upload/94/relpic/11963/1880/81e29aaf-cbd2-4aa7-881b-87a6b225631a.jpg",
+      "officialSourceUrl": "https://cab.tycg.gov.tw/cp.aspx?n=7815"
+    },
+    {
+      "citySlug": "taoyuan",
+      "bureauName": "民政局",
+      "name": "藍品畯",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "中央警察大學犯罪防治學系碩士"
+      ],
+      "experience": [
+        "新北市林口區公所區長",
+        "新北市政府民政局專門委員",
+        "新北市政府民政局科長",
+        "新北市政府民政局秘書",
+        "內政部編審"
+      ],
+      "remotePhotoUrl": "https://ws.tycg.gov.tw/001/Upload/94/relpic/11963/1880/81e29aaf-cbd2-4aa7-881b-87a6b225631a.jpg",
+      "officialSourceUrl": "https://cab.tycg.gov.tw/cp.aspx?n=7815"
+    },
+    {
+      "citySlug": "taoyuan",
+      "bureauName": "地方稅務局",
+      "name": "許瑜玲",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "逢甲大學財稅學系畢業",
+        "銘傳大學公共事務學系碩士畢業",
+        "政治大學財稅系畢業",
+        "國立台北商業大學畢業",
+        "國立中山大學企業管理學系學士",
+        "元智大學經營管理技術學系畢業"
+      ],
+      "experience": [
+        "桃園市政府地方稅務局 專門委員",
+        "桃園市政府地方稅務局 蘆竹分局主任",
+        "桃園市政府地方稅務局 增值契稅科科長",
+        "桃園縣政府地方稅務局 土地稅科科長",
+        "桃園縣政府地方稅務局 稽核",
+        "桃園市政府地方稅務局 消費稅科科長",
+        "桃園縣政府地方稅務局 秘書室主任",
+        "桃園市政府地方稅務局 地價稅科科長"
+      ],
+      "remotePhotoUrl": "https://ws.tycg.gov.tw/001/Upload/67/relpic/9936/840/db5ee328-79d8-4b2d-9d29-1dad05916e71.jpg",
+      "officialSourceUrl": "https://tytax.tycg.gov.tw/cp.aspx?n=4748"
+    },
+    {
+      "citySlug": "taoyuan",
+      "bureauName": "捷運工程局",
+      "name": "林義昌",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "國立中央大學土木所結構組 碩士"
+      ],
+      "experience": [
+        "桃園市政府捷運工程局總工程司、主任秘書",
+        "桃園市政府捷運工程處總工程司、主任秘書、副總工程司",
+        "桃園市政府交通局軌道建設科科長",
+        "桃園縣政府交通局軌道建設科科長",
+        "桃園縣政府交通局技正"
+      ],
+      "remotePhotoUrl": "https://ws.tycg.gov.tw/001/Upload/198/relpic/20157/8950/99122ef8-6334-428c-8602-dd6a2246dc02.jpg",
+      "officialSourceUrl": "https://dorts.tycg.gov.tw/cp.aspx?n=23098"
+    },
+    {
+      "citySlug": "taoyuan",
+      "bureauName": "捷運工程局",
+      "name": "曾榮英",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "國立中央大學環境工程(學)系 碩士",
+        "國立台灣技術學院電機工程學系 碩士",
+        "國立台灣技術學院電機工程學系",
+        "國立中央大學土木工程學系 博士",
+        "國立中央大學土木工程學系 碩士",
+        "國立空中大學企業資訊管理科 副學士"
+      ],
+      "experience": [
+        "桃園市政府研究發展考核委員會副主任委員",
+        "桃園市政府住宅發展處處長",
+        "桃園市政府參議",
+        "桃園市政府捷運工程局副總工程司",
+        "桃園市政府捷運工程處副總工程司",
+        "臺北市政府捷運工程局機電系統設計處技正",
+        "臺北市政府捷運工程局機電系統設計處副工程司",
+        "臺北市政府捷運工程局機電系統設計處幫工程司"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://dorts.tycg.gov.tw/cp.aspx?n=23098"
+    },
+    {
+      "citySlug": "taoyuan",
+      "bureauName": "勞動局",
+      "name": "周賢平",
+      "title": "副局長",
+      "party": "無黨籍",
+      "education": [
+        "國立中正大學勞工研究所碩士畢業",
+        "國立中央大學土木工程(學)系碩士",
+        "國立政治大學勞工研究所碩士",
+        "國立政治大學行政管理碩士",
+        "國立清華大學公共政策與管理碩士",
+        "南華大學應用社會學系"
+      ],
+      "experience": [
+        "桃園市政府勞動局副局長",
+        "桃園市政府勞動檢查處長",
+        "桃園市政府勞動檢查處副處長",
+        "桃園市政府勞動局科長",
+        "桃園市政府勞動局專門委員",
+        "桃園市桃園區公所區長",
+        "桃園市政府參議",
+        "桃園市政府勞動局勞資關係科科長"
+      ],
+      "remotePhotoUrl": "",
+      "officialSourceUrl": "https://lhrb.tycg.gov.tw/cp.aspx?n=4865"
+    }
+  ],
+  "execOverrides": []
+}
