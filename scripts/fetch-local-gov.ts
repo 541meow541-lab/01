@@ -340,6 +340,32 @@ interface BureauHeadsCacheFile {
   execOverrides?: ScrapedExecOverride[];
 }
 
+interface ScrapedTownshipRecord {
+  citySlug: string;
+  cityName: string;
+  districtSlug: string;
+  districtName: string;
+  officeName: string;
+  officeUrl: string;
+  address?: string;
+  phone?: string;
+  isIndigenous: boolean;
+  chiefName: string;
+  chiefTitle: string;
+  party: string;
+  education: string[];
+  experience: string[];
+  remotePhotoUrl: string;
+  officialSourceUrl: string;
+  note?: string;
+}
+
+interface TownshipsCacheFile {
+  scrapedAt?: string;
+  phase?: string;
+  districts?: ScrapedTownshipRecord[];
+}
+
 interface LocalSnapshotFile {
   syncedAt: string;
   sources: {
@@ -357,7 +383,11 @@ interface LocalSnapshotFile {
     localBureausCount: number;
     localBureauHeadsCount: number;
     localCaucusGroupsCount: number;
+    townshipHubsCount?: number;
+    townshipOfficesCount?: number;
+    townshipChiefsCount?: number;
     withLocalAvatars: number;
+    withTownshipAvatars?: number;
     partyBreakdown: Record<string, number>;
   };
   nodes: GovOfficialNode[];
@@ -895,6 +925,124 @@ function loadBureauHeadsCache(): {
   return { bureauLeaders, execOverrides };
 }
 
+function loadTownshipsCache(): ScrapedTownshipRecord[] {
+  const cacheDir = path.resolve(process.cwd(), "scripts", ".cache");
+  const cacheFiles = [
+    path.join(cacheDir, "townships-metros.json"),
+    path.join(cacheDir, "townships-counties.json"),
+  ];
+  const districts: ScrapedTownshipRecord[] = [];
+  const seenKey = new Set<string>();
+
+  for (const cachePath of cacheFiles) {
+    if (!fs.existsSync(cachePath)) continue;
+    try {
+      const parsed = JSON.parse(
+        fs.readFileSync(cachePath, "utf8"),
+      ) as TownshipsCacheFile;
+      if (Array.isArray(parsed.districts)) {
+        for (const item of parsed.districts) {
+          const key = `${item.citySlug}:${item.districtSlug}`;
+          if (seenKey.has(key)) continue;
+          seenKey.add(key);
+          districts.push(item);
+        }
+      }
+    } catch {
+      // ignore corrupted cache
+    }
+  }
+  return districts;
+}
+
+/**
+ * 下載並快取鄉鎮市區長官方正面獨照至 public/avatars/townships/
+ * 嚴格驗證像素尺寸與長寬比（過濾過小圖示或寬幅文宣橫幅 ratio >= 1.65）
+ */
+async function cacheTownshipAvatars(
+  districts: ScrapedTownshipRecord[],
+  forceRefresh: boolean,
+): Promise<Map<string, string>> {
+  const townshipsDir = path.resolve(process.cwd(), "public", "avatars", "townships");
+  fs.mkdirSync(townshipsDir, { recursive: true });
+
+  const localPathByKey = new Map<string, string>();
+  const toDownload: Array<{ fileKey: string; remoteUrl: string }> = [];
+
+  for (const d of districts) {
+    if (!d.remotePhotoUrl || !d.remotePhotoUrl.startsWith("http")) continue;
+    const fileKey = `dhead-${d.citySlug}-${d.districtSlug}`;
+    if (!forceRefresh) {
+      let cached = "";
+      for (const ext of [".jpg", ".jpeg", ".png", ".webp"]) {
+        const full = path.join(townshipsDir, `${fileKey}${ext}`);
+        if (fs.existsSync(full) && fs.statSync(full).size > 200) {
+          cached = `/avatars/townships/${fileKey}${ext}`;
+          break;
+        }
+      }
+      if (cached) {
+        localPathByKey.set(fileKey, cached);
+        continue;
+      }
+    }
+    toDownload.push({ fileKey, remoteUrl: d.remotePhotoUrl });
+  }
+
+  let downloaded = 0;
+  let skippedInvalid = 0;
+  const queue = [...toDownload];
+  const concurrency = 10;
+
+  async function worker() {
+    while (queue.length > 0) {
+      const item = queue.shift();
+      if (!item) break;
+      try {
+        const res = await fetch(item.remoteUrl, {
+          signal: AbortSignal.timeout(15000),
+          headers: {
+            "User-Agent": USER_AGENT,
+            Accept: "image/webp,image/png,image/jpeg,*/*;q=0.8",
+          },
+        });
+        if (!res.ok) continue;
+        const ct = res.headers.get("content-type") ?? "";
+        const buf = Buffer.from(await res.arrayBuffer());
+        const ext = detectImageExtension(ct, buf);
+        if (!ext) continue;
+
+        const dims = getBufferImageDims(buf);
+        if (dims) {
+          const ratio = dims.width / dims.height;
+          if (dims.width < 70 || dims.height < 70 || ratio >= 1.65 || ratio <= 0.35) {
+            skippedInvalid += 1;
+            continue;
+          }
+        }
+
+        const fileName = `${item.fileKey}${ext}`;
+        fs.writeFileSync(path.join(townshipsDir, fileName), buf);
+        localPathByKey.set(item.fileKey, `/avatars/townships/${fileName}`);
+        downloaded += 1;
+      } catch {
+        // 下載失敗維持空字串，由前端優雅降級為姓名首字徽章
+      }
+    }
+  }
+
+  if (toDownload.length > 0) {
+    await Promise.all(Array.from({ length: concurrency }, () => worker()));
+  }
+
+  if (districts.length > 0) {
+    console.log(
+      `  ✓ 鄉鎮市區長頭像快取完成 (public/avatars/townships/)：新下載 ${downloaded} 張、沿用快取 ${localPathByKey.size - downloaded} 張、過濾非肖像圖 ${skippedInvalid} 張`,
+    );
+  }
+  return localPathByKey;
+}
+
 function makeStableSlug(input: string): string {
   let hash = 2166136261;
   for (let i = 0; i < input.length; i += 1) {
@@ -1077,6 +1225,8 @@ function buildLocalNodes(
   scrapedBureauLeaders: ScrapedBureauLeader[],
   scrapedExecOverrides: ScrapedExecOverride[],
   extraAvatarByKey: Map<string, string>,
+  scrapedTownships: ScrapedTownshipRecord[],
+  townshipAvatarByKey: Map<string, string>,
 ): { nodes: GovOfficialNode[]; stats: LocalSnapshotFile["stats"] } {
   const nodes: GovOfficialNode[] = [];
 
@@ -1112,6 +1262,9 @@ function buildLocalNodes(
   let localBureausCount = 0;
   let localBureauHeadsCount = 0;
   let localCaucusGroupsCount = 0;
+  let townshipHubsCount = 0;
+  let townshipOfficesCount = 0;
+  let townshipChiefsCount = 0;
   const partyBreakdown: Record<string, number> = {};
 
   const trackParty = (party: string) => {
@@ -1481,6 +1634,182 @@ function buildLocalNodes(
       });
     }
 
+    // -------------------------------------------------------------------------
+    // Phase 4：所屬鄉鎮市區公所獨立預設收合分組（第 4 層分組 -> 第 5 層區公所名片 -> 第 6 層現任區長）
+    // -------------------------------------------------------------------------
+    const cityTownships = scrapedTownships.filter((t) => t.citySlug === city.slug);
+    if (cityTownships.length > 0) {
+      const hubNodeId = `local-districts-${city.slug}`;
+      const isMetro = city.tier === "直轄市";
+      const isProvincialCity = city.tier === "市";
+      const isDistrictCity = isMetro || isProvincialCity;
+      const indigenousList = cityTownships
+        .filter((t) => t.isIndigenous)
+        .map((t) => t.districtName);
+      townshipHubsCount += 1;
+
+      nodes.push({
+        id: hubNodeId,
+        parentId: govNodeId,
+        agencyCode: `DISTHUB-${city.slug.toUpperCase()}`,
+        agencyName: isDistrictCity
+          ? `${city.govName}所屬區公所`
+          : `${city.govName}所屬鄉鎮市公所`,
+        shortName: isDistrictCity
+          ? `所屬區公所（${cityTownships.length} 區）`
+          : `所屬鄉鎮市公所（${cityTownships.length} 處）`,
+        title: isMetro
+          ? `直轄市區公所分組（${cityTownships.length} 區・點擊展開）`
+          : isProvincialCity
+            ? `省轄市區公所分組（${cityTownships.length} 區・點擊展開）`
+            : `鄉鎮市公所分組（${cityTownships.length} 鄉鎮市・點擊展開）`,
+        leaderName: isDistrictCity
+          ? `所屬 ${cityTownships.length} 個區公所`
+          : `所屬 ${cityTownships.length} 個鄉鎮市公所`,
+        party: "無黨籍",
+        level: 4,
+        rankTier: "鄉鎮市區行政分組",
+        termLabel,
+        education: [
+          isMetro
+            ? `直轄市區公所為市政府派出機關（官派區長）；山地原住民區依法為地方自治團體（民選區長）`
+            : isProvincialCity
+              ? `省轄市區公所為市政府派出機關，區長由市長依法任免（官派）`
+              : `縣轄鄉、鎮、縣轄市公所為地方自治團體，首長由公民直選產生`,
+        ],
+        experience: [
+          `轄下行政區（共 ${cityTownships.length} ${isDistrictCity ? "區" : "鄉鎮市"}）：${cityTownships.map((t) => t.districtName).join("、")}`,
+          ...(indigenousList.length > 0
+            ? [
+                isMetro
+                  ? `其中山地原住民區（民選區長）：${indigenousList.join("、")}`
+                  : `其中山地原住民鄉（民選鄉長）：${indigenousList.join("、")}`,
+              ]
+            : []),
+        ],
+        photoUrl: "",
+        officialSourceUrl: city.govUrl,
+        category: "地方局處",
+        dataSource: "moi.gov.tw",
+        note: isDistrictCity
+          ? `預設收合分組，點擊展開檢視${city.name}全數 ${cityTownships.length} 個區公所與現任區長`
+          : `預設收合分組，點擊展開檢視${city.name}全數 ${cityTownships.length} 個鄉鎮市公所與現任首長`,
+      });
+
+      for (const dist of cityTownships) {
+        const officeNodeId = `local-district-${city.slug}-${dist.districtSlug}`;
+        townshipOfficesCount += 1;
+
+        const officeTitle = isMetro
+          ? dist.isIndigenous
+            ? "山地原住民區公所（民選區長・點擊展開）"
+            : dist.chiefName
+              ? "區公所（官派區長・點擊展開）"
+              : "區公所"
+          : isProvincialCity
+            ? "省轄市區公所（官派區長・點擊展開）"
+            : dist.isIndigenous
+              ? `山地原住民鄉公所（民選${dist.chiefTitle || "鄉長"}・點擊展開）`
+              : `鄉鎮市公所（民選${dist.chiefTitle || "首長"}・點擊展開）`;
+
+        const officeRankTier = isMetro
+          ? dist.isIndigenous
+            ? "山地原住民區公所"
+            : "直轄市區公所"
+          : isProvincialCity
+            ? "省轄市區公所"
+            : dist.isIndigenous
+              ? "山地原住民鄉公所"
+              : "縣轄鄉鎮市公所";
+
+        const officeEdu = isMetro
+          ? dist.isIndigenous
+            ? `${city.name}山地原住民地方自治機關`
+            : `${city.govName}派出機關`
+          : isProvincialCity
+            ? `${city.govName}派出機關`
+            : dist.isIndigenous
+              ? `${city.name}山地原住民地方自治機關`
+              : `${city.name}地方自治機關`;
+
+        const chiefRankTier = isMetro
+          ? dist.isIndigenous
+            ? "山地原住民區區長"
+            : "直轄市區長"
+          : isProvincialCity
+            ? "省轄市區長"
+            : dist.isIndigenous
+              ? "山地原住民鄉鄉長"
+              : dist.chiefTitle === "市長"
+                ? "縣轄市市長"
+                : dist.chiefTitle === "鎮長"
+                  ? "鎮長"
+                  : "鄉長";
+
+        nodes.push({
+          id: officeNodeId,
+          parentId: hubNodeId,
+          agencyCode: `DIST-${city.slug.toUpperCase()}-${dist.districtSlug.toUpperCase()}`,
+          agencyName: dist.officeName,
+          shortName: `${dist.districtName}公所`,
+          title: officeTitle,
+          leaderName: `${dist.districtName}公所`,
+          party: "無黨籍",
+          level: 5,
+          rankTier: officeRankTier,
+          termLabel,
+          education: [officeEdu],
+          experience: [
+            `隸屬機關：${city.govName}`,
+            ...(dist.chiefName ? [`現任${dist.chiefTitle || "首長"}：${dist.chiefName}`] : []),
+            ...(dist.address ? [`公所地址：${dist.address}`] : []),
+            ...(dist.phone ? [`聯絡電話：${dist.phone}`] : []),
+          ],
+          photoUrl: "",
+          officialSourceUrl: dist.officeUrl || dist.officialSourceUrl || city.govUrl,
+          category: "地方局處",
+          dataSource: "moi.gov.tw",
+          note: dist.chiefName
+            ? `點擊展開檢視${dist.officeName}現任${dist.chiefTitle} ${dist.chiefName}`
+            : undefined,
+        });
+
+        if (dist.chiefName) {
+          const avatarKey = `dhead-${city.slug}-${dist.districtSlug}`;
+          const photoUrl = townshipAvatarByKey.get(avatarKey) ?? "";
+          townshipChiefsCount += 1;
+          trackParty(dist.party || "無黨籍");
+
+          nodes.push({
+            id: `local-dhead-${city.slug}-${dist.districtSlug}`,
+            parentId: officeNodeId,
+            agencyCode: `DHEAD-${city.slug.toUpperCase()}-${dist.districtSlug.toUpperCase()}`,
+            agencyName: dist.officeName,
+            shortName: `${dist.districtName}${dist.chiefTitle}`,
+            title: dist.chiefTitle,
+            leaderName: dist.chiefName,
+            party: dist.party || "無黨籍",
+            level: 6,
+            rankTier: chiefRankTier,
+            termLabel,
+            education:
+              dist.education.length > 0
+                ? dist.education
+                : [`詳見內政部地方公職人員資訊專區`],
+            experience:
+              dist.experience.length > 0
+                ? dist.experience
+                : [`現任${dist.officeName}${dist.chiefTitle}`],
+            photoUrl,
+            officialSourceUrl: dist.officialSourceUrl || dist.officeUrl || city.govUrl,
+            category: "地方局處",
+            dataSource: "moi.gov.tw",
+            note: dist.note,
+          });
+        }
+      }
+    }
+
     // =========================================================================
     // 軌二：縣市議會（議長 + 副議長 + 依政黨分組之全體議員）
     // =========================================================================
@@ -1655,6 +1984,9 @@ function buildLocalNodes(
   const withLocalAvatars = nodes.filter((n) =>
     n.photoUrl.startsWith("/avatars/local/"),
   ).length;
+  const withTownshipAvatars = nodes.filter((n) =>
+    n.photoUrl.startsWith("/avatars/townships/"),
+  ).length;
 
   return {
     nodes,
@@ -1669,7 +2001,11 @@ function buildLocalNodes(
       localBureausCount,
       localBureauHeadsCount,
       localCaucusGroupsCount,
+      townshipHubsCount,
+      townshipOfficesCount,
+      townshipChiefsCount,
       withLocalAvatars,
+      withTownshipAvatars,
       partyBreakdown,
     },
   };
@@ -1832,6 +2168,7 @@ async function main(): Promise<void> {
   ]);
 
   const { bureauLeaders, execOverrides } = loadBureauHeadsCache();
+  const scrapedTownships = loadTownshipsCache();
   const extraAvatarTasks: Array<{ fileKey: string; remoteUrl: string }> = [
     ...execOverrides
       .filter((e) => Boolean(e.remotePhotoUrl))
@@ -1847,10 +2184,11 @@ async function main(): Promise<void> {
       })),
   ];
 
-  const [detailsByKey, avatarByKey, extraAvatarByKey] = await Promise.all([
+  const [detailsByKey, avatarByKey, extraAvatarByKey, townshipAvatarByKey] = await Promise.all([
     fetchMoiDetailsWithCache(officials, forceRefresh),
     cacheLocalOfficialAvatars(officials, forceRefresh),
     cacheExtraLocalAvatars(extraAvatarTasks, forceRefresh),
+    cacheTownshipAvatars(scrapedTownships, forceRefresh),
   ]);
 
   const { nodes, stats } = buildLocalNodes(
@@ -1861,6 +2199,8 @@ async function main(): Promise<void> {
     bureauLeaders,
     execOverrides,
     extraAvatarByKey,
+    scrapedTownships,
+    townshipAvatarByKey,
   );
 
   // 確保零孤兒節點（根節點 local-gov-hub 指向中央根節點 president）
@@ -1895,9 +2235,10 @@ async function main(): Promise<void> {
   console.log(`    ├─ 22 縣市高階幕僚（副縣市長／秘書長／副秘書長）：${stats.localExecsCount} 位`);
   console.log(`    ├─ 22 縣市政府一級局處／府內單位（可展開機關名片）：${stats.localBureausCount} 個`);
   console.log(`    ├─ 局處底下掛載之正副首長子節點：${stats.localBureauHeadsCount} 位`);
+  console.log(`    ├─ 鄉鎮市區行政分組／公所／現任首長：${stats.townshipHubsCount ?? 0} 組、${stats.townshipOfficesCount ?? 0} 公所、${stats.townshipChiefsCount ?? 0} 位首長`);
   console.log(`    ├─ 22 縣市議會政黨分組節點：${stats.localCaucusGroupsCount} 組`);
   console.log(`    └─ 全體現任縣市議員：${stats.councilorsCount} 席（合計正副議長共 ${stats.councilorsCount + stats.speakersCount + stats.deputySpeakersCount} 席）`);
-  console.log(`  已本地快取地方官方大頭照：${stats.withLocalAvatars} 張 (public/avatars/local/)`);
+  console.log(`  已本地快取地方官方大頭照：${stats.withLocalAvatars} 張 (public/avatars/local/) ＋ 鄉鎮市區長 ${stats.withTownshipAvatars ?? 0} 張 (public/avatars/townships/)`);
   console.log("  地方公職人員政黨分布：", JSON.stringify(stats.partyBreakdown));
   console.log("============================================================\n");
 
