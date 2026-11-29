@@ -1,0 +1,119 @@
+name: Sync Gov Data
+
+on:
+  schedule:
+    # 每週一 04:00（臺北時間）例行巡檢：週日 20:00 UTC
+    - cron: "0 20 * * 0"
+    # 選舉／交接期間每日 05:00（臺北時間）巡檢：每日 21:00 UTC（僅在下方 gate 判定的交接期內實際執行）
+    - cron: "0 21 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check = 只比對不寫入；apply = 寫入 Supabase 並更新快照"
+        type: choice
+        options: [check, apply]
+        default: check
+      commit_changes:
+        description: "apply 後若有檔案變更，自動 commit 並 push（觸發 Vercel 重新部署）"
+        type: boolean
+        default: true
+      today_override:
+        description: "（測試用）覆寫今天日期 YYYY-MM-DD，例如 2026-12-25 模擬就職日"
+        type: string
+        default: ""
+
+# 避免排程與手動觸發同時寫入
+concurrency:
+  group: sync-gov-data
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  # 選舉／交接期間：2026-11-28 九合一選舉 ~ 2027-01-15（每日巡檢）；其餘時間僅每週一巡檢
+  TRANSITION_START: "2026-11-28"
+  TRANSITION_END: "2027-01-15"
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Decide whether to run (gate)
+        id: gate
+        shell: bash
+        run: |
+          TODAY_TW=$(TZ=Asia/Taipei date +%F)
+          RUN=true
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "0 21 * * *" ]; then
+            if [[ "$TODAY_TW" < "$TRANSITION_START" || "$TODAY_TW" > "$TRANSITION_END" ]]; then
+              RUN=false
+            fi
+          fi
+          MODE="check"
+          if [ "${{ github.event_name }}" = "schedule" ]; then MODE="apply"; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then MODE="${{ inputs.mode }}"; fi
+          COMMIT=true
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then COMMIT="${{ inputs.commit_changes }}"; fi
+          echo "run=$RUN" >> "$GITHUB_OUTPUT"
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "commit=$COMMIT" >> "$GITHUB_OUTPUT"
+          echo "today_tw=$TODAY_TW" >> "$GITHUB_OUTPUT"
+          echo "gate: run=$RUN mode=$MODE commit=$COMMIT today=$TODAY_TW"
+
+      - name: Checkout
+        if: steps.gate.outputs.run == 'true'
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        if: steps.gate.outputs.run == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        if: steps.gate.outputs.run == 'true'
+        run: npm ci
+
+      - name: Check Supabase secrets are configured
+        if: steps.gate.outputs.run == 'true'
+        shell: bash
+        env:
+          SUPABASE_URL_SECRET: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          SUPABASE_KEY_SECRET: ${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+        run: |
+          if [ -z "$SUPABASE_URL_SECRET" ] || [ -z "$SUPABASE_KEY_SECRET" ]; then
+            echo "::error::缺少 GitHub Secrets：NEXT_PUBLIC_SUPABASE_URL 與 NEXT_PUBLIC_SUPABASE_ANON_KEY（Settings → Secrets and variables → Actions）"
+            exit 1
+          fi
+
+      - name: Auto sync (check / apply)
+        if: steps.gate.outputs.run == 'true'
+        id: autosync
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          ELECTION_FEED: ${{ secrets.ELECTION_FEED_URL }}
+        shell: bash
+        run: |
+          ARGS="--mode=${{ steps.gate.outputs.mode }}"
+          if [ -n "${{ inputs.today_override }}" ]; then ARGS="$ARGS --today=${{ inputs.today_override }}"; fi
+          npx tsx scripts/auto-sync-gov.ts $ARGS
+
+      - name: Commit and push data changes
+        if: steps.gate.outputs.run == 'true' && steps.gate.outputs.mode == 'apply' && steps.gate.outputs.commit == 'true'
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A src/data scripts/.cache public/avatars scripts/data
+          if git diff --cached --quiet; then
+            echo "No file changes to commit."
+          else
+            git commit -m "chore(data): auto-sync gov data (${{ steps.gate.outputs.today_tw }})"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi

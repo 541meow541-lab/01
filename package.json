@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "eslint",
     "sync:gov": "tsx scripts/fetch-gov-data.ts",
-    "sync:local": "tsx scripts/fetch-local-gov.ts"
+    "sync:local": "tsx scripts/fetch-local-gov.ts",
+    "sync:auto:check": "tsx scripts/auto-sync-gov.ts --mode=check",
+    "sync:auto:apply": "tsx scripts/auto-sync-gov.ts --mode=apply"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.119.2",

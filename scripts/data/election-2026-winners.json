@@ -1,0 +1,5 @@
+{
+  "_說明": "選用：2026 九合一選舉當選名單（就職前先行標記為『當選待就職』）。可手動維護，或以環境變數 ELECTION_FEED／--feed=<URL|路徑> 指向中選會開放資料轉成的同格式 JSON。就職日起由內政部現任名冊自動接手，無需刪除本檔項目。",
+  "_格式": "entries[]: { kind: 'mayor'|'township-chief'|'council-member', cityName, agencyName(鄉鎮市區長必填，例：臺北市大安區公所), name, party, title, sourceUrl, effectiveDate('2026-12-25') }",
+  "entries": []
+}

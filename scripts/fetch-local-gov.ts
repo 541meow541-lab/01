@@ -1289,8 +1289,19 @@ function buildLocalNodes(
     const mayorAvatar = mayor ? (avatarByKey.get(mayor.parentIdKey) ?? "") : "";
     const mayorParty = mayor?.party ?? "無黨籍";
     const mayorName = mayor?.name ?? `${city.name}首長`;
+    // 屆次與任期年份：由內政部縣市長編號（MYR+民國年）推算，換屆（如 2026 九合一選舉後）自動切換，不需手動改碼
+    const mayorRocYear = Number(
+      mayor?.parentIdKey.match(/^MYR(\d{3})/)?.[1] ?? "111",
+    );
+    const cycleIndex = Math.max(
+      0,
+      Math.floor((mayorRocYear + 1911 - 2022) / 4),
+    );
+    const cycleStartYear = 2022 + cycleIndex * 4;
     const termLabel =
-      city.tier === "直轄市" ? "第4屆（2022–2026）" : "第20屆（2022–2026）";
+      city.tier === "直轄市"
+        ? `第${4 + cycleIndex}屆（${cycleStartYear}–${cycleStartYear + 4}）`
+        : `第${20 + cycleIndex}屆（${cycleStartYear}–${cycleStartYear + 4}）`;
 
     const totalSeats =
       members.length + (speaker ? 1 : 0) + (deputySpeaker ? 1 : 0);
