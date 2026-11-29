@@ -4,16 +4,22 @@ import { useState } from "react";
 import {
   Briefcase,
   Building2,
+  Calendar,
   ChevronRight,
   Database,
   ExternalLink,
   GraduationCap,
+  History,
   Info,
   MapPin,
   Users,
   X,
 } from "lucide-react";
-import type { GovOfficialNode } from "@/data/tw-central-gov";
+import type { GovOfficialNode, GovTermRecord } from "@/data/tw-central-gov";
+import {
+  isHistoricalTermRecord,
+  isPendingTermRecord,
+} from "@/lib/gov-data-loader";
 import {
   getAncestors,
   getHostname,
@@ -65,6 +71,46 @@ function ChildAvatar({ child }: { child: GovOfficialNode }) {
       {getLeaderInitial(child.leaderName, child)}
     </span>
   );
+}
+
+function formatTermDateRange(term: GovTermRecord): string {
+  if (term.startDate && term.endDate) {
+    return `${term.startDate} ～ ${term.endDate}`;
+  }
+  if (term.startDate) {
+    return isPendingTermRecord(term)
+      ? `預定 ${term.startDate} 就職`
+      : `${term.startDate} 起`;
+  }
+  if (term.endDate) {
+    return `至 ${term.endDate} 卸任`;
+  }
+  return "";
+}
+
+function getTermStatusBadge(term: GovTermRecord): {
+  label: string;
+  className: string;
+} {
+  if (isPendingTermRecord(term)) {
+    return {
+      label: term.status || "當選待就職",
+      className:
+        "bg-indigo-50 text-indigo-700 ring-1 ring-inset ring-indigo-600/20",
+    };
+  }
+  if (isHistoricalTermRecord(term)) {
+    return {
+      label: term.status === "卸任" ? "歷史任期／已卸任" : `歷史任期（${term.status}）`,
+      className:
+        "bg-amber-50 text-amber-800 ring-1 ring-inset ring-amber-600/25",
+    };
+  }
+  return {
+    label: term.status || "現任",
+    className:
+      "bg-emerald-50 text-emerald-700 ring-1 ring-inset ring-emerald-600/20",
+  };
 }
 
 export function OfficialSidebar({
@@ -154,6 +200,12 @@ export function OfficialSidebar({
                 第 {official.level + 1} 層・{official.rankTier}
               </span>
             )}
+            {official.isHistoricalView && (
+              <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-semibold text-amber-900 ring-1 ring-inset ring-amber-600/30">
+                <History className="h-3 w-3" />
+                歷史任期／已卸任
+              </span>
+            )}
           </div>
         </div>
 
@@ -218,10 +270,113 @@ export function OfficialSidebar({
               {official.title}
             </p>
             {official.termLabel && (
-              <p className="mt-1 text-xs text-slate-400">{official.termLabel}</p>
+              <p className="mt-1 text-xs text-slate-400">
+                {official.termLabel}
+                {official.isHistoricalView && official.termEndDate
+                  ? `（至 ${official.termEndDate} 卸任）`
+                  : ""}
+              </p>
             )}
           </div>
         </div>
+
+        {/* 歷任時間軸（當該職位有多筆 terms 紀錄時顯示） */}
+        {official.termHistory && official.termHistory.length > 1 && (
+          <section className="mt-5">
+            <div className="mb-3 flex items-center gap-2">
+              <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-amber-50 text-amber-700 ring-1 ring-inset ring-amber-600/20">
+                <History className="h-4 w-4" />
+              </div>
+              <h3 className="text-sm font-semibold tracking-wide text-slate-900">
+                歷任時間軸
+              </h3>
+              <span className="ml-auto rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
+                共 {official.termHistory.length} 筆任期
+              </span>
+            </div>
+
+            <ol className="relative ml-2.5 space-y-2.5 border-l-2 border-slate-200 pl-4">
+              {official.termHistory.map((term) => {
+                const termParty = getPartyStyle(term.party);
+                const statusBadge = getTermStatusBadge(term);
+                const dateRange = formatTermDateRange(term);
+                const isDisplayedTerm =
+                  (official.isHistoricalView && isHistoricalTermRecord(term)) ||
+                  (!official.isHistoricalView && term.isCurrent);
+                const sourceUrl =
+                  term.officialSourceUrl || official.officialSourceUrl;
+
+                return (
+                  <li
+                    key={term.id}
+                    className={`relative rounded-xl border p-3 transition-colors ${
+                      isDisplayedTerm
+                        ? "border-slate-300 bg-slate-50/90 shadow-2xs"
+                        : "border-slate-100 bg-white"
+                    }`}
+                  >
+                    <span
+                      className="absolute -left-[22px] top-4 h-2.5 w-2.5 rounded-full border-2 border-white shadow-xs"
+                      style={{
+                        backgroundColor: isDisplayedTerm
+                          ? branchTheme.accentHex
+                          : "#94a3b8",
+                      }}
+                    />
+                    <div className="flex flex-wrap items-center justify-between gap-1.5">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span className="text-sm font-bold text-slate-900">
+                          {term.leaderName}
+                        </span>
+                        <span
+                          className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium ring-1 ring-inset ${termParty.badgeClass}`}
+                        >
+                          <span
+                            className={`h-1.5 w-1.5 rounded-full ${termParty.dotClass}`}
+                          />
+                          {term.party}
+                        </span>
+                      </div>
+                      <span
+                        className={`inline-flex items-center rounded-full px-2 py-0.5 text-[11px] font-semibold ${statusBadge.className}`}
+                      >
+                        {statusBadge.label}
+                      </span>
+                    </div>
+
+                    <div className="mt-1.5 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+                      <div className="flex flex-wrap items-center gap-2">
+                        {term.termLabel && (
+                          <span className="font-medium text-slate-700">
+                            {term.termLabel}
+                          </span>
+                        )}
+                        {dateRange && (
+                          <span className="inline-flex items-center gap-1 text-slate-500">
+                            <Calendar className="h-3 w-3 shrink-0 text-slate-400" />
+                            {dateRange}
+                          </span>
+                        )}
+                      </div>
+
+                      {sourceUrl && (
+                        <a
+                          href={sourceUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 font-medium text-[#1e3a5f] hover:underline"
+                        >
+                          <span>來源</span>
+                          <ExternalLink className="h-3 w-3" />
+                        </a>
+                      )}
+                    </div>
+                  </li>
+                );
+              })}
+            </ol>
+          </section>
+        )}
 
         {/* Legislator Constituency / Committee Metadata */}
         {(official.constituency || official.committee) && (

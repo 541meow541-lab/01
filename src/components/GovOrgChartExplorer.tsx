@@ -11,8 +11,10 @@ import {
   Database,
   Filter,
   Globe,
+  History,
   Landmark,
   Layers,
+  Map as MapIcon,
   MapPin,
   Maximize2,
   Minimize2,
@@ -33,11 +35,13 @@ import {
   type GovOfficialNode,
 } from "@/data/tw-central-gov";
 import {
+  applyTermModeToNodes,
   extractScopedNodes,
   fetchGovDatasetFromSupabase,
   filterGovOrgTree,
   type BranchFilterValue,
   type LevelFilterValue,
+  type TermViewMode,
   type ViewScope,
 } from "@/lib/gov-data-loader";
 import {
@@ -50,6 +54,7 @@ import {
   normalizePartyName,
 } from "@/lib/gov-theme";
 import { OfficialSidebar } from "./OfficialSidebar";
+import { TaiwanCountyMap } from "./TaiwanCountyMap";
 
 interface GovOrgChartExplorerProps {
   initialData: GovOfficialNode[];
@@ -143,6 +148,7 @@ export function GovOrgChartExplorer({
   const chartRef = useRef<OrgChart<GovOfficialNode> | null>(null);
   const searchBoxRef = useRef<HTMLDivElement | null>(null);
   const pendingFocusIdRef = useRef<string | null>(null);
+  const pendingExpandChildrenRef = useRef<boolean>(false);
 
   // 支援從 Supabase 分頁即時同步（若尚無連線則平滑沿用官方開放資料快照）
   const [data, setData] = useState<GovOfficialNode[]>(initialData);
@@ -150,9 +156,11 @@ export function GovOrgChartExplorer({
     "supabase" | "snapshot" | "static"
   >(initialSourceMode);
 
-  // 中央／地方／全國層級快速切換
+  // 中央／地方／全國層級快速切換 + 現任／歷史封存任期切換 + 台灣 22 縣市互動地圖開關
   const [viewScope, setViewScope] = useState<ViewScope>("all");
+  const [termViewMode, setTermViewMode] = useState<TermViewMode>("current");
   const [selectedCitySlug, setSelectedCitySlug] = useState<string>("");
+  const [isMapOpen, setIsMapOpen] = useState<boolean>(false);
 
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
@@ -190,33 +198,40 @@ export function GovOrgChartExplorer({
     return () => window.clearTimeout(timer);
   }, [searchQuery]);
 
+  // 依目前「現任／現屆」或「歷史封存任期」模式解析各職位顯示資料（無歷史封存之職位平順保留現任資料）
+  const termResolved = useMemo(
+    () => applyTermModeToNodes(data, termViewMode),
+    [data, termViewMode],
+  );
+  const activeData = termResolved.nodes;
+
   // 全國節點統計（用於層級切換器計數）
   const scopeCounts = useMemo(() => {
     let central = 0;
     let local = 0;
-    for (const item of data) {
+    for (const item of activeData) {
       if (item.id.startsWith("local-")) {
         local += 1;
       } else {
         central += 1;
       }
     }
-    return { all: data.length, central, local };
-  }, [data]);
+    return { all: activeData.length, central, local };
+  }, [activeData]);
 
   // 依目前層級視圖裁切節點（切換至地方視圖時自動以 local-gov-hub 為根）
   const scopedNodes = useMemo(
-    () => extractScopedNodes(data, viewScope),
-    [data, viewScope],
+    () => extractScopedNodes(activeData, viewScope),
+    [activeData, viewScope],
   );
 
   const allNodesById = useMemo(() => {
     const map = new Map<string, GovOfficialNode>();
-    for (const item of data) {
+    for (const item of activeData) {
       map.set(item.id, item);
     }
     return map;
-  }, [data]);
+  }, [activeData]);
 
   const scopedNodesById = useMemo(() => {
     const map = new Map<string, GovOfficialNode>();
@@ -274,7 +289,7 @@ export function GovOrgChartExplorer({
     [selectedId, allNodesById],
   );
 
-  // 全國模糊搜尋（跨中央與 22 縣市搜尋機關、首長、立委、議員、選區、政黨與學經歷）
+  // 全國模糊搜尋（跨中央與 22 縣市搜尋機關、首長、立委、議員、選區、政黨、學經歷與歷任姓名）
   const searchResults = useMemo(() => {
     const q = debouncedQuery.trim().toLowerCase();
     if (!q) return [];
@@ -282,13 +297,17 @@ export function GovOrgChartExplorer({
     const exactMatches: GovOfficialNode[] = [];
     const partialMatches: GovOfficialNode[] = [];
 
-    for (const item of data) {
+    for (const item of activeData) {
       const nameLower = item.leaderName.toLowerCase();
       const agencyLower = item.agencyName.toLowerCase();
       if (nameLower === q || agencyLower === q || item.shortName?.toLowerCase() === q) {
         exactMatches.push(item);
         continue;
       }
+
+      const historyNames = (item.termHistory ?? [])
+        .map((t) => `${t.leaderName} ${t.termLabel ?? ""}`)
+        .join(" ");
 
       const haystack = [
         item.agencyName,
@@ -299,6 +318,7 @@ export function GovOrgChartExplorer({
         item.category,
         item.constituency ?? "",
         item.committee ?? "",
+        historyNames,
         ...item.education,
         ...item.experience,
       ]
@@ -311,21 +331,31 @@ export function GovOrgChartExplorer({
     }
 
     return [...exactMatches, ...partialMatches].slice(0, 14);
-  }, [data, debouncedQuery]);
+  }, [activeData, debouncedQuery]);
 
-  // 定位節點：自動展開祖先鏈、高亮至根路徑、置中並開啟右側詳細欄
-  const focusNode = useCallback((nodeId: string) => {
-    setSelectedId(nodeId);
-    const chart = chartRef.current;
-    if (!chart) return;
+  // 定位節點：自動展開祖先鏈（可選展開第一層子節點）、高亮至根路徑、置中並開啟右側詳細欄
+  const focusNode = useCallback(
+    (nodeId: string, expandFirstLevelChildren = false) => {
+      setSelectedId(nodeId);
+      const chart = chartRef.current;
+      if (!chart) return;
 
-    chart
-      .clearHighlighting()
-      .setExpanded(nodeId, true)
-      .setUpToTheRootHighlighted(nodeId)
-      .setCentered(nodeId)
-      .render();
-  }, []);
+      chart.clearHighlighting().setExpanded(nodeId, true);
+      if (expandFirstLevelChildren) {
+        const firstChild = filteredTree.nodes.find(
+          (n) => n.parentId === nodeId,
+        );
+        if (firstChild) {
+          chart.setExpanded(firstChild.id, true);
+        }
+      }
+      chart
+        .setUpToTheRootHighlighted(nodeId)
+        .setCentered(nodeId)
+        .render();
+    },
+    [filteredTree.nodes],
+  );
 
   const handleCloseSidebar = useCallback(() => {
     setSelectedId(null);
@@ -350,7 +380,45 @@ export function GovOrgChartExplorer({
     setSelectedId(null);
   }, []);
 
-  // 22 縣市直達跳轉：若目前在中央視圖則自動切換至地方 22 縣市視圖，展開目標縣市的雙軌政府與議會並置中
+  // 台灣地圖／縣市選單點擊連動：展開縣市政府祖先路徑與第一層子節點（局處、議會、鄉鎮市區分組）、置中畫布並開啟首長側邊面板
+  const handleSelectCountyFromMap = useCallback(
+    (
+      cityOption: TaiwanCityOption,
+      targetKind: "gov" | "council" | "districts" = "gov",
+    ) => {
+      setSelectedCitySlug(cityOption.slug);
+      const targetNodeId =
+        targetKind === "council"
+          ? cityOption.councilNodeId
+          : targetKind === "districts"
+            ? `local-districts-${cityOption.slug}`
+            : cityOption.govNodeId;
+
+      if (typeof window !== "undefined" && window.innerWidth < 768) {
+        setIsMapOpen(false);
+      }
+
+      const needsScopeSwitch = viewScope === "central";
+      const hasFilters =
+        levelFilter !== "all" || branchFilter !== "all" || partyFilter !== "all";
+
+      if (needsScopeSwitch || hasFilters) {
+        pendingFocusIdRef.current = targetNodeId;
+        pendingExpandChildrenRef.current = true;
+        if (needsScopeSwitch) setViewScope("local");
+        if (hasFilters) {
+          setLevelFilter("all");
+          setBranchFilter("all");
+          setPartyFilter("all");
+        }
+      } else {
+        focusNode(targetNodeId, true);
+      }
+    },
+    [viewScope, levelFilter, branchFilter, partyFilter, focusNode],
+  );
+
+  // 22 縣市直達跳轉：與互動地圖共用展開／置中／開啟首長詳情邏輯
   const handleJumpToCity = useCallback(
     (slug: string) => {
       setSelectedCitySlug(slug);
@@ -359,23 +427,9 @@ export function GovOrgChartExplorer({
       const cityOption = TW_22_CITY_OPTIONS.find((c) => c.slug === slug);
       if (!cityOption) return;
 
-      const needsScopeSwitch = viewScope === "central";
-      const hasFilters =
-        levelFilter !== "all" || branchFilter !== "all" || partyFilter !== "all";
-
-      if (needsScopeSwitch || hasFilters) {
-        pendingFocusIdRef.current = cityOption.cityNodeId;
-        if (needsScopeSwitch) setViewScope("local");
-        if (hasFilters) {
-          setLevelFilter("all");
-          setBranchFilter("all");
-          setPartyFilter("all");
-        }
-      } else {
-        focusNode(cityOption.cityNodeId);
-      }
+      handleSelectCountyFromMap(cityOption, "gov");
     },
-    [viewScope, levelFilter, branchFilter, partyFilter, focusNode],
+    [handleSelectCountyFromMap],
   );
 
   // 初始化 d3-org-chart 執行個體（只建立一次，資料與篩選變更時採高效局部更新）
@@ -434,17 +488,23 @@ export function GovOrgChartExplorer({
           const isHighlighted = Boolean(item._highlighted);
           const isPathHighlighted = Boolean(item._upToTheRootHighlighted);
           const isBridge = Boolean(item._isFilterBridge);
+          const isHistorical = Boolean(item.isHistoricalView);
           const isEmblem = isEmblemAsset(item.photoUrl);
 
           const borderColor = isHighlighted
             ? theme.accentHex
             : isPathHighlighted
               ? theme.accentHex
-              : "#e2e8f0";
+              : isHistorical
+                ? "#f59e0b"
+                : "#e2e8f0";
           const boxShadow = isHighlighted
             ? `0 0 0 3px ${theme.accentHex}33, 0 12px 24px -8px rgba(15, 23, 42, 0.18)`
             : "0 4px 12px -4px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04)";
           const cardOpacity = isBridge ? "0.72" : "1";
+          const historicalBadgeHtml = isHistorical
+            ? `<span style="display:inline-flex;align-items:center;padding:1.5px 6px;border-radius:999px;font-size:10px;font-weight:700;background:#fef3c7;color:#92400e;border:1px solid #fcd34d;white-space:nowrap;flex-shrink:0;">歷史任期／已卸任</span>`
+            : "";
 
           // 正式公開官方徽章（白底留白完整呈現）或本地快取真實大頭照（載入失敗自動降級為高對比核心字徽章）
           const avatarHtml = item.photoUrl
@@ -509,7 +569,7 @@ export function GovOrgChartExplorer({
                         ${title}
                       </span>
                     </div>
-                    <div style="margin-top:2px;display:flex;align-items:center;gap:5px;">
+                    <div style="margin-top:2px;display:flex;align-items:center;gap:5px;overflow:hidden;">
                       <span style="
                         display:inline-flex;
                         align-items:center;
@@ -529,6 +589,7 @@ export function GovOrgChartExplorer({
                         <span style="width:6px;height:6px;border-radius:999px;background:${party.dotHex};flex-shrink:0;"></span>
                         ${partyLabel}
                       </span>
+                      ${historicalBadgeHtml}
                     </div>
                   </div>
                 </div>
@@ -584,6 +645,21 @@ export function GovOrgChartExplorer({
         .onNodeClick((node) => {
           const id = node.data.id;
           setSelectedId(id);
+
+          // 若點擊地方縣市相關節點，同步高亮地圖上的對應縣市
+          if (id.startsWith("local-")) {
+            const matchedCity = TW_22_CITY_OPTIONS.find(
+              (c) =>
+                id === c.cityNodeId ||
+                id === c.govNodeId ||
+                id === c.councilNodeId ||
+                id.includes(`-${c.slug}-`) ||
+                id.endsWith(`-${c.slug}`),
+            );
+            if (matchedCity) {
+              setSelectedCitySlug(matchedCity.slug);
+            }
+          }
 
           // 效能優化：若該節點有尚未展開的下層，點擊節點時按需動態展開下一層（絕不一次展開全樹）
           const hasCollapsedChildren =
@@ -650,11 +726,20 @@ export function GovOrgChartExplorer({
 
     const pendingId = pendingFocusIdRef.current;
     if (pendingId && filteredTree.nodes.some((n) => n.id === pendingId)) {
+      const shouldExpandChildren = pendingExpandChildrenRef.current;
       pendingFocusIdRef.current = null;
+      pendingExpandChildrenRef.current = false;
       setSelectedId(pendingId);
+      chart.clearHighlighting().setExpanded(pendingId, true);
+      if (shouldExpandChildren) {
+        const firstChild = filteredTree.nodes.find(
+          (n) => n.parentId === pendingId,
+        );
+        if (firstChild) {
+          chart.setExpanded(firstChild.id, true);
+        }
+      }
       chart
-        .clearHighlighting()
-        .setExpanded(pendingId, true)
         .setUpToTheRootHighlighted(pendingId)
         .setCentered(pendingId)
         .render();
@@ -772,10 +857,10 @@ export function GovOrgChartExplorer({
 
   const photoCount = useMemo(
     () =>
-      data.filter(
+      activeData.filter(
         (n) => Boolean(n.photoUrl) && !isEmblemAsset(n.photoUrl),
       ).length,
-    [data],
+    [activeData],
   );
 
   const branchOptions =
@@ -1056,6 +1141,63 @@ export function GovOrgChartExplorer({
               </select>
             </div>
 
+            {/* 台灣 22 縣市互動地圖開關按鈕 */}
+            <button
+              type="button"
+              onClick={() => setIsMapOpen((prev) => !prev)}
+              aria-pressed={isMapOpen}
+              className={`inline-flex items-center gap-1.5 rounded-xl border px-2.5 py-1 text-xs font-semibold transition-all ${
+                isMapOpen
+                  ? "border-[#1e3a5f] bg-[#1e3a5f] text-white shadow-xs"
+                  : "border-slate-200 bg-white text-slate-700 shadow-2xs hover:border-slate-300 hover:bg-slate-100"
+              }`}
+            >
+              <MapIcon className="h-3.5 w-3.5" />
+              <span>台灣地圖</span>
+            </button>
+
+            {/* 任期切換器：現任／現屆 vs 歷史封存任期（2022–2026／歷屆） */}
+            <div
+              role="group"
+              aria-label="任期模式切換"
+              className="inline-flex items-center rounded-xl border border-slate-200 bg-white p-0.5 shadow-2xs"
+            >
+              <button
+                type="button"
+                onClick={() => setTermViewMode("current")}
+                className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition-all ${
+                  termViewMode === "current"
+                    ? "bg-emerald-700 text-white shadow-xs"
+                    : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+                }`}
+              >
+                <span>現任／現屆</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setTermViewMode("historical")}
+                className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-semibold transition-all ${
+                  termViewMode === "historical"
+                    ? "bg-amber-600 text-white shadow-xs"
+                    : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+                }`}
+              >
+                <History className="h-3.5 w-3.5" />
+                <span>歷史封存任期（2022–2026／歷屆）</span>
+                {termResolved.historicalPositionCount > 0 && (
+                  <span
+                    className={`rounded-full px-1.5 py-0.2 text-[10px] ${
+                      termViewMode === "historical"
+                        ? "bg-white/25 text-white"
+                        : "bg-amber-100 text-amber-800"
+                    }`}
+                  >
+                    {termResolved.historicalPositionCount}
+                  </span>
+                )}
+              </button>
+            </div>
+
             <div className="hidden h-4 w-px bg-slate-200 sm:block" />
 
             {/* 多維度篩選：層級 / 機關 / 政黨 */}
@@ -1179,6 +1321,17 @@ export function GovOrgChartExplorer({
           {/* D3 Org Chart Mount Point */}
           <div ref={containerRef} className="h-full w-full" />
 
+          {/* Interactive Taiwan 22-County Map Floating Drawer */}
+          {isMapOpen && (
+            <TaiwanCountyMap
+              nodesById={allNodesById}
+              allNodes={activeData}
+              selectedCitySlug={selectedCitySlug}
+              onSelectCounty={handleSelectCountyFromMap}
+              onClose={() => setIsMapOpen(false)}
+            />
+          )}
+
           {/* Loading overlay */}
           {!isChartReady && (
             <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-slate-50/80">
@@ -1188,9 +1341,35 @@ export function GovOrgChartExplorer({
             </div>
           )}
 
+          {/* Historical Term Mode Banner */}
+          {termViewMode === "historical" && (
+            <div className="absolute left-1/2 top-4 z-20 flex max-w-[92vw] -translate-x-1/2 flex-wrap items-center gap-2.5 rounded-xl border border-amber-300/90 bg-amber-50/95 px-4 py-2 text-xs font-medium text-amber-950 shadow-md backdrop-blur-sm">
+              <History className="h-4 w-4 shrink-0 text-amber-700" />
+              <span>
+                {termResolved.historicalPositionCount > 0
+                  ? `歷史封存任期模式：已切換 ${termResolved.appliedHistoricalCount.toLocaleString()} 個職位顯示卸任首長／民代（標示「歷史任期／已卸任」），無歷史資料之職位暫顯示現任人員`
+                  : "目前尚未產生 12/25 交接封存紀錄，無歷史資料之職位暫顯示現任人員"}
+                {termResolved.pendingPositionCount > 0
+                  ? `（另有 ${termResolved.pendingPositionCount} 筆當選待就職紀錄可於右側面板查看歷任時間軸）`
+                  : ""}
+              </span>
+              <button
+                type="button"
+                onClick={() => setTermViewMode("current")}
+                className="rounded-lg border border-amber-300 bg-white px-2 py-0.5 text-[11px] font-semibold text-amber-900 transition-colors hover:bg-amber-100"
+              >
+                切回現任／現屆
+              </button>
+            </div>
+          )}
+
           {/* Empty Filter Match Banner */}
           {filteredTree.hasActiveFilter && filteredTree.matchedCount === 0 && (
-            <div className="absolute left-1/2 top-5 z-20 -translate-x-1/2 rounded-xl border border-amber-200 bg-amber-50/95 px-4 py-2.5 text-xs font-medium text-amber-900 shadow-md backdrop-blur-sm">
+            <div
+              className={`absolute left-1/2 z-20 -translate-x-1/2 rounded-xl border border-amber-200 bg-amber-50/95 px-4 py-2.5 text-xs font-medium text-amber-900 shadow-md backdrop-blur-sm ${
+                termViewMode === "historical" ? "top-16" : "top-5"
+              }`}
+            >
               目前篩選條件下無符合的節點，請調整條件或{" "}
               <button
                 type="button"

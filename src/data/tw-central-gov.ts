@@ -20,6 +20,43 @@ export type GovCategory =
   | "地方議會"
   | "地方議員";
 
+export interface GovTermRecord {
+  /** 任期紀錄唯一識別碼（如 term-<posId>、term-hist-<posId>-20261225） */
+  id: string;
+  /** 職位識別碼（positions.id） */
+  positionId: string;
+  /** 人員識別碼（people.id） */
+  personId: string;
+  /** 該任期人員姓名 */
+  leaderName: string;
+  /** 該任期政黨 */
+  party: PartyAffiliation;
+  /** 大頭照 URL */
+  photoUrl: string;
+  /** 學歷陣列 */
+  education: string[];
+  /** 經歷陣列 */
+  experience: string[];
+  /** 備註 */
+  note?: string;
+  /** 屆次／任別標籤（如 第4屆（2022–2026）） */
+  termLabel?: string;
+  /** 任期起始日 YYYY-MM-DD */
+  startDate?: string;
+  /** 任期結束日 YYYY-MM-DD */
+  endDate?: string;
+  /** 是否為現任（terms.is_current） */
+  isCurrent: boolean;
+  /** 任期狀態（如 現任、卸任、代理、當選待就職） */
+  status: string;
+  /** 官方來源網址 */
+  officialSourceUrl: string;
+  /** 資料來源標記 */
+  dataSource?: string;
+  /** 同步時間 */
+  syncedAt?: string;
+}
+
 export interface GovOfficialNode {
   /** 節點唯一識別碼 */
   id: string;
@@ -61,6 +98,16 @@ export interface GovOfficialNode {
   dataSource?: string;
   /** 職務備註 */
   note?: string;
+  /** 任期狀態（現任／卸任／代理／當選待就職） */
+  termStatus?: string;
+  /** 任期起始日 YYYY-MM-DD */
+  termStartDate?: string;
+  /** 任期結束日 YYYY-MM-DD */
+  termEndDate?: string;
+  /** 是否正以歷史封存任期呈現 */
+  isHistoricalView?: boolean;
+  /** 該職位之歷任與待就職任期紀錄清單 */
+  termHistory?: GovTermRecord[];
 }
 
 export const DATA_UPDATED_AT = "2026年";
