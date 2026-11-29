@@ -137,6 +137,7 @@ interface SupabaseCtx {
   client: SupabaseClient;
   url: string;
   key: string;
+  keySource: string;
 }
 
 // ---------------------------------------------------------------------------
@@ -190,6 +191,35 @@ function decodeEntities(raw: string): string {
     .replace(/&gt;/gi, ">");
 }
 
+function readNonEmptyEnv(name: string): string {
+  const raw = process.env[name];
+  if (!raw) return "";
+  return raw.trim().replace(/^["']|["']$/g, "").trim();
+}
+
+function firstNonEmptyEnv(
+  ...names: string[]
+): { name: string; value: string } | null {
+  for (const name of names) {
+    const value = readNonEmptyEnv(name);
+    if (value) return { name, value };
+  }
+  return null;
+}
+
+function formatSupabaseEnvDiagnostics(): string {
+  const names = [
+    "NEXT_PUBLIC_SUPABASE_URL",
+    "SUPABASE_URL",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY",
+    "SUPABASE_ANON_KEY",
+    "SUPABASE_SERVICE_ROLE_KEY",
+  ];
+  return names
+    .map((n) => `${n}=${readNonEmptyEnv(n) ? "已設定" : "未設定"}`)
+    .join("、");
+}
+
 function loadEnvLocal(): void {
   const envPath = path.resolve(process.cwd(), ".env.local");
   if (!fs.existsSync(envPath)) return;
@@ -200,7 +230,7 @@ function loadEnvLocal(): void {
     if (eq <= 0) continue;
     const key = line.slice(0, eq).trim();
     const val = line.slice(eq + 1).trim().replace(/^["']|["']$/g, "");
-    if (!process.env[key]) process.env[key] = val;
+    if (!readNonEmptyEnv(key)) process.env[key] = val;
   }
 }
 
@@ -208,7 +238,7 @@ function parseArgs(argv: string[]): CliOptions {
   const opts: CliOptions = {
     mode: "check",
     today: taipeiToday(),
-    feed: process.env.ELECTION_FEED ?? "",
+    feed: readNonEmptyEnv("ELECTION_FEED"),
     skipSync: false,
     json: false,
     minCoverage: 0.9,
@@ -400,21 +430,29 @@ interface ViewRow {
 }
 
 function createSupabaseCtx(): SupabaseCtx | null {
-  const rawUrl =
-    process.env.NEXT_PUBLIC_SUPABASE_URL ?? process.env.SUPABASE_URL ?? "";
-  const key =
-    process.env.SUPABASE_SERVICE_ROLE_KEY ??
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ??
-    process.env.SUPABASE_ANON_KEY ??
-    "";
-  if (!rawUrl || !key) return null;
-  const url = rawUrl.trim().replace(/\/rest\/v1\/?$/i, "").replace(/\/+$/, "");
+  // 注意：GitHub Actions 未設定的選用 secret（例如 SUPABASE_SERVICE_ROLE_KEY）會以空字串 "" 傳入，
+  // 因此必須忽略空字串／純空白，不可用 `??` 直接串接環境變數。
+  const urlEntry = firstNonEmptyEnv("NEXT_PUBLIC_SUPABASE_URL", "SUPABASE_URL");
+  const keyEntry = firstNonEmptyEnv(
+    "SUPABASE_SERVICE_ROLE_KEY",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY",
+    "SUPABASE_ANON_KEY",
+  );
+  if (!urlEntry || !keyEntry) return null;
+  const url = urlEntry.value.replace(/\/rest\/v1\/?$/i, "").replace(/\/+$/, "");
+  if (!/^https?:\/\//i.test(url)) {
+    console.warn(
+      `⚠ ${urlEntry.name} 格式無效（需以 http:// 或 https:// 開頭），將視為未設定 Supabase 連線。`,
+    );
+    return null;
+  }
   return {
-    client: createClient(url, key, {
+    client: createClient(url, keyEntry.value, {
       auth: { persistSession: false, autoRefreshToken: false },
     }),
     url,
-    key,
+    key: keyEntry.value,
+    keySource: keyEntry.name,
   };
 }
 
@@ -992,11 +1030,11 @@ async function main(): Promise<void> {
   const ctx = createSupabaseCtx();
 
   console.log(
-    `🛰  政府人事自動巡檢｜mode=${opts.mode}｜today=${opts.today}｜feed=${opts.feed || "（無）"}`,
+    `🛰  政府人事自動巡檢｜mode=${opts.mode}｜today=${opts.today}｜feed=${opts.feed || "（無）"}｜supabase=${ctx ? `已連線(${ctx.keySource})` : "未設定"}`,
   );
   if (opts.mode === "apply" && !ctx) {
     throw new Error(
-      "apply 模式需要 Supabase 連線：請設定 NEXT_PUBLIC_SUPABASE_URL 與 NEXT_PUBLIC_SUPABASE_ANON_KEY（或 SUPABASE_SERVICE_ROLE_KEY）。",
+      `apply 模式需要 Supabase 連線：請設定 NEXT_PUBLIC_SUPABASE_URL 與 NEXT_PUBLIC_SUPABASE_ANON_KEY（或 SUPABASE_SERVICE_ROLE_KEY）。目前偵測狀態：${formatSupabaseEnvDiagnostics()}`,
     );
   }
 
